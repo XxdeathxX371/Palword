@@ -1,0 +1,1754 @@
+{
+  "AirDash_1": {
+    "localized_name": "Scatti in aria +1",
+    "description": "Scatti in aria +1"
+  },
+  "AirDash_2": {
+    "localized_name": "Scatti in aria +2",
+    "description": "Scatti in aria +2"
+  },
+  "AirDash_3": {
+    "localized_name": "Scatti in aria +3",
+    "description": "Scatti in aria +3"
+  },
+  "AirDash_4": {
+    "localized_name": "Scatti in aria +4",
+    "description": "Scatti in aria +4"
+  },
+  "Alien": {
+    "localized_name": "Cellule sconosciute",
+    "description": "Attacco +10.0% Resistenza al danno di attributo fuoco: 15.0% Resistenza al danno di attributo elettricità: 15.0%"
+  },
+  "Attack_ACC_up1": {
+    "localized_name": "Aumento dell'attacco Liv. 1",
+    "description": "Attacco +5.0%"
+  },
+  "Attack_ACC_up1_Armor": {
+    "localized_name": "Aumento dell'attacco (piccolo) Liv. 1",
+    "description": "Attacco +3.0%"
+  },
+  "Attack_ACC_up1_Otomo_Only_Equip": {
+    "localized_name": "Aumento dell'attacco dei Pal Liv. 1",
+    "description": "Attacco +4.0%"
+  },
+  "Attack_ACC_up2": {
+    "localized_name": "Aumento dell'attacco Liv. 2",
+    "description": "Attacco +10.0%"
+  },
+  "Attack_ACC_up2_Armor": {
+    "localized_name": "Aumento dell'attacco (piccolo) Liv. 2",
+    "description": "Attacco +6.0%"
+  },
+  "Attack_ACC_up2_Otomo_Only_Equip": {
+    "localized_name": "Aumento dell'attacco dei Pal Liv. 2",
+    "description": "Attacco +8.0%"
+  },
+  "Attack_ACC_up3": {
+    "localized_name": "Aumento dell'attacco Liv. 3",
+    "description": "Attacco +15.0%"
+  },
+  "Attack_ACC_up3_Armor": {
+    "localized_name": "Aumento dell'attacco (piccolo) Liv. 3",
+    "description": "Attacco +9.0%"
+  },
+  "Attack_ACC_up3_Otomo_Only_Equip": {
+    "localized_name": "Aumento dell'attacco dei Pal Liv. 3",
+    "description": "Attacco +12.0%"
+  },
+  "Attack_ACC_up4": {
+    "localized_name": "Aumento dell'attacco Liv. 4",
+    "description": "Attacco +20.0%"
+  },
+  "Attack_ACC_up4_Armor": {
+    "localized_name": "Aumento dell'attacco (piccolo) Liv. 4",
+    "description": "Attacco +12.0%"
+  },
+  "Attack_ACC_up4_Otomo_Only_Equip": {
+    "localized_name": "Aumento dell'attacco dei Pal Liv. 4",
+    "description": "Attacco +16.0%"
+  },
+  "AutoHPRegeneRate_Passive": {
+    "localized_name": "Coach guaritore",
+    "description": "Tasso di recupero naturale PV del giocatore +5.0%"
+  },
+  "AvoidDurationUp_EquipSkill_2": {
+    "localized_name": "Prolungamento dell'invincibilità in schivata",
+    "description": "AvoidDurationUp_EquipSkill +20.0%"
+  },
+  "BossDefeatReward_AmaterasuWolf_Dark": {
+    "localized_name": "Potenziamento danno di attributo oscurità (piccolo)",
+    "description": "Incremento del danno di attributo oscurità: 1.0%"
+  },
+  "BossDefeatReward_Anubis": {
+    "localized_name": "Potenziamento danno di attributo terra (piccolo)",
+    "description": "Incremento del danno di attributo terra: 1.0%"
+  },
+  "BossDefeatReward_BadCatgirl": {
+    "localized_name": "Potenziamento danno di attributo oscurità (piccolo)",
+    "description": "Incremento del danno di attributo oscurità: 1.0%"
+  },
+  "BossDefeatReward_BerryGoat_Dark": {
+    "localized_name": "Potenziamento danno di attributo erba (medio)",
+    "description": "Incremento del danno di attributo erba: 2.0%"
+  },
+  "BossDefeatReward_BlackMetalDragon": {
+    "localized_name": "Potenziamento danno di attributo drago (medio)",
+    "description": "Incremento del danno di attributo drago: 2.0%"
+  },
+  "BossDefeatReward_BlackPuppy": {
+    "localized_name": "Potenziamento danno di attributo oscurità (piccolo)",
+    "description": "Incremento del danno di attributo oscurità: 1.0%"
+  },
+  "BossDefeatReward_BlueDragon": {
+    "localized_name": "Potenziamento danno di attributo acqua (piccolo)",
+    "description": "Incremento del danno di attributo acqua: 1.0%"
+  },
+  "BossDefeatReward_BlueThunderHorse": {
+    "localized_name": "Potenziamento danno di attributo elettricità (medio)",
+    "description": "Incremento del danno di attributo elettricità: 2.0%"
+  },
+  "BossDefeatReward_BlueberryFairy": {
+    "localized_name": "Potenziamento danno di attributo erba (medio)",
+    "description": "Incremento del danno di attributo erba: 2.0%"
+  },
+  "BossDefeatReward_CactusDoll": {
+    "localized_name": "Potenziamento danno di attributo erba (piccolo)",
+    "description": "Incremento del danno di attributo erba: 1.0%"
+  },
+  "BossDefeatReward_CaptainPenguin": {
+    "localized_name": "Potenziamento danno di attributo acqua (piccolo)",
+    "description": "Incremento del danno di attributo acqua: 1.0%"
+  },
+  "BossDefeatReward_CatMage": {
+    "localized_name": "Potenziamento danno di attributo oscurità (piccolo)",
+    "description": "Incremento del danno di attributo oscurità: 1.0%"
+  },
+  "BossDefeatReward_CatVampire": {
+    "localized_name": "Potenziamento danno di attributo oscurità (piccolo)",
+    "description": "Incremento del danno di attributo oscurità: 1.0%"
+  },
+  "BossDefeatReward_CubeTurtle": {
+    "localized_name": "Potenziamento danno di attributo terra (piccolo)",
+    "description": "Incremento del danno di attributo terra: 1.0%"
+  },
+  "BossDefeatReward_CubeTurtle_Neutral": {
+    "localized_name": "Potenziamento danno non elementale (medio)",
+    "description": "Incremento del danno non elementale: 2.0%"
+  },
+  "BossDefeatReward_DarkScorpion": {
+    "localized_name": "Potenziamento danno di attributo oscurità (piccolo)",
+    "description": "Incremento del danno di attributo oscurità: 1.0%"
+  },
+  "BossDefeatReward_DarkScorpion_Ground": {
+    "localized_name": "Potenziamento danno di attributo terra (piccolo)",
+    "description": "Incremento del danno di attributo terra: 1.0%"
+  },
+  "BossDefeatReward_DomeArmorDragon": {
+    "localized_name": "Potenziamento danno di attributo drago (grande)",
+    "description": "Incremento del danno di attributo drago: 3.0%"
+  },
+  "BossDefeatReward_ElecLizard": {
+    "localized_name": "Potenziamento danno di attributo elettricità (piccolo)",
+    "description": "Incremento del danno di attributo elettricità: 1.0%"
+  },
+  "BossDefeatReward_ElecPanda": {
+    "localized_name": "Potenziamento danno di attributo elettricità (medio)",
+    "description": "Incremento del danno di attributo elettricità: 2.0%"
+  },
+  "BossDefeatReward_ElecSnail": {
+    "localized_name": "Potenziamento danno di attributo elettricità (piccolo)",
+    "description": "Incremento del danno di attributo elettricità: 1.0%"
+  },
+  "BossDefeatReward_FairyDragon": {
+    "localized_name": "Potenziamento danno di attributo drago (piccolo)",
+    "description": "Incremento del danno di attributo drago: 1.0%"
+  },
+  "BossDefeatReward_FengyunDeeper": {
+    "localized_name": "Potenziamento danno non elementale (piccolo)",
+    "description": "Incremento del danno non elementale: 1.0%"
+  },
+  "BossDefeatReward_FengyunDeeper_Electric": {
+    "localized_name": "Potenziamento danno di attributo elettricità (medio)",
+    "description": "Incremento del danno di attributo elettricità: 2.0%"
+  },
+  "BossDefeatReward_FireKirin": {
+    "localized_name": "Potenziamento danno di attributo fuoco (piccolo)",
+    "description": "Incremento del danno di attributo fuoco: 1.0%"
+  },
+  "BossDefeatReward_FlameBuffalo": {
+    "localized_name": "Potenziamento danno di attributo fuoco (piccolo)",
+    "description": "Incremento del danno di attributo fuoco: 1.0%"
+  },
+  "BossDefeatReward_FlowerDinosaur_Electric": {
+    "localized_name": "Potenziamento danno di attributo elettricità (piccolo)",
+    "description": "Incremento del danno di attributo elettricità: 1.0%"
+  },
+  "BossDefeatReward_FlowerDoll": {
+    "localized_name": "Potenziamento danno di attributo erba (piccolo)",
+    "description": "Incremento del danno di attributo erba: 1.0%"
+  },
+  "BossDefeatReward_FoxExorcist": {
+    "localized_name": "Potenziamento danno di attributo fuoco (medio)",
+    "description": "Incremento del danno di attributo fuoco: 2.0%"
+  },
+  "BossDefeatReward_FoxMage": {
+    "localized_name": "Potenziamento danno di attributo fuoco (piccolo)",
+    "description": "Incremento del danno di attributo fuoco: 1.0%"
+  },
+  "BossDefeatReward_GhostDragon": {
+    "localized_name": "Potenziamento danno di attributo drago (medio)",
+    "description": "Incremento del danno di attributo drago: 2.0%"
+  },
+  "BossDefeatReward_GhostRabbit": {
+    "localized_name": "Potenziamento danno di attributo oscurità (piccolo)",
+    "description": "Incremento del danno di attributo oscurità: 1.0%"
+  },
+  "BossDefeatReward_GoldenHorse": {
+    "localized_name": "Potenziamento danno di attributo terra (medio)",
+    "description": "Incremento del danno di attributo terra: 2.0%"
+  },
+  "BossDefeatReward_GrassGolem": {
+    "localized_name": "Potenziamento danno di attributo erba (medio)",
+    "description": "Incremento del danno di attributo erba: 2.0%"
+  },
+  "BossDefeatReward_GrassGolem_Dark": {
+    "localized_name": "Potenziamento danno di attributo oscurità (medio)",
+    "description": "Incremento del danno di attributo oscurità: 2.0%"
+  },
+  "BossDefeatReward_GrassMammoth": {
+    "localized_name": "Potenziamento danno di attributo erba (medio)",
+    "description": "Incremento del danno di attributo erba: 2.0%"
+  },
+  "BossDefeatReward_GrassPanda_Electric": {
+    "localized_name": "Potenziamento danno di attributo elettricità (piccolo)",
+    "description": "Incremento del danno di attributo elettricità: 1.0%"
+  },
+  "BossDefeatReward_GrassRabbitMan": {
+    "localized_name": "Potenziamento danno di attributo erba (piccolo)",
+    "description": "Incremento del danno di attributo erba: 1.0%"
+  },
+  "BossDefeatReward_GrimGirl": {
+    "localized_name": "Potenziamento danno di attributo oscurità (piccolo)",
+    "description": "Incremento del danno di attributo oscurità: 1.0%"
+  },
+  "BossDefeatReward_HawkBird": {
+    "localized_name": "Potenziamento danno non elementale (piccolo)",
+    "description": "Incremento del danno non elementale: 1.0%"
+  },
+  "BossDefeatReward_HerculesBeetle": {
+    "localized_name": "Potenziamento danno di attributo terra (piccolo)",
+    "description": "Incremento del danno di attributo terra: 1.0%"
+  },
+  "BossDefeatReward_HerculesBeetle_Ground": {
+    "localized_name": "Potenziamento danno di attributo terra (medio)",
+    "description": "Incremento del danno di attributo terra: 2.0%"
+  },
+  "BossDefeatReward_Horus_Water": {
+    "localized_name": "Potenziamento danno di attributo acqua (medio)",
+    "description": "Incremento del danno di attributo acqua: 2.0%"
+  },
+  "BossDefeatReward_IceFox": {
+    "localized_name": "Potenziamento danno di attributo ghiaccio (piccolo)",
+    "description": "Incremento del danno di attributo ghiaccio: 1.0%"
+  },
+  "BossDefeatReward_IceHorse": {
+    "localized_name": "Potenziamento danno di attributo ghiaccio (grande)",
+    "description": "Incremento del danno di attributo ghiaccio: 3.0%"
+  },
+  "BossDefeatReward_IceHorse_Dark": {
+    "localized_name": "Potenziamento danno di attributo oscurità (piccolo)",
+    "description": "Incremento del danno di attributo oscurità: 1.0%"
+  },
+  "BossDefeatReward_IceNarwhal": {
+    "localized_name": "Potenziamento danno di attributo ghiaccio (grande)",
+    "description": "Incremento del danno di attributo ghiaccio: 3.0%"
+  },
+  "BossDefeatReward_IceNarwhal_Fire": {
+    "localized_name": "Potenziamento danno di attributo fuoco (grande)",
+    "description": "Incremento del danno di attributo fuoco: 3.0%"
+  },
+  "BossDefeatReward_JetDragon": {
+    "localized_name": "Potenziamento danno di attributo drago (grande)",
+    "description": "Incremento del danno di attributo drago: 3.0%"
+  },
+  "BossDefeatReward_KabukiMan": {
+    "localized_name": "Potenziamento danno di attributo fuoco (medio)",
+    "description": "Incremento del danno di attributo fuoco: 2.0%"
+  },
+  "BossDefeatReward_KingAlpaca": {
+    "localized_name": "Potenziamento danno non elementale (piccolo)",
+    "description": "Incremento del danno non elementale: 1.0%"
+  },
+  "BossDefeatReward_KingAlpaca_Ice": {
+    "localized_name": "Potenziamento danno di attributo ghiaccio (medio)",
+    "description": "Incremento del danno di attributo ghiaccio: 2.0%"
+  },
+  "BossDefeatReward_KingBahamut": {
+    "localized_name": "Potenziamento danno di attributo fuoco (grande)",
+    "description": "Incremento del danno di attributo fuoco: 3.0%"
+  },
+  "BossDefeatReward_Kirin": {
+    "localized_name": "Potenziamento danno di attributo elettricità (piccolo)",
+    "description": "Incremento del danno di attributo elettricità: 1.0%"
+  },
+  "BossDefeatReward_Kitsunebi_Ice": {
+    "localized_name": "Potenziamento danno di attributo ghiaccio (grande)",
+    "description": "Incremento del danno di attributo ghiaccio: 3.0%"
+  },
+  "BossDefeatReward_LazyCatfish": {
+    "localized_name": "Potenziamento danno di attributo terra (piccolo)",
+    "description": "Incremento del danno di attributo terra: 1.0%"
+  },
+  "BossDefeatReward_LazyDragon_Electric": {
+    "localized_name": "Potenziamento danno di attributo drago (piccolo)",
+    "description": "Incremento del danno di attributo drago: 1.0%"
+  },
+  "BossDefeatReward_LilyQueen": {
+    "localized_name": "Potenziamento danno di attributo erba (grande)",
+    "description": "Incremento del danno di attributo erba: 3.0%"
+  },
+  "BossDefeatReward_LilyQueen_Dark": {
+    "localized_name": "Potenziamento danno di attributo oscurità (piccolo)",
+    "description": "Incremento del danno di attributo oscurità: 1.0%"
+  },
+  "BossDefeatReward_LotusDragon": {
+    "localized_name": "Potenziamento danno di attributo acqua (medio)",
+    "description": "Incremento del danno di attributo acqua: 2.0%"
+  },
+  "BossDefeatReward_Manticore": {
+    "localized_name": "Potenziamento danno di attributo fuoco (piccolo)",
+    "description": "Incremento del danno di attributo fuoco: 1.0%"
+  },
+  "BossDefeatReward_MoonChild": {
+    "localized_name": "Potenziamento danno di attributo oscurità (medio)",
+    "description": "Incremento del danno di attributo oscurità: 2.0%"
+  },
+  "BossDefeatReward_MopKing": {
+    "localized_name": "Potenziamento danno di attributo ghiaccio (piccolo)",
+    "description": "Incremento del danno di attributo ghiaccio: 1.0%"
+  },
+  "BossDefeatReward_MushroomLady": {
+    "localized_name": "Potenziamento danno di attributo erba (piccolo)",
+    "description": "Incremento del danno di attributo erba: 1.0%"
+  },
+  "BossDefeatReward_Mutant": {
+    "localized_name": "Potenziamento danno non elementale (piccolo)",
+    "description": "Incremento del danno non elementale: 1.0%"
+  },
+  "BossDefeatReward_MysteryMask": {
+    "localized_name": "Potenziamento danno di attributo oscurità (piccolo)",
+    "description": "Incremento del danno di attributo oscurità: 1.0%"
+  },
+  "BossDefeatReward_NaughtyCat": {
+    "localized_name": "Potenziamento danno non elementale (piccolo)",
+    "description": "Incremento del danno non elementale: 1.0%"
+  },
+  "BossDefeatReward_NightBlueHorse": {
+    "localized_name": "Potenziamento danno di attributo oscurità (piccolo)",
+    "description": "Incremento del danno di attributo oscurità: 1.0%"
+  },
+  "BossDefeatReward_PinkRabbit_Grass": {
+    "localized_name": "Potenziamento danno di attributo erba (medio)",
+    "description": "Incremento del danno di attributo erba: 2.0%"
+  },
+  "BossDefeatReward_PlantSlime": {
+    "localized_name": "Potenziamento danno di attributo terra (piccolo)",
+    "description": "Incremento del danno di attributo terra: 1.0%"
+  },
+  "BossDefeatReward_PoseidonOrca": {
+    "localized_name": "Potenziamento danno di attributo acqua (grande)",
+    "description": "Incremento del danno di attributo acqua: 3.0%"
+  },
+  "BossDefeatReward_PurpleSpider": {
+    "localized_name": "Potenziamento danno di attributo oscurità (piccolo)",
+    "description": "Incremento del danno di attributo oscurità: 1.0%"
+  },
+  "BossDefeatReward_QueenBee": {
+    "localized_name": "Potenziamento danno di attributo erba (piccolo)",
+    "description": "Incremento del danno di attributo erba: 1.0%"
+  },
+  "BossDefeatReward_RaijinDaughter_Water": {
+    "localized_name": "Potenziamento danno di attributo oscurità (piccolo)",
+    "description": "Incremento del danno di attributo oscurità: 1.0%"
+  },
+  "BossDefeatReward_RockBeast": {
+    "localized_name": "Potenziamento danno di attributo terra (medio)",
+    "description": "Incremento del danno di attributo terra: 2.0%"
+  },
+  "BossDefeatReward_RockBeast_Ice": {
+    "localized_name": "Potenziamento danno di attributo ghiaccio (medio)",
+    "description": "Incremento del danno di attributo ghiaccio: 2.0%"
+  },
+  "BossDefeatReward_Ronin": {
+    "localized_name": "Potenziamento danno di attributo fuoco (medio)",
+    "description": "Incremento del danno di attributo fuoco: 2.0%"
+  },
+  "BossDefeatReward_SaintCentaur_1": {
+    "localized_name": "Potenziamento danno non elementale (grande)",
+    "description": "Incremento del danno non elementale: 3.0%"
+  },
+  "BossDefeatReward_SaintCentaur_2": {
+    "localized_name": "Potenziamento danno di attributo oscurità (piccolo)",
+    "description": "Incremento del danno di attributo oscurità: 1.0%"
+  },
+  "BossDefeatReward_SakuraSaurus": {
+    "localized_name": "Potenziamento danno di attributo erba (piccolo)",
+    "description": "Incremento del danno di attributo erba: 1.0%"
+  },
+  "BossDefeatReward_SakuraSaurus_Water": {
+    "localized_name": "Potenziamento danno di attributo acqua (piccolo)",
+    "description": "Incremento del danno di attributo acqua: 1.0%"
+  },
+  "BossDefeatReward_ScorpionMan_Electric": {
+    "localized_name": "Potenziamento danno di attributo elettricità (piccolo)",
+    "description": "Incremento del danno di attributo elettricità: 1.0%"
+  },
+  "BossDefeatReward_SkyDragon": {
+    "localized_name": "Potenziamento danno di attributo drago (piccolo)",
+    "description": "Incremento del danno di attributo drago: 1.0%"
+  },
+  "BossDefeatReward_Suzaku": {
+    "localized_name": "Potenziamento danno di attributo fuoco (grande)",
+    "description": "Incremento del danno di attributo fuoco: 3.0%"
+  },
+  "BossDefeatReward_ThunderBird": {
+    "localized_name": "Potenziamento danno di attributo elettricità (piccolo)",
+    "description": "Incremento del danno di attributo elettricità: 1.0%"
+  },
+  "BossDefeatReward_ThunderFluffyBird": {
+    "localized_name": "Potenziamento danno di attributo elettricità (piccolo)",
+    "description": "Incremento del danno di attributo elettricità: 1.0%"
+  },
+  "BossDefeatReward_Umihebi": {
+    "localized_name": "Potenziamento danno di attributo acqua (medio)",
+    "description": "Incremento del danno di attributo acqua: 2.0%"
+  },
+  "BossDefeatReward_VioletFairy": {
+    "localized_name": "Potenziamento danno di attributo erba (medio)",
+    "description": "Incremento del danno di attributo erba: 2.0%"
+  },
+  "BossDefeatReward_VolcanicMonster": {
+    "localized_name": "Potenziamento danno di attributo terra (piccolo)",
+    "description": "Incremento del danno di attributo terra: 1.0%"
+  },
+  "BossDefeatReward_VolcanoDragon": {
+    "localized_name": "Potenziamento danno di attributo fuoco (piccolo)",
+    "description": "Incremento del danno di attributo fuoco: 1.0%"
+  },
+  "BossDefeatReward_VolcanoDragon_Ice": {
+    "localized_name": "Potenziamento danno di attributo ghiaccio (medio)",
+    "description": "Incremento del danno di attributo ghiaccio: 2.0%"
+  },
+  "BossDefeatReward_WeaselDragon": {
+    "localized_name": "Potenziamento danno di attributo ghiaccio (piccolo)",
+    "description": "Incremento del danno di attributo ghiaccio: 1.0%"
+  },
+  "BossDefeatReward_Werewolf_Ice": {
+    "localized_name": "Potenziamento danno di attributo ghiaccio (grande)",
+    "description": "Incremento del danno di attributo ghiaccio: 3.0%"
+  },
+  "BossDefeatReward_WhiteDeer": {
+    "localized_name": "Potenziamento danno non elementale (medio)",
+    "description": "Incremento del danno non elementale: 2.0%"
+  },
+  "BossDefeatReward_WhiteDeer_Dark": {
+    "localized_name": "Potenziamento danno di attributo oscurità (medio)",
+    "description": "Incremento del danno di attributo oscurità: 2.0%"
+  },
+  "BossDefeatReward_WhiteMoth": {
+    "localized_name": "Potenziamento danno di attributo ghiaccio (piccolo)",
+    "description": "Incremento del danno di attributo ghiaccio: 1.0%"
+  },
+  "BossDefeatReward_WhiteShieldDragon": {
+    "localized_name": "Potenziamento danno di attributo drago (medio)",
+    "description": "Incremento del danno di attributo drago: 2.0%"
+  },
+  "BossDefeatReward_WhiteTiger_Ground": {
+    "localized_name": "Potenziamento danno di attributo terra (medio)",
+    "description": "Incremento del danno di attributo terra: 2.0%"
+  },
+  "BossDefeatReward_WingGolem": {
+    "localized_name": "Potenziamento danno di attributo terra (piccolo)",
+    "description": "Incremento del danno di attributo terra: 1.0%"
+  },
+  "BossDefeatReward_Yeti_Grass": {
+    "localized_name": "Potenziamento danno di attributo erba (piccolo)",
+    "description": "Incremento del danno di attributo erba: 1.0%"
+  },
+  "CaptureLevel_Up_1": {
+    "localized_name": "Capacità di cattura +1",
+    "description": "Capacità cattura +1.0"
+  },
+  "CaptureLevel_Up_2": {
+    "localized_name": "Capacità di cattura +2",
+    "description": "Capacità cattura +2.0"
+  },
+  "CaptureLevel_Up_3": {
+    "localized_name": "Capacità di cattura +3",
+    "description": "Capacità cattura +3.0"
+  },
+  "CaptureLevel_Up_4": {
+    "localized_name": "Capacità di cattura +4",
+    "description": "Capacità cattura +4.0"
+  },
+  "CaptureLevel_Up_5": {
+    "localized_name": "Capacità di cattura +5",
+    "description": "Capacità cattura +5.0"
+  },
+  "CaptureLevel_Up_6": {
+    "localized_name": "Capacità di cattura +6",
+    "description": "Capacità cattura +6.0"
+  },
+  "CollectItem_Berries": {
+    "localized_name": "Raccolta di bacche",
+    "description": null
+  },
+  "CollectItem_Egg": {
+    "localized_name": "Produzione di uova",
+    "description": null
+  },
+  "CollectItem_Milk": {
+    "localized_name": "Produzione di latte",
+    "description": null
+  },
+  "CollectItem_Money": {
+    "localized_name": "Perle ai porci",
+    "description": null
+  },
+  "CollectItem_Sweets": {
+    "localized_name": "Produzione di dolci",
+    "description": null
+  },
+  "CollectItem_Wool_Alpaca": {
+    "localized_name": "Produzione di lana",
+    "description": null
+  },
+  "CollectItem_Wool_SheepBall": {
+    "localized_name": "Produzione di lana",
+    "description": null
+  },
+  "CollectItem_Wool_WhiteMoth": {
+    "localized_name": "Produzione di seta",
+    "description": null
+  },
+  "CoolTimeReduction_Down_1": {
+    "localized_name": "Nessuna voglia",
+    "description": "Estensione del tempo di recupero delle abilità attive: -15.0%"
+  },
+  "CoolTimeReduction_Up_1": {
+    "localized_name": "Stato di quiete",
+    "description": "Riduzione del tempo di recupero delle abilità attive: 30.0% Attacco +10.0%"
+  },
+  "CoolTimeReduction_Up_2": {
+    "localized_name": "Impazienza",
+    "description": "Riduzione del tempo di recupero delle abilità attive: 15.0%"
+  },
+  "CoolTimeReduction_Up_3": {
+    "localized_name": "Tempesta e assalto",
+    "description": "Riduzione del tempo di recupero delle abilità attive: 0.0% Attacco: +0.0%"
+  },
+  "CraftSpeed_down1": {
+    "localized_name": "Goffaggine",
+    "description": "Velocità delle attività -10.0%"
+  },
+  "CraftSpeed_down2": {
+    "localized_name": "Svogliatezza",
+    "description": "Velocità delle attività -30.0%"
+  },
+  "CraftSpeed_up1": {
+    "localized_name": "Diligenza",
+    "description": "Velocità delle attività +20.0%"
+  },
+  "CraftSpeed_up2": {
+    "localized_name": "Spirito artigiano",
+    "description": "Velocità delle attività +50.0%"
+  },
+  "CraftSpeed_up3": {
+    "localized_name": "Tecnica sopraffina",
+    "description": "Velocità delle attività +75.0%"
+  },
+  "Defense_ACC_up1_Otomo_Only_Equip": {
+    "localized_name": "Aumento della difesa dei Pal Liv. 1",
+    "description": "Difesa +5.0%"
+  },
+  "Defense_ACC_up2_Otomo_Only_Equip": {
+    "localized_name": "Aumento della difesa dei Pal Liv. 2",
+    "description": "Difesa +10.0%"
+  },
+  "Defense_ACC_up3_Otomo_Only_Equip": {
+    "localized_name": "Aumento della difesa dei Pal Liv. 3",
+    "description": "Difesa +15.0%"
+  },
+  "Defense_ACC_up4_Otomo_Only_Equip": {
+    "localized_name": "Aumento della difesa dei Pal Liv. 4",
+    "description": "Difesa +20.0%"
+  },
+  "Deffence_down1": {
+    "localized_name": "Debolezza",
+    "description": "Difesa -10.0%"
+  },
+  "Deffence_down2": {
+    "localized_name": "Ossa fragili",
+    "description": "Difesa -20.0%"
+  },
+  "Deffence_up1": {
+    "localized_name": "Pelle dura",
+    "description": "Difesa +10.0%"
+  },
+  "Deffence_up2": {
+    "localized_name": "Corpo robusto",
+    "description": "Difesa +20.0% Immunità al tentennamento"
+  },
+  "Deffence_up2_2": {
+    "localized_name": "Peso massimo",
+    "description": "Difesa +20.0% Immunità al respingimento"
+  },
+  "Deffence_up3": {
+    "localized_name": "Corpo di diamante",
+    "description": "Difesa +30.0% Immunità al tentennamento Immunità al respingimento"
+  },
+  "Defuser_ExplosiveSpore_EquipSkill": {
+    "localized_name": "Riduzione del danno da esplosione",
+    "description": "Defuser_ExplosiveSpore +1.0 ExplosionResist +100.0%"
+  },
+  "DesertBoss": {
+    "localized_name": "Extraterritorialità",
+    "description": "Le vendite migliorano di +25.0%. (Effetto non cumulabile) Quando combatte insieme a te, tutti gli atti illeciti diventano legali."
+  },
+  "ElectricBoss": {
+    "localized_name": "Cuore ardente",
+    "description": "Mentre è in fiamme, recupera rapidamente i PV Per ogni secondo di danza del giocatore, attacco e difesa di Axel +3.0% Questo effetto è incrementabile fino a 30 volte. Trascorsi 10 secondi dall'ultimo incremento, perde 3 incrementi al secondo."
+  },
+  "ElementBoost_Aqua_1_PAL": {
+    "localized_name": "Giocare con l'acqua",
+    "description": "Incremento del danno di attributo acqua: 10.0%"
+  },
+  "ElementBoost_Aqua_2_PAL": {
+    "localized_name": "Supremazia marina",
+    "description": "Incremento del danno di attributo acqua: 30.0%"
+  },
+  "ElementBoost_Dark_1_BossDefeat": {
+    "localized_name": "Potenziamento danno di attributo oscurità (piccolo)",
+    "description": "Incremento del danno di attributo oscurità: 1.0%"
+  },
+  "ElementBoost_Dark_1_Otomo_Only_Equip": {
+    "localized_name": "Potenziamento danno di attributo oscurità dei Pal Liv. 1",
+    "description": "Incremento del danno di attributo oscurità: 6.0%"
+  },
+  "ElementBoost_Dark_1_PAL": {
+    "localized_name": "Coltre oscura",
+    "description": "Incremento del danno di attributo oscurità: 10.0%"
+  },
+  "ElementBoost_Dark_2_BossDefeat": {
+    "localized_name": "Potenziamento danno di attributo oscurità (medio)",
+    "description": "Incremento del danno di attributo oscurità: 2.0%"
+  },
+  "ElementBoost_Dark_2_Otomo_Only_Equip": {
+    "localized_name": "Potenziamento danno di attributo oscurità dei Pal Liv. 2",
+    "description": "Incremento del danno di attributo oscurità: 12.0%"
+  },
+  "ElementBoost_Dark_2_PAL": {
+    "localized_name": "Dominio oltretomba",
+    "description": "Incremento del danno di attributo oscurità: 30.0%"
+  },
+  "ElementBoost_Dark_3_BossDefeat": {
+    "localized_name": "Potenziamento danno di attributo oscurità (grande)",
+    "description": "Incremento del danno di attributo oscurità: 3.0%"
+  },
+  "ElementBoost_Dark_3_Otomo_Only_Equip": {
+    "localized_name": "Potenziamento danno di attributo oscurità dei Pal Liv. 3",
+    "description": "Incremento del danno di attributo oscurità: 18.0%"
+  },
+  "ElementBoost_Dark_4_Otomo_Only_Equip": {
+    "localized_name": "Potenziamento danno di attributo oscurità dei Pal Liv. 4",
+    "description": "Incremento del danno di attributo oscurità: 20.0%"
+  },
+  "ElementBoost_Dragon_1_BossDefeat": {
+    "localized_name": "Potenziamento danno di attributo drago (piccolo)",
+    "description": "Incremento del danno di attributo drago: 1.0%"
+  },
+  "ElementBoost_Dragon_1_Otomo_Only_Equip": {
+    "localized_name": "Potenziamento danno di attributo drago dei Pal Liv. 1",
+    "description": "Incremento del danno di attributo drago: 6.0%"
+  },
+  "ElementBoost_Dragon_1_PAL": {
+    "localized_name": "Stirpe draconica",
+    "description": "Incremento del danno di attributo drago: 10.0%"
+  },
+  "ElementBoost_Dragon_2_BossDefeat": {
+    "localized_name": "Potenziamento danno di attributo drago (medio)",
+    "description": "Incremento del danno di attributo drago: 2.0%"
+  },
+  "ElementBoost_Dragon_2_Otomo_Only_Equip": {
+    "localized_name": "Potenziamento danno di attributo drago dei Pal Liv. 2",
+    "description": "Incremento del danno di attributo drago: 12.0%"
+  },
+  "ElementBoost_Dragon_2_PAL": {
+    "localized_name": "Drago divino",
+    "description": "Incremento del danno di attributo drago: 30.0%"
+  },
+  "ElementBoost_Dragon_3_BossDefeat": {
+    "localized_name": "Potenziamento danno di attributo drago (grande)",
+    "description": "Incremento del danno di attributo drago: 3.0%"
+  },
+  "ElementBoost_Dragon_3_Otomo_Only_Equip": {
+    "localized_name": "Potenziamento danno di attributo drago dei Pal Liv. 3",
+    "description": "Incremento del danno di attributo drago: 18.0%"
+  },
+  "ElementBoost_Dragon_4_Otomo_Only_Equip": {
+    "localized_name": "Potenziamento danno di attributo drago dei Pal Liv. 4",
+    "description": "Incremento del danno di attributo drago: 20.0%"
+  },
+  "ElementBoost_Earth_1_BossDefeat": {
+    "localized_name": "Potenziamento danno di attributo terra (piccolo)",
+    "description": "Incremento del danno di attributo terra: 1.0%"
+  },
+  "ElementBoost_Earth_1_Otomo_Only_Equip": {
+    "localized_name": "Potenziamento danno di attributo terra dei Pal Liv. 1",
+    "description": "Incremento del danno di attributo terra: 6.0%"
+  },
+  "ElementBoost_Earth_1_PAL": {
+    "localized_name": "Potere della terra",
+    "description": "Incremento del danno di attributo terra: 10.0%"
+  },
+  "ElementBoost_Earth_2_BossDefeat": {
+    "localized_name": "Potenziamento danno di attributo terra (medio)",
+    "description": "Incremento del danno di attributo terra: 2.0%"
+  },
+  "ElementBoost_Earth_2_Otomo_Only_Equip": {
+    "localized_name": "Potenziamento danno di attributo terra dei Pal Liv. 2",
+    "description": "Incremento del danno di attributo terra: 12.0%"
+  },
+  "ElementBoost_Earth_2_PAL": {
+    "localized_name": "Supremazia terrestre",
+    "description": "Incremento del danno di attributo terra: 30.0%"
+  },
+  "ElementBoost_Earth_3_BossDefeat": {
+    "localized_name": "Potenziamento danno di attributo terra (grande)",
+    "description": "Incremento del danno di attributo terra: 3.0%"
+  },
+  "ElementBoost_Earth_3_Otomo_Only_Equip": {
+    "localized_name": "Potenziamento danno di attributo terra dei Pal Liv. 3",
+    "description": "Incremento del danno di attributo terra: 18.0%"
+  },
+  "ElementBoost_Earth_4_Otomo_Only_Equip": {
+    "localized_name": "Potenziamento danno di attributo terra dei Pal Liv. 4",
+    "description": "Incremento del danno di attributo terra: 20.0%"
+  },
+  "ElementBoost_Electricity_1_BossDefeat": {
+    "localized_name": "Potenziamento danno di attributo elettricità (piccolo)",
+    "description": "Incremento del danno di attributo elettricità: 1.0%"
+  },
+  "ElementBoost_Electricity_1_Otomo_Only_Equip": {
+    "localized_name": "Potenziamento danno di attributo elettricità dei Pal Liv. 1",
+    "description": "Incremento del danno di attributo elettricità: 6.0%"
+  },
+  "ElementBoost_Electricity_2_BossDefeat": {
+    "localized_name": "Potenziamento danno di attributo elettricità (medio)",
+    "description": "Incremento del danno di attributo elettricità: 2.0%"
+  },
+  "ElementBoost_Electricity_2_Otomo_Only_Equip": {
+    "localized_name": "Potenziamento danno di attributo elettricità dei Pal Liv. 2",
+    "description": "Incremento del danno di attributo elettricità: 12.0%"
+  },
+  "ElementBoost_Electricity_3_BossDefeat": {
+    "localized_name": "Potenziamento danno di attributo elettricità (grande)",
+    "description": "Incremento del danno di attributo elettricità: 3.0%"
+  },
+  "ElementBoost_Electricity_3_Otomo_Only_Equip": {
+    "localized_name": "Potenziamento danno di attributo elettricità dei Pal Liv. 3",
+    "description": "Incremento del danno di attributo elettricità: 18.0%"
+  },
+  "ElementBoost_Electricity_4_Otomo_Only_Equip": {
+    "localized_name": "Potenziamento danno di attributo elettricità dei Pal Liv. 4",
+    "description": "Incremento del danno di attributo elettricità: 20.0%"
+  },
+  "ElementBoost_Fire_1_BossDefeat": {
+    "localized_name": "Potenziamento danno di attributo fuoco (piccolo)",
+    "description": "Incremento del danno di attributo fuoco: 1.0%"
+  },
+  "ElementBoost_Fire_1_Otomo_Only_Equip": {
+    "localized_name": "Potenziamento danno di attributo fuoco dei Pal Liv. 1",
+    "description": "Incremento del danno di attributo fuoco: 6.0%"
+  },
+  "ElementBoost_Fire_1_PAL": {
+    "localized_name": "Giocare col fuoco",
+    "description": "Incremento del danno di attributo fuoco: 10.0%"
+  },
+  "ElementBoost_Fire_2_BossDefeat": {
+    "localized_name": "Potenziamento danno di attributo fuoco (medio)",
+    "description": "Incremento del danno di attributo fuoco: 2.0%"
+  },
+  "ElementBoost_Fire_2_Otomo_Only_Equip": {
+    "localized_name": "Potenziamento danno di attributo fuoco dei Pal Liv. 2",
+    "description": "Incremento del danno di attributo fuoco: 12.0%"
+  },
+  "ElementBoost_Fire_2_PAL": {
+    "localized_name": "Supremazia ardente",
+    "description": "Incremento del danno di attributo fuoco: 30.0%"
+  },
+  "ElementBoost_Fire_3_BossDefeat": {
+    "localized_name": "Potenziamento danno di attributo fuoco (grande)",
+    "description": "Incremento del danno di attributo fuoco: 3.0%"
+  },
+  "ElementBoost_Fire_3_Otomo_Only_Equip": {
+    "localized_name": "Potenziamento danno di attributo fuoco dei Pal Liv. 3",
+    "description": "Incremento del danno di attributo fuoco: 18.0%"
+  },
+  "ElementBoost_Fire_4_Otomo_Only_Equip": {
+    "localized_name": "Potenziamento danno di attributo fuoco dei Pal Liv. 4",
+    "description": "Incremento del danno di attributo fuoco: 20.0%"
+  },
+  "ElementBoost_Ice_1_BossDefeat": {
+    "localized_name": "Potenziamento danno di attributo ghiaccio (piccolo)",
+    "description": "Incremento del danno di attributo ghiaccio: 1.0%"
+  },
+  "ElementBoost_Ice_1_Otomo_Only_Equip": {
+    "localized_name": "Potenziamento danno di attributo ghiaccio dei Pal Liv. 1",
+    "description": "Incremento del danno di attributo ghiaccio: 6.0%"
+  },
+  "ElementBoost_Ice_1_PAL": {
+    "localized_name": "Sangue freddo",
+    "description": "Incremento del danno di attributo ghiaccio: 10.0%"
+  },
+  "ElementBoost_Ice_2_BossDefeat": {
+    "localized_name": "Potenziamento danno di attributo ghiaccio (medio)",
+    "description": "Incremento del danno di attributo ghiaccio: 2.0%"
+  },
+  "ElementBoost_Ice_2_Otomo_Only_Equip": {
+    "localized_name": "Potenziamento danno di attributo ghiaccio dei Pal Liv. 2",
+    "description": "Incremento del danno di attributo ghiaccio: 12.0%"
+  },
+  "ElementBoost_Ice_2_PAL": {
+    "localized_name": "Supremazia glaciale",
+    "description": "Incremento del danno di attributo ghiaccio: 30.0%"
+  },
+  "ElementBoost_Ice_3_BossDefeat": {
+    "localized_name": "Potenziamento danno di attributo ghiaccio (grande)",
+    "description": "Incremento del danno di attributo ghiaccio: 3.0%"
+  },
+  "ElementBoost_Ice_3_Otomo_Only_Equip": {
+    "localized_name": "Potenziamento danno di attributo ghiaccio dei Pal Liv. 3",
+    "description": "Incremento del danno di attributo ghiaccio: 18.0%"
+  },
+  "ElementBoost_Ice_4_Otomo_Only_Equip": {
+    "localized_name": "Potenziamento danno di attributo ghiaccio dei Pal Liv. 4",
+    "description": "Incremento del danno di attributo ghiaccio: 20.0%"
+  },
+  "ElementBoost_Leaf_1_BossDefeat": {
+    "localized_name": "Potenziamento danno di attributo erba (piccolo)",
+    "description": "Incremento del danno di attributo erba: 1.0%"
+  },
+  "ElementBoost_Leaf_1_Otomo_Only_Equip": {
+    "localized_name": "Potenziamento danno di attributo erba dei Pal Liv. 1",
+    "description": "Incremento del danno di attributo erba: 6.0%"
+  },
+  "ElementBoost_Leaf_1_PAL": {
+    "localized_name": "Fragranza naturale",
+    "description": "Incremento del danno di attributo erba: 10.0%"
+  },
+  "ElementBoost_Leaf_2_BossDefeat": {
+    "localized_name": "Potenziamento danno di attributo erba (medio)",
+    "description": "Incremento del danno di attributo erba: 2.0%"
+  },
+  "ElementBoost_Leaf_2_Otomo_Only_Equip": {
+    "localized_name": "Potenziamento danno di attributo erba dei Pal Liv. 2",
+    "description": "Incremento del danno di attributo erba: 12.0%"
+  },
+  "ElementBoost_Leaf_2_PAL": {
+    "localized_name": "Dominio sulla natura",
+    "description": "Incremento del danno di attributo erba: 30.0%"
+  },
+  "ElementBoost_Leaf_3_BossDefeat": {
+    "localized_name": "Potenziamento danno di attributo erba (grande)",
+    "description": "Incremento del danno di attributo erba: 3.0%"
+  },
+  "ElementBoost_Leaf_3_Otomo_Only_Equip": {
+    "localized_name": "Potenziamento danno di attributo erba dei Pal Liv. 3",
+    "description": "Incremento del danno di attributo erba: 18.0%"
+  },
+  "ElementBoost_Leaf_4_Otomo_Only_Equip": {
+    "localized_name": "Potenziamento danno di attributo erba dei Pal Liv. 4",
+    "description": "Incremento del danno di attributo erba: 20.0%"
+  },
+  "ElementBoost_Normal_1_BossDefeat": {
+    "localized_name": "Potenziamento danno non elementale (piccolo)",
+    "description": "Incremento del danno non elementale: 1.0%"
+  },
+  "ElementBoost_Normal_1_Otomo_Only_Equip": {
+    "localized_name": "Potenziamento danno non elementale dei Pal Liv. 1",
+    "description": "Incremento del danno non elementale: 6.0%"
+  },
+  "ElementBoost_Normal_1_PAL": {
+    "localized_name": "Intuizione del nulla",
+    "description": "Incremento del danno non elementale: 10.0%"
+  },
+  "ElementBoost_Normal_2_BossDefeat": {
+    "localized_name": "Potenziamento danno non elementale (medio)",
+    "description": "Incremento del danno non elementale: 2.0%"
+  },
+  "ElementBoost_Normal_2_Otomo_Only_Equip": {
+    "localized_name": "Potenziamento danno non elementale dei Pal Liv. 2",
+    "description": "Incremento del danno non elementale: 12.0%"
+  },
+  "ElementBoost_Normal_2_PAL": {
+    "localized_name": "Supremazia sacra",
+    "description": "Incremento del danno non elementale: 30.0%"
+  },
+  "ElementBoost_Normal_3_BossDefeat": {
+    "localized_name": "Potenziamento danno non elementale (grande)",
+    "description": "Incremento del danno non elementale: 3.0%"
+  },
+  "ElementBoost_Normal_3_Otomo_Only_Equip": {
+    "localized_name": "Potenziamento danno non elementale dei Pal Liv. 3",
+    "description": "Incremento del danno non elementale: 18.0%"
+  },
+  "ElementBoost_Normal_4_Otomo_Only_Equip": {
+    "localized_name": "Potenziamento danno non elementale dei Pal Liv. 4",
+    "description": "Incremento del danno non elementale: 20.0%"
+  },
+  "ElementBoost_Thunder_1_PAL": {
+    "localized_name": "Condensatore",
+    "description": "Incremento del danno di attributo elettricità: 10.0%"
+  },
+  "ElementBoost_Thunder_2_PAL": {
+    "localized_name": "Supremazia fulminante",
+    "description": "Incremento del danno di attributo elettricità: 30.0%"
+  },
+  "ElementBoost_Water_1_BossDefeat": {
+    "localized_name": "Potenziamento danno di attributo acqua (piccolo)",
+    "description": "Incremento del danno di attributo acqua: 1.0%"
+  },
+  "ElementBoost_Water_1_Otomo_Only_Equip": {
+    "localized_name": "Potenziamento danno di attributo acqua dei Pal Liv. 1",
+    "description": "Incremento del danno di attributo acqua: 6.0%"
+  },
+  "ElementBoost_Water_2_BossDefeat": {
+    "localized_name": "Potenziamento danno di attributo acqua (medio)",
+    "description": "Incremento del danno di attributo acqua: 2.0%"
+  },
+  "ElementBoost_Water_2_Otomo_Only_Equip": {
+    "localized_name": "Potenziamento danno di attributo acqua dei Pal Liv. 2",
+    "description": "Incremento del danno di attributo acqua: 12.0%"
+  },
+  "ElementBoost_Water_3_BossDefeat": {
+    "localized_name": "Potenziamento danno di attributo acqua (grande)",
+    "description": "Incremento del danno di attributo acqua: 3.0%"
+  },
+  "ElementBoost_Water_3_Otomo_Only_Equip": {
+    "localized_name": "Potenziamento danno di attributo acqua dei Pal Liv. 3",
+    "description": "Incremento del danno di attributo acqua: 18.0%"
+  },
+  "ElementBoost_Water_4_Otomo_Only_Equip": {
+    "localized_name": "Potenziamento danno di attributo acqua dei Pal Liv. 4",
+    "description": "Incremento del danno di attributo acqua: 20.0%"
+  },
+  "ElementResist_Aqua_1": {
+    "localized_name": "Resistenza al danno di attributo acqua Liv. 1",
+    "description": "Riduzione del danno di attributo acqua: 15.0%"
+  },
+  "ElementResist_Aqua_1_PAL": {
+    "localized_name": "Idrorepellente",
+    "description": "Riduzione del danno di attributo acqua: 10.0%"
+  },
+  "ElementResist_Aqua_2": {
+    "localized_name": "Resistenza al danno di attributo acqua Liv. 2",
+    "description": "Riduzione del danno di attributo acqua: 25.0%"
+  },
+  "ElementResist_Aqua_3": {
+    "localized_name": "Resistenza al danno di attributo acqua Liv. 3",
+    "description": "Riduzione del danno di attributo acqua: 30.0%"
+  },
+  "ElementResist_Aqua_4": {
+    "localized_name": "Resistenza al danno di attributo acqua Liv. 4",
+    "description": "Riduzione del danno di attributo acqua: 35.0%"
+  },
+  "ElementResist_Dark_1": {
+    "localized_name": "Resistenza al danno di attributo oscurità Liv. 1",
+    "description": "Riduzione del danno di attributo oscurità: 15.0%"
+  },
+  "ElementResist_Dark_1_PAL": {
+    "localized_name": "Tipo estroverso",
+    "description": "Riduzione del danno di attributo oscurità: 10.0%"
+  },
+  "ElementResist_Dark_2": {
+    "localized_name": "Resistenza al danno di attributo oscurità Liv. 2",
+    "description": "Riduzione del danno di attributo oscurità: 25.0%"
+  },
+  "ElementResist_Dark_3": {
+    "localized_name": "Resistenza al danno di attributo oscurità Liv. 3",
+    "description": "Riduzione del danno di attributo oscurità: 30.0%"
+  },
+  "ElementResist_Dark_4": {
+    "localized_name": "Resistenza al danno di attributo oscurità Liv. 4",
+    "description": "Riduzione del danno di attributo oscurità: 35.0%"
+  },
+  "ElementResist_Dragon_1": {
+    "localized_name": "Resistenza al danno di attributo drago Liv. 1",
+    "description": "Riduzione del danno di attributo drago: 15.0%"
+  },
+  "ElementResist_Dragon_1_PAL": {
+    "localized_name": "Ammazzadraghi",
+    "description": "Riduzione del danno di attributo drago: 10.0%"
+  },
+  "ElementResist_Dragon_2": {
+    "localized_name": "Resistenza al danno di attributo drago Liv. 2",
+    "description": "Riduzione del danno di attributo drago: 25.0%"
+  },
+  "ElementResist_Dragon_3": {
+    "localized_name": "Resistenza al danno di attributo drago Liv. 3",
+    "description": "Riduzione del danno di attributo drago: 30.0%"
+  },
+  "ElementResist_Dragon_4": {
+    "localized_name": "Resistenza al danno di attributo drago Liv. 4",
+    "description": "Riduzione del danno di attributo drago: 35.0%"
+  },
+  "ElementResist_Earth_1": {
+    "localized_name": "Resistenza al danno di attributo terra Liv. 1",
+    "description": "Riduzione del danno di attributo terra: 15.0%"
+  },
+  "ElementResist_Earth_1_PAL": {
+    "localized_name": "Antisismico",
+    "description": "Riduzione del danno di attributo terra: 10.0%"
+  },
+  "ElementResist_Earth_2": {
+    "localized_name": "Resistenza al danno di attributo terra Liv. 2",
+    "description": "Riduzione del danno di attributo terra: 25.0%"
+  },
+  "ElementResist_Earth_3": {
+    "localized_name": "Resistenza al danno di attributo terra Liv. 3",
+    "description": "Riduzione del danno di attributo terra: 30.0%"
+  },
+  "ElementResist_Earth_4": {
+    "localized_name": "Resistenza al danno di attributo terra Liv. 4",
+    "description": "Riduzione del danno di attributo terra: 35.0%"
+  },
+  "ElementResist_Fire_1": {
+    "localized_name": "Resistenza al danno di attributo fuoco Liv. 1",
+    "description": "Riduzione del danno di attributo fuoco: 15.0%"
+  },
+  "ElementResist_Fire_1_PAL": {
+    "localized_name": "Termofilo",
+    "description": "Riduzione del danno di attributo fuoco: 10.0%"
+  },
+  "ElementResist_Fire_2": {
+    "localized_name": "Resistenza al danno di attributo fuoco Liv. 2",
+    "description": "Riduzione del danno di attributo fuoco: 25.0%"
+  },
+  "ElementResist_Fire_3": {
+    "localized_name": "Resistenza al danno di attributo fuoco Liv. 3",
+    "description": "Riduzione del danno di attributo fuoco: 30.0%"
+  },
+  "ElementResist_Fire_4": {
+    "localized_name": "Resistenza al danno di attributo fuoco Liv. 4",
+    "description": "Riduzione del danno di attributo fuoco: 35.0%"
+  },
+  "ElementResist_Ice_1": {
+    "localized_name": "Resistenza al danno di attributo ghiaccio Liv. 1",
+    "description": "Riduzione del danno di attributo ghiaccio: 15.0%"
+  },
+  "ElementResist_Ice_1_PAL": {
+    "localized_name": "Antighiaccio",
+    "description": "Riduzione del danno di attributo ghiaccio: 10.0%"
+  },
+  "ElementResist_Ice_2": {
+    "localized_name": "Resistenza al danno di attributo ghiaccio Liv. 2",
+    "description": "Riduzione del danno di attributo ghiaccio: 25.0%"
+  },
+  "ElementResist_Ice_3": {
+    "localized_name": "Resistenza al danno di attributo ghiaccio Liv. 3",
+    "description": "Riduzione del danno di attributo ghiaccio: 30.0%"
+  },
+  "ElementResist_Ice_4": {
+    "localized_name": "Resistenza al danno di attributo ghiaccio Liv. 4",
+    "description": "Riduzione del danno di attributo ghiaccio: 35.0%"
+  },
+  "ElementResist_Leaf_1": {
+    "localized_name": "Resistenza al danno di attributo erba Liv. 1",
+    "description": "Riduzione del danno di attributo erba: 15.0%"
+  },
+  "ElementResist_Leaf_1_PAL": {
+    "localized_name": "Antivegetazione",
+    "description": "Riduzione del danno di attributo erba: 10.0%"
+  },
+  "ElementResist_Leaf_2": {
+    "localized_name": "Resistenza al danno di attributo erba Liv. 2",
+    "description": "Riduzione del danno di attributo erba: 25.0%"
+  },
+  "ElementResist_Leaf_3": {
+    "localized_name": "Resistenza al danno di attributo erba Liv. 3",
+    "description": "Riduzione del danno di attributo erba: 30.0%"
+  },
+  "ElementResist_Leaf_4": {
+    "localized_name": "Resistenza al danno di attributo erba Liv. 4",
+    "description": "Riduzione del danno di attributo erba: 35.0%"
+  },
+  "ElementResist_Normal_1": {
+    "localized_name": "Resistenza al danno non elementale Liv. 1",
+    "description": "Riduzione del danno non elementale: 15.0%"
+  },
+  "ElementResist_Normal_1_PAL": {
+    "localized_name": "Anomalo",
+    "description": "Riduzione del danno non elementale: 10.0%"
+  },
+  "ElementResist_Normal_2": {
+    "localized_name": "Resistenza al danno non elementale Liv. 2",
+    "description": "Riduzione del danno non elementale: 25.0%"
+  },
+  "ElementResist_Normal_3": {
+    "localized_name": "Resistenza al danno non elementale Liv. 3",
+    "description": "Riduzione del danno non elementale: 30.0%"
+  },
+  "ElementResist_Normal_4": {
+    "localized_name": "Resistenza al danno non elementale Liv. 4",
+    "description": "Riduzione del danno non elementale: 35.0%"
+  },
+  "ElementResist_Thunder_1": {
+    "localized_name": "Resistenza al danno di attributo elettricità Liv. 1",
+    "description": "Riduzione del danno di attributo elettricità: 15.0%"
+  },
+  "ElementResist_Thunder_1_PAL": {
+    "localized_name": "Isolante",
+    "description": "Riduzione del danno di attributo elettricità: 10.0%"
+  },
+  "ElementResist_Thunder_2": {
+    "localized_name": "Resistenza al danno di attributo elettricità Liv. 2",
+    "description": "Riduzione del danno di attributo elettricità: 25.0%"
+  },
+  "ElementResist_Thunder_3": {
+    "localized_name": "Resistenza al danno di attributo elettricità Liv. 3",
+    "description": "Riduzione del danno di attributo elettricità: 30.0%"
+  },
+  "ElementResist_Thunder_4": {
+    "localized_name": "Resistenza al danno di attributo elettricità Liv. 4",
+    "description": "Riduzione del danno di attributo elettricità: 35.0%"
+  },
+  "EternalFlame": {
+    "localized_name": "Calamità delle fiamme",
+    "description": "Incremento del danno di attributo fuoco: 30.0% Incremento del danno di attributo elettricità: 30.0%"
+  },
+  "ForestBoss": {
+    "localized_name": "Dolce supporto",
+    "description": "Danni ai Pal -999.0% Danni agli umani +150.0%"
+  },
+  "FriendshipPoint_Increase_EquipSkill": {
+    "localized_name": "Incremento del grado di fiducia dei Pal in squadra",
+    "description": "Grado di fiducia +50.0%"
+  },
+  "FullStomach_Down_1_BossDefeat": {
+    "localized_name": "FullStomach_Down_1_BossDefeat",
+    "description": "Resistenza al calo della sazietà <NumBlue_13>+10.0%</>"
+  },
+  "GYM_BlackGriffon_otomo": {
+    "localized_name": "Mutamento biologico",
+    "description": "I punti SAN non diminuiscono. Quando è in squadra, -50% al costo delle operazioni. (Effetto non cumulabile) Quando è nella base, i Pal assegnati al ranch per Pal hanno +50.0% alla velocità di deposizione delle uova. (Effetto non cumulabile)"
+  },
+  "GYM_BlueSkyDragon_otomo": {
+    "localized_name": "Perfezione impeccabile",
+    "description": "Immunità a tutte le alterazioni di stato Riduzione del danno di tutti gli attributi: 15.0% Incremento della velocità di movimento: +20.0% Resistenza massima: +50.0%"
+  },
+  "GYM_ElecPanda_Otomo": {
+    "localized_name": "All'attacco!",
+    "description": "Attacco e Difesa +50.0% mentre attacca con l'abilità compagno Quando è in squadra, alla sconfitta di un nemico, 10% di probabilità di ottenere denaro. (Effetto non cumulabile)"
+  },
+  "GYM_Horus_otomo": {
+    "localized_name": "Signore delle sabbie",
+    "description": "Quando è in squadra, la quantità di prove della taglia ottenute aumenta di +100.0%. (Effetto non cumulabile) Quando combatte insieme a te, tutti gli atti illeciti diventano legali."
+  },
+  "GYM_LilyQueen_otomo": {
+    "localized_name": "Incoraggiamento sincero",
+    "description": "Quando l'abilità compagno è attiva, il bersaglio delle cure aumenta l'attacco di +50.0% per 30 secondi."
+  },
+  "GYM_MoonQueen_otomo": {
+    "localized_name": "Luna del fiore folle",
+    "description": "Di notte, velocità di movimento del giocatore +15.0% (Effetto non cumulabile) Danni degli attacchi ravvicinati del giocatore +20.0% (Effetto non cumulabile) Velocità degli attacchi ravvicinati del giocatore +20.0% (Effetto non cumulabile)"
+  },
+  "GYM_NAME_Desert": {
+    "localized_name": "Leader della Milizia volontaria di Palpagos",
+    "description": "Attacco +20.0% MoveSpeed +10.0%"
+  },
+  "GYM_NAME_Forest": {
+    "localized_name": "Fondatrice dell'Ente per la tutela dei Pal",
+    "description": "Attacco +20.0% MoveSpeed +10.0%"
+  },
+  "GYM_NAME_Meadow": {
+    "localized_name": "Leader del Sindacato di Rayne",
+    "description": "Attacco +20.0% Incremento della velocità di movimento: +10.0%"
+  },
+  "GYM_NAME_Sakurajima": {
+    "localized_name": "Leader del clan dei fiori di luna",
+    "description": "Attacco +20.0% MoveSpeed +10.0%"
+  },
+  "GYM_NAME_Snow": {
+    "localized_name": "Comandante della Squadra per la ricerca genetica",
+    "description": "Attacco +20.0% MoveSpeed +10.0%"
+  },
+  "GYM_NAME_Viking": {
+    "localized_name": "Capo del popolo della rovina",
+    "description": "Attacco +20.0% MoveSpeed +10.0%"
+  },
+  "GYM_NAME_Volcano": {
+    "localized_name": "Capo spirituale della Congrega del fuoco perenne",
+    "description": "Attacco +20.0% MoveSpeed +10.0%"
+  },
+  "GYM_ThunderDragonMan_otomo": {
+    "localized_name": "Ritmo primordiale",
+    "description": "Alterazione di stato |In fiamme|: Immune Per ogni secondo di danza del giocatore, attacco e difesa di Axel & Orserk +1.0% Questo effetto è incrementabile fino a 30 volte. Trascorsi 10 secondi dall'ultimo incremento, perde 3 incrementi al secondo."
+  },
+  "GrassBoss": {
+    "localized_name": "Dammelo subito!",
+    "description": "Quando è in squadra, la quantità di oggetti ottenuta sconfiggendo i nemici aumenta di +30.0%. (Effetto non cumulabile) Quando è in squadra, sconfiggendo un nemico hai il 10% di possibilità di ottenere del denaro. (Effetto non cumulabile)"
+  },
+  "HP_ACC_up1": {
+    "localized_name": "Aumento dei PV Liv. 1",
+    "description": "PV massimi +10.0%"
+  },
+  "HP_ACC_up2": {
+    "localized_name": "Aumento dei PV Liv. 2",
+    "description": "PV massimi +15.0%"
+  },
+  "HP_ACC_up3": {
+    "localized_name": "Aumento dei PV Liv. 3",
+    "description": "PV massimi +20.0%"
+  },
+  "HP_ACC_up4": {
+    "localized_name": "Aumento dei PV Liv. 4",
+    "description": "PV massimi +25.0%"
+  },
+  "Invader": {
+    "localized_name": "Invasore",
+    "description": "Incremento del danno di attributo oscurità: 30.0% Incremento del danno di attributo drago: 30.0%"
+  },
+  "Invalid_ToxicGas_EquipSkill": {
+    "localized_name": "Immunità al gas velenoso",
+    "description": "InvalidToxicGas"
+  },
+  "JumpCount_Increase1": {
+    "localized_name": "Numero di salti +1",
+    "description": "Numero di salti +1"
+  },
+  "JumpCount_Increase2": {
+    "localized_name": "Numero di salti +2",
+    "description": "Numero di salti +2"
+  },
+  "JumpCount_Increase3": {
+    "localized_name": "Numero di salti +3",
+    "description": "Numero di salti +3"
+  },
+  "JumpPower_Increase": {
+    "localized_name": "Potenziamento salto",
+    "description": "Potenziamento salto"
+  },
+  "Legend": {
+    "localized_name": "Leggenda",
+    "description": "Attacco +20.0% Difesa +20.0% Incremento della velocità di movimento: +20.0%"
+  },
+  "MaxInventoryWeight_up": {
+    "localized_name": "Aumento capacità trasporto Liv. 1",
+    "description": "Peso trasportabile +50.0%"
+  },
+  "MaxInventoryWeight_up2": {
+    "localized_name": "Aumento capacità trasporto Liv. 2",
+    "description": "Peso trasportabile +150.0%"
+  },
+  "MaxInventoryWeight_up3": {
+    "localized_name": "Aumento capacità trasporto Liv. 3",
+    "description": "Peso trasportabile +200.0%"
+  },
+  "MaxInventoryWeight_up_Equip_1": {
+    "localized_name": "Aumento capacità trasporto Liv. 1",
+    "description": "Peso trasportabile +50.0%"
+  },
+  "MaxInventoryWeight_up_Equip_2": {
+    "localized_name": "Aumento capacità trasporto Liv. 2",
+    "description": "Peso trasportabile +100.0%"
+  },
+  "MaxInventoryWeight_up_Equip_3": {
+    "localized_name": "Aumento capacità trasporto Liv. 3",
+    "description": "Peso trasportabile +200.0%"
+  },
+  "MaxInventoryWeight_up_Equip_4": {
+    "localized_name": "Aumento capacità trasporto Liv. 4",
+    "description": "Peso trasportabile +300.0%"
+  },
+  "MiniNushi": {
+    "localized_name": "Pezzo grosso",
+    "description": "Incremento del danno di attributo acqua: 5.0% Incremento del danno di attributo ghiaccio: 5.0% Difesa +5.0%"
+  },
+  "MoveSpeed_up_1": {
+    "localized_name": "Rapidità",
+    "description": "Incremento della velocità di movimento: +10.0%"
+  },
+  "MoveSpeed_up_2": {
+    "localized_name": "Velocista",
+    "description": "Incremento della velocità di movimento: +20.0%"
+  },
+  "MoveSpeed_up_3": {
+    "localized_name": "Velocità divina",
+    "description": "Incremento della velocità di movimento: +30.0%"
+  },
+  "MutationPal_Babysitter": {
+    "localized_name": "Babysitter",
+    "description": "Quando è nella base, velocità di deposizione delle uova dei Pal assegnati al ranch per Pal +30.0%, velocità di schiusa +30.0%"
+  },
+  "MutationPal_ExplosionResist": {
+    "localized_name": "Corazzato",
+    "description": "Immunità ai danni da esplosione"
+  },
+  "MutationPal_Immortal": {
+    "localized_name": "Immortale",
+    "description": "Assorbe 5.0% del danno inflitto, curando i PV. Recupero naturale dei PV dei Pal +100.0% Attacco +15.0%"
+  },
+  "MutationPal_Mutant": {
+    "localized_name": "Mutazione idiosincratica",
+    "description": "Recupero naturale dei PV di Pal e giocatore +50.0% Difesa +25.0% Alterazione di stato |Veleno|: Immune Alterazione di stato |In fiamme|: Immune"
+  },
+  "NightOwl": {
+    "localized_name": "Nottambulo",
+    "description": "Sta in piedi tutta la notte, e quindi dorme di giorno."
+  },
+  "Nocturnal": {
+    "localized_name": "Insonnia",
+    "description": "La notte prosegue le attività senza bisogno di dormire."
+  },
+  "NonKilling": {
+    "localized_name": "Pietà",
+    "description": "Per i pacifisti. La salute del bersaglio non può scendere sotto 1."
+  },
+  "Noukin": {
+    "localized_name": "Tutto muscoli",
+    "description": "Attacco +30.0% Velocità delle attività -50.0%"
+  },
+  "Nushi": {
+    "localized_name": "Dominatore",
+    "description": "Incremento del danno di attributo acqua: 20.0% Incremento del danno di attributo ghiaccio: 20.0% Difesa +20.0%"
+  },
+  "OctaviaArmorVampire": {
+    "localized_name": "Potere del sangue",
+    "description": "Assorbe 1.0% del danno inflitto, curando i PV."
+  },
+  "PAL_ALLAttack_down1": {
+    "localized_name": "Codardia",
+    "description": "Attacco -10.0%"
+  },
+  "PAL_ALLAttack_down2": {
+    "localized_name": "Piedi di piombo",
+    "description": "Attacco -20.0%"
+  },
+  "PAL_ALLAttack_up1": {
+    "localized_name": "Animo prode",
+    "description": "Attacco +10.0%"
+  },
+  "PAL_ALLAttack_up2": {
+    "localized_name": "Animo feroce",
+    "description": "Attacco +20.0%"
+  },
+  "PAL_ALLAttack_up3": {
+    "localized_name": "Divinità feroce",
+    "description": "Attacco +30.0% Difesa +5.0%"
+  },
+  "PAL_CorporateSlave": {
+    "localized_name": "Crumiro",
+    "description": "Velocità delle attività +30.0% Attacco -30.0%"
+  },
+  "PAL_FullStomach_Down_1": {
+    "localized_name": "Frugalità",
+    "description": "Resistenza al calo della sazietà <NumBlue_13>+10.0%</>"
+  },
+  "PAL_FullStomach_Down_2": {
+    "localized_name": "Sempre a dieta",
+    "description": "Resistenza al calo della sazietà <NumBlue_13>+15.0%</>"
+  },
+  "PAL_FullStomach_Down_3": {
+    "localized_name": "Digiuno totale",
+    "description": "Resistenza al calo della sazietà <NumBlue_13>+20.0%</>"
+  },
+  "PAL_FullStomach_Up_1": {
+    "localized_name": "Fame vorace",
+    "description": "Calo della sazietà <NumRed_13>+10.0%</>"
+  },
+  "PAL_FullStomach_Up_2": {
+    "localized_name": "Pozzo senza fondo",
+    "description": "Calo della sazietà <NumRed_13>+15.0%</>"
+  },
+  "PAL_Sanity_Down_1": {
+    "localized_name": "Atteggiamento positivo",
+    "description": "Resistenza al calo dei punti SAN <NumBlue_13>+10.0%</>"
+  },
+  "PAL_Sanity_Down_2": {
+    "localized_name": "Stacanovismo",
+    "description": "Resistenza al calo dei punti SAN <NumBlue_13>+15.0%</>"
+  },
+  "PAL_Sanity_Down_3": {
+    "localized_name": "Spirito inamovibile",
+    "description": "Resistenza al calo dei punti SAN <NumBlue_13>+20.0%</>"
+  },
+  "PAL_Sanity_Up_1": {
+    "localized_name": "Irrequietezza",
+    "description": "Calo dei punti SAN <NumRed_13>+10.0%</>"
+  },
+  "PAL_Sanity_Up_2": {
+    "localized_name": "Nichilismo",
+    "description": "Calo dei punti SAN <NumRed_13>+15.0%</>"
+  },
+  "PAL_SpiritualInst": {
+    "localized_name": "it_Text",
+    "description": "Velocità delle attività -10.0% Difesa -10.0%"
+  },
+  "PAL_conceited": {
+    "localized_name": "Vanità",
+    "description": "Velocità delle attività +10.0% Difesa -10.0%"
+  },
+  "PAL_masochist": {
+    "localized_name": "Masochismo",
+    "description": "Difesa +15.0% Attacco -15.0%"
+  },
+  "PAL_oraora": {
+    "localized_name": "Arroganza",
+    "description": "Attacco +10.0% Difesa -10.0%"
+  },
+  "PAL_rude": {
+    "localized_name": "Brutalità",
+    "description": "Attacco +15.0% Velocità delle attività -10.0%"
+  },
+  "PAL_sadist": {
+    "localized_name": "Sadismo",
+    "description": "Attacco +15.0% Difesa -15.0%"
+  },
+  "PalExp_Increase_1_Otomo_Only_Equip": {
+    "localized_name": "Aumento dell'esperienza dei Pal Liv. 1",
+    "description": "PalExp_Increase +30.0%"
+  },
+  "PalExp_Increase_2_Otomo_Only_Equip": {
+    "localized_name": "Aumento dell'esperienza dei Pal Liv. 2",
+    "description": "PalExp_Increase +40.0%"
+  },
+  "PalExp_Increase_3_Otomo_Only_Equip": {
+    "localized_name": "Aumento dell'esperienza dei Pal Liv. 3",
+    "description": "PalExp_Increase +50.0%"
+  },
+  "PlayerSP_DecreaseRate_Passive": {
+    "localized_name": "Anti-stanchezza",
+    "description": "Riduzione del consumo di resistenza del giocatore +5,0%"
+  },
+  "Rare": {
+    "localized_name": "Fortunato",
+    "description": "Attacco +15.0% Difesa +15.0% Velocità delle attività +20.0%"
+  },
+  "ReloadSpeedUp_Passive": {
+    "localized_name": "Maestro della ricarica",
+    "description": "Velocità di ricarica del giocatore +4.0%"
+  },
+  "RideJumpCount_Increase1": {
+    "localized_name": "Corpo leggero",
+    "description": "Numero di salti mentre cavalchi +1"
+  },
+  "RideJumpCount_Increase2": {
+    "localized_name": "Salti volanti",
+    "description": "Numero di salti mentre cavalchi +2"
+  },
+  "SakurajimaBoss": {
+    "localized_name": "Lama dello splendore lunare",
+    "description": "Di notte, velocità di movimento del giocatore +15.0% (Effetto non cumulabile) Quando combatte insieme a te, gli attacchi ravvicinati del giocatore non consumano resistenza e sono sempre colpi critici."
+  },
+  "SalePrice_Down_1": {
+    "localized_name": "Malandato",
+    "description": "Peggioramento delle vendite: -10.0%"
+  },
+  "SalePrice_Up_1": {
+    "localized_name": "Nobile",
+    "description": "Miglioramento delle vendite: +5.0%"
+  },
+  "SalePrice_Up_2": {
+    "localized_name": "Ottimo pedigree",
+    "description": "Miglioramento delle vendite: +3.0%"
+  },
+  "Salvation": {
+    "localized_name": "Salvatore",
+    "description": "Incremento del danno non elementale: 30.0% Incremento del danno di attributo erba: 30.0%"
+  },
+  "SelfDeathAddItemDrop_up_1": {
+    "localized_name": "Condivisione",
+    "description": "Oggetti ottenuti da questo Pal +15.0%"
+  },
+  "SelfDeathAddItemDrop_up_2": {
+    "localized_name": "Servizio spirituale",
+    "description": "Oggetti ottenuti da questo Pal +50.0%"
+  },
+  "SelfDeathAddItemDrop_up_3": {
+    "localized_name": "Danza munifica",
+    "description": "Oggetti ottenuti da questo Pal +100.0%"
+  },
+  "SnowBoss": {
+    "localized_name": "Ristrutturazione genetica",
+    "description": "I punti SAN non diminuiscono. Quando è nella base, +30.0% alla velocità di ricerca. (Effetto non cumulabile) Quando è nella base, +2.0% alla probabilità di mutazioni. (Effetto non cumulabile)"
+  },
+  "SnowTigerBeastman_otomo": {
+    "localized_name": "Determinazione incrollabile",
+    "description": "Immunità al tentennamento Immunità al respingimento Quando attacca con l'abilità compagno, attacco e difesa di Bjorn e Bastigor +30.0% per 15 secondi. (Effetto non cumulabile)"
+  },
+  "SorajimaBoss": {
+    "localized_name": "Come uno specchio d'acqua",
+    "description": "Immunità a tutte le alterazioni di stato +500.0% alla velocità di recupero naturale dei PV Il danno diventa tanto più alto quanto più alti sono i tuoi PV (fino a un massimo di +50.0%)"
+  },
+  "SphereModule_Curve": {
+    "localized_name": "Curva sfera +1",
+    "description": null
+  },
+  "SphereModule_Curve2": {
+    "localized_name": "Sfera slider",
+    "description": null
+  },
+  "SphereModule_Heavy": {
+    "localized_name": "Peso sfera +1",
+    "description": null
+  },
+  "SphereModule_Homing": {
+    "localized_name": "Sfera a ricerca",
+    "description": null
+  },
+  "SphereModule_Sniper": {
+    "localized_name": "Gittata sfera +1",
+    "description": null
+  },
+  "SphereModule_Sniper2": {
+    "localized_name": "Gittata sfera +2",
+    "description": null
+  },
+  "Stamina_Down_1": {
+    "localized_name": "Recluso",
+    "description": "Resistenza massima: -25.0% *Solo per i Pal che puoi cavalcare."
+  },
+  "Stamina_Up_1": {
+    "localized_name": "Resistenza infinita",
+    "description": "Resistenza massima: +50.0% *Solo per i Pal che puoi cavalcare"
+  },
+  "Stamina_Up_2": {
+    "localized_name": "Energia della gioventù",
+    "description": "Resistenza massima: +25.0% *Solo per i Pal che puoi cavalcare"
+  },
+  "Stamina_Up_3": {
+    "localized_name": "Moto perpetuo",
+    "description": "Resistenza massima: +75.0% *Solo per i Pal che puoi cavalcare"
+  },
+  "StonDrop_Boost_1": {
+    "localized_name": "Bonus attività mineraria Liv. 1",
+    "description": "Modesto aumento di pietre e minerali ottenuti"
+  },
+  "StonDrop_Boost_2": {
+    "localized_name": "Bonus attività mineraria Liv. 2",
+    "description": "Aumento di pietre e minerali ottenuti"
+  },
+  "StonDrop_Boost_3": {
+    "localized_name": "Bonus attività mineraria Liv. 3",
+    "description": "Buon aumento di pietre e minerali ottenuti"
+  },
+  "StonDrop_Boost_4": {
+    "localized_name": "Bonus attività mineraria Liv. 4",
+    "description": "Considerevole aumento di pietre e minerali ottenuti"
+  },
+  "StonDrop_Boost_5": {
+    "localized_name": "Bonus attività mineraria Liv. 5",
+    "description": "Enorme aumento di pietre e minerali ottenuti"
+  },
+  "StonWoodDrop_Boost": {
+    "localized_name": "Bonus segheria e attività mineraria",
+    "description": "Considerevole aumento di legno, pietre e minerali ottenuti"
+  },
+  "SwimSpeed_up_1": {
+    "localized_name": "Nuoto aggraziato",
+    "description": "Incremento della velocità di movimento sull'acqua: +30.0%"
+  },
+  "SwimSpeed_up_2": {
+    "localized_name": "Gran nuotatore",
+    "description": "Incremento della velocità di movimento sull'acqua: +40.0%"
+  },
+  "SwimSpeed_up_3": {
+    "localized_name": "Dio delle onde",
+    "description": "Incremento della velocità di movimento sull'acqua: +50.0%"
+  },
+  "TemperatureResist_Cold1": {
+    "localized_name": "Resistenza al freddo Liv. 1",
+    "description": "TemperatureResist_Cold +1.0"
+  },
+  "TemperatureResist_Cold2": {
+    "localized_name": "Resistenza al freddo Liv. 2",
+    "description": "TemperatureResist_Cold +2.0"
+  },
+  "TemperatureResist_Cold3": {
+    "localized_name": "Resistenza al freddo Liv. 3",
+    "description": "TemperatureResist_Cold +3.0"
+  },
+  "TemperatureResist_Heat1": {
+    "localized_name": "Resistenza al calore Liv. 1",
+    "description": "TemperatureResist_Heat +1.0"
+  },
+  "TemperatureResist_Heat1Cold1": {
+    "localized_name": "Resistenza al calore Liv. 1 / Resistenza al freddo Liv. 1",
+    "description": "TemperatureResist_Cold +1.0 TemperatureResist_Heat +1.0"
+  },
+  "TemperatureResist_Heat2": {
+    "localized_name": "Resistenza al calore Liv. 2",
+    "description": "TemperatureResist_Heat +2.0"
+  },
+  "TemperatureResist_Heat2Cold2": {
+    "localized_name": "Resistenza al calore Liv. 2 / Resistenza al freddo Liv. 2",
+    "description": "TemperatureResist_Cold +2.0 TemperatureResist_Heat +2.0"
+  },
+  "TemperatureResist_Heat3": {
+    "localized_name": "Resistenza al calore Liv. 3",
+    "description": "TemperatureResist_Heat +3.0"
+  },
+  "TemperatureResist_Heat3Cold3": {
+    "localized_name": "Resistenza al calore Liv. 3 / Resistenza al freddo Liv. 3",
+    "description": "TemperatureResist_Cold +3.0 TemperatureResist_Heat +3.0"
+  },
+  "Test_PalEgg_HatchingSpeed_Up": {
+    "localized_name": "Filantropo",
+    "description": "Quando assegnato al ranch per Pal, aumenta di 100.0% la velocità di generazione delle uova."
+  },
+  "TrainerATK_UP_1": {
+    "localized_name": "Maestria negli assalti",
+    "description": "Incremento attacco del giocatore: 10.0%"
+  },
+  "TrainerDEF_UP_1": {
+    "localized_name": "Padronanza della difesa",
+    "description": "Incremento difesa del giocatore: 10.0%"
+  },
+  "TrainerLogging_up1": {
+    "localized_name": "Maestria falegnameria",
+    "description": "Incremento efficienza nel tagliare la legna del giocatore: 25.0%"
+  },
+  "TrainerMining_up1": {
+    "localized_name": "Maestria estrazione",
+    "description": "Incremento efficienza estrattiva del giocatore: 25.0%"
+  },
+  "TrainerWorkSpeed_UP_1": {
+    "localized_name": "Gran motivatore",
+    "description": "Incremento velocità delle attività del giocatore: 25.0%"
+  },
+  "Vampire": {
+    "localized_name": "Vampiro",
+    "description": "Assorbe 5.0% del danno inflitto, curando i PV. Quando scende la notte, continua le sue attività senza dormire."
+  },
+  "VikingBoss": {
+    "localized_name": "Tenacia assoluta",
+    "description": "Immunità al tentennamento Immunità al respingimento Quando ricevi danni letali resisti con 1 PV, per 10 secondi diventi invincibile e il tuo attacco aumenta di +100.0%. Al termine di questo effetto, rimani in fin di vita."
+  },
+  "Witch": {
+    "localized_name": "Strega",
+    "description": "Incremento del danno di attributo oscurità: 30.0% Incremento del danno di attributo ghiaccio: 30.0%"
+  },
+  "WoodDrop_Boost_1": {
+    "localized_name": "Bonus segheria Liv. 1",
+    "description": "Modesto aumento del legno ottenuto"
+  },
+  "WoodDrop_Boost_2": {
+    "localized_name": "Bonus segheria Liv. 2",
+    "description": "Aumento del legno ottenuto"
+  },
+  "WoodDrop_Boost_3": {
+    "localized_name": "Bonus segheria Liv. 3",
+    "description": "Buon aumento del legno ottenuto"
+  },
+  "WoodDrop_Boost_4": {
+    "localized_name": "Bonus segheria Liv. 4",
+    "description": "Considerevole aumento del legno ottenuto"
+  },
+  "WoodDrop_Boost_5": {
+    "localized_name": "Bonus segheria Liv. 5",
+    "description": "Enorme aumento del legno ottenuto"
+  },
+  "WorkSpeed_ACC_up1": {
+    "localized_name": "Velocità attività Liv. 1",
+    "description": "Velocità delle attività +10.0%"
+  },
+  "WorkSpeed_ACC_up2": {
+    "localized_name": "Velocità attività Liv. 2",
+    "description": "Velocità delle attività +15.0%"
+  },
+  "WorkSpeed_ACC_up3": {
+    "localized_name": "Velocità attività Liv. 3",
+    "description": "Velocità delle attività +20.0%"
+  },
+  "WorkSpeed_ACC_up4": {
+    "localized_name": "Velocità attività Liv. 4",
+    "description": "Velocità delle attività +25.0%"
+  },
+  "WorkSuitabilityAddRank_MonsterFarm_1": {
+    "localized_name": "Principiante dell'allevamento",
+    "description": "Allevamento - Attività possibili - +1"
+  },
+  "WorkSuitabilityAddRank_MonsterFarm_2": {
+    "localized_name": "Genio dell'allevamento",
+    "description": "Allevamento - Attività possibili - +2"
+  },
+  "WorldTreeDragon": {
+    "localized_name": "Omeostasi",
+    "description": "Aumenta il recupero naturale dei PV dei Pal di +1000.0% mentre lo cavalchi, e rende il giocatore immune agli attacchi dei nemici (ma ancora vulnerabile alla morte istantanea). Puoi avvicinarti a legno e rocce dell'albero del mondo senza distruggerli."
+  },
+  "WorldTree_ATK": {
+    "localized_name": "Lama sacra a doppio filo",
+    "description": "Attacco +50.0% Difesa -30.0% Gli alberi e le rocce dell'area dell'albero del mondo non scompaiono quando ti avvicini"
+  },
+  "WorldTree_ATK_DEF": {
+    "localized_name": "Divinità distruttrice",
+    "description": "Attacco +40.0% Difesa +20.0% PV massimi -50.0% Gli alberi e le rocce dell'area dell'albero del mondo non scompaiono quando ti avvicini"
+  },
+  "WorldTree_CraftSpeed": {
+    "localized_name": "Mano del diavolo",
+    "description": "Velocità delle attività <NumBlue_13>+</>90.0<NumBlue_13>%</> Calo dei punti SAN <NumRed_13>+15.0%</> Puoi avvicinarti a legno e rocce dell'albero del mondo senza distruggerli."
+  },
+  "WorldTree_DEF": {
+    "localized_name": "Muro vivente del santuario",
+    "description": "Difesa +50.0% Attacco -30.0% Gli alberi e le rocce dell'area dell'albero del mondo non scompaiono quando ti avvicini"
+  },
+  "WorldTree_FullStomach": {
+    "localized_name": "Raccolto dell'albero sacro",
+    "description": "Resistenza al calo della sazietà +50,0% PV massimi -20.0% Puoi avvicinarti a legno e rocce dell'albero del mondo senza distruggerli."
+  },
+  "WorldTree_MoveSpeed": {
+    "localized_name": "Salto dimensionale",
+    "description": "Incremento della velocità di movimento <NumBlue_13>+</>50.0<NumBlue_13>%</> Resistenza al calo della sazietà <NumRed_13>+15.0%</> Puoi avvicinarti a legno e rocce dell'albero del mondo senza distruggerli."
+  },
+  "WorldTree_Sanity": {
+    "localized_name": "Savio eremita",
+    "description": "Resistenza al calo dei punti SAN <NumBlue_13>+50.0%</> Velocità delle attività -20.0<NumRed_13>%</> Puoi avvicinarti a legno e rocce dell'albero del mondo senza distruggerli."
+  },
+  "YakushimaDagameBoost_Magic_Equip": {
+    "localized_name": "Potere sacro - Magia",
+    "description": "DamageUpIfEquipped_YakushimaMagicWeapon +20.0%"
+  },
+  "YakushimaDagameBoost_Melee_Equip": {
+    "localized_name": "Potere sacro - Mischia",
+    "description": "DamageUpIfEquipped_YakushimaMeleeWeapon +20.0%"
+  },
+  "YakushimaDagameBoost_Ranged_Equip": {
+    "localized_name": "Potere sacro - A distanza",
+    "description": "DamageUpIfEquipped_YakushimaRangedWeapon +20.0%"
+  },
+  "YakushimaDagameBoost_Summon_Equip": {
+    "localized_name": "Potere sacro - Evocazione",
+    "description": "DamageUpIfEquipped_YakushimaSummonWeapon +20.0%"
+  },
+  "YakushimaProtection_Equip": {
+    "localized_name": "Protezione sacra",
+    "description": "ForYakushimaDefenceRate +30.0%"
+  },
+  "defense_ACC_up1": {
+    "localized_name": "Aumento della difesa Liv. 1",
+    "description": "Difesa +10.0%"
+  },
+  "defense_ACC_up2": {
+    "localized_name": "Aumento della difesa Liv. 2",
+    "description": "Difesa +15.0%"
+  },
+  "defense_ACC_up3": {
+    "localized_name": "Aumento della difesa Liv. 3",
+    "description": "Difesa +20.0%"
+  },
+  "defense_ACC_up4": {
+    "localized_name": "Aumento della difesa Liv. 4",
+    "description": "Difesa +25.0%"
+  }
+}

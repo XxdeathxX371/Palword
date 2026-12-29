@@ -1,0 +1,1754 @@
+{
+  "AirDash_1": {
+    "localized_name": "空中衝刺+1",
+    "description": "空中衝刺+1"
+  },
+  "AirDash_2": {
+    "localized_name": "空中衝刺+2",
+    "description": "空中衝刺+2"
+  },
+  "AirDash_3": {
+    "localized_name": "空中衝刺+3",
+    "description": "空中衝刺+3"
+  },
+  "AirDash_4": {
+    "localized_name": "空中衝刺+4",
+    "description": "空中衝刺+4"
+  },
+  "Alien": {
+    "localized_name": "未知生物細胞",
+    "description": "攻擊力+10.0% 火屬性傷害減少15.0% 雷屬性傷害減少15.0%"
+  },
+  "Attack_ACC_up1": {
+    "localized_name": "提升攻擊 Lv1",
+    "description": "攻擊 +5.0%"
+  },
+  "Attack_ACC_up1_Armor": {
+    "localized_name": "提升攻擊(小) Lv1",
+    "description": "攻擊 +3.0%"
+  },
+  "Attack_ACC_up1_Otomo_Only_Equip": {
+    "localized_name": "帕魯攻擊力增加 Lv1",
+    "description": "攻擊 +4.0%"
+  },
+  "Attack_ACC_up2": {
+    "localized_name": "提升攻擊 Lv2",
+    "description": "攻擊 +10.0%"
+  },
+  "Attack_ACC_up2_Armor": {
+    "localized_name": "提升攻擊(小) Lv2",
+    "description": "攻擊 +6.0%"
+  },
+  "Attack_ACC_up2_Otomo_Only_Equip": {
+    "localized_name": "帕魯攻擊力增加 Lv2",
+    "description": "攻擊 +8.0%"
+  },
+  "Attack_ACC_up3": {
+    "localized_name": "提升攻擊 Lv3",
+    "description": "攻擊 +15.0%"
+  },
+  "Attack_ACC_up3_Armor": {
+    "localized_name": "提升攻擊(小) Lv3",
+    "description": "攻擊 +9.0%"
+  },
+  "Attack_ACC_up3_Otomo_Only_Equip": {
+    "localized_name": "帕魯攻擊力增加 Lv3",
+    "description": "攻擊 +12.0%"
+  },
+  "Attack_ACC_up4": {
+    "localized_name": "提升攻擊 Lv4",
+    "description": "攻擊 +20.0%"
+  },
+  "Attack_ACC_up4_Armor": {
+    "localized_name": "提升攻擊(小) Lv4",
+    "description": "攻擊 +12.0%"
+  },
+  "Attack_ACC_up4_Otomo_Only_Equip": {
+    "localized_name": "帕魯攻擊力增加 Lv4",
+    "description": "攻擊 +16.0%"
+  },
+  "AutoHPRegeneRate_Passive": {
+    "localized_name": "療癒教練",
+    "description": "玩家的生命值自然恢復量+5.0%"
+  },
+  "AvoidDurationUp_EquipSkill_2": {
+    "localized_name": "閃避無敵時間增加",
+    "description": "AvoidDurationUp_EquipSkill +20.0%"
+  },
+  "BossDefeatReward_AmaterasuWolf_Dark": {
+    "localized_name": "增強暗屬性傷害 小",
+    "description": "提升暗屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_Anubis": {
+    "localized_name": "增強地屬性傷害 小",
+    "description": "提升地屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_BadCatgirl": {
+    "localized_name": "增強暗屬性傷害 小",
+    "description": "提升暗屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_BerryGoat_Dark": {
+    "localized_name": "增強草屬性傷害 中",
+    "description": "提升草屬性攻擊傷害2.0%"
+  },
+  "BossDefeatReward_BlackMetalDragon": {
+    "localized_name": "增強龍屬性傷害 中",
+    "description": "提升龍屬性攻擊傷害2.0%"
+  },
+  "BossDefeatReward_BlackPuppy": {
+    "localized_name": "增強暗屬性傷害 小",
+    "description": "提升暗屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_BlueDragon": {
+    "localized_name": "增強水屬性傷害 小",
+    "description": "提升水屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_BlueThunderHorse": {
+    "localized_name": "增強雷屬性傷害 中",
+    "description": "提升雷屬性攻擊傷害2.0%"
+  },
+  "BossDefeatReward_BlueberryFairy": {
+    "localized_name": "增強草屬性傷害 中",
+    "description": "提升草屬性攻擊傷害2.0%"
+  },
+  "BossDefeatReward_CactusDoll": {
+    "localized_name": "增強草屬性傷害 小",
+    "description": "提升草屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_CaptainPenguin": {
+    "localized_name": "增強水屬性傷害 小",
+    "description": "提升水屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_CatMage": {
+    "localized_name": "增強暗屬性傷害 小",
+    "description": "提升暗屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_CatVampire": {
+    "localized_name": "增強暗屬性傷害 小",
+    "description": "提升暗屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_CubeTurtle": {
+    "localized_name": "增強地屬性傷害 小",
+    "description": "提升地屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_CubeTurtle_Neutral": {
+    "localized_name": "增強無屬性傷害 中",
+    "description": "提升無屬性攻擊傷害2.0%"
+  },
+  "BossDefeatReward_DarkScorpion": {
+    "localized_name": "增強暗屬性傷害 小",
+    "description": "提升暗屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_DarkScorpion_Ground": {
+    "localized_name": "增強地屬性傷害 小",
+    "description": "提升地屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_DomeArmorDragon": {
+    "localized_name": "增強龍屬性傷害 大",
+    "description": "提升龍屬性攻擊傷害3.0%"
+  },
+  "BossDefeatReward_ElecLizard": {
+    "localized_name": "增強雷屬性傷害 小",
+    "description": "提升雷屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_ElecPanda": {
+    "localized_name": "增強雷屬性傷害 中",
+    "description": "提升雷屬性攻擊傷害2.0%"
+  },
+  "BossDefeatReward_ElecSnail": {
+    "localized_name": "增強雷屬性傷害 小",
+    "description": "提升雷屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_FairyDragon": {
+    "localized_name": "增強龍屬性傷害 小",
+    "description": "提升龍屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_FengyunDeeper": {
+    "localized_name": "增強無屬性傷害 小",
+    "description": "提升無屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_FengyunDeeper_Electric": {
+    "localized_name": "增強雷屬性傷害 中",
+    "description": "提升雷屬性攻擊傷害2.0%"
+  },
+  "BossDefeatReward_FireKirin": {
+    "localized_name": "增強火屬性傷害 小",
+    "description": "提升火屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_FlameBuffalo": {
+    "localized_name": "增強火屬性傷害 小",
+    "description": "提升火屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_FlowerDinosaur_Electric": {
+    "localized_name": "增強雷屬性傷害 小",
+    "description": "提升雷屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_FlowerDoll": {
+    "localized_name": "增強草屬性傷害 小",
+    "description": "提升草屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_FoxExorcist": {
+    "localized_name": "增強火屬性傷害 中",
+    "description": "提升火屬性攻擊傷害2.0%"
+  },
+  "BossDefeatReward_FoxMage": {
+    "localized_name": "增強火屬性傷害 小",
+    "description": "提升火屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_GhostDragon": {
+    "localized_name": "增強龍屬性傷害 中",
+    "description": "提升龍屬性攻擊傷害2.0%"
+  },
+  "BossDefeatReward_GhostRabbit": {
+    "localized_name": "增強暗屬性傷害 小",
+    "description": "提升暗屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_GoldenHorse": {
+    "localized_name": "增強地屬性傷害 中",
+    "description": "提升地屬性攻擊傷害2.0%"
+  },
+  "BossDefeatReward_GrassGolem": {
+    "localized_name": "增強草屬性傷害 中",
+    "description": "提升草屬性攻擊傷害2.0%"
+  },
+  "BossDefeatReward_GrassGolem_Dark": {
+    "localized_name": "增強暗屬性傷害 中",
+    "description": "提升暗屬性攻擊傷害2.0%"
+  },
+  "BossDefeatReward_GrassMammoth": {
+    "localized_name": "增強草屬性傷害 中",
+    "description": "提升草屬性攻擊傷害2.0%"
+  },
+  "BossDefeatReward_GrassPanda_Electric": {
+    "localized_name": "增強雷屬性傷害 小",
+    "description": "提升雷屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_GrassRabbitMan": {
+    "localized_name": "增強草屬性傷害 小",
+    "description": "提升草屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_GrimGirl": {
+    "localized_name": "增強暗屬性傷害 小",
+    "description": "提升暗屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_HawkBird": {
+    "localized_name": "增強無屬性傷害 小",
+    "description": "提升無屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_HerculesBeetle": {
+    "localized_name": "增強地屬性傷害 小",
+    "description": "提升地屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_HerculesBeetle_Ground": {
+    "localized_name": "增強地屬性傷害 中",
+    "description": "提升地屬性攻擊傷害2.0%"
+  },
+  "BossDefeatReward_Horus_Water": {
+    "localized_name": "增強水屬性傷害 中",
+    "description": "提升水屬性攻擊傷害2.0%"
+  },
+  "BossDefeatReward_IceFox": {
+    "localized_name": "增強冰屬性傷害 小",
+    "description": "提升冰屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_IceHorse": {
+    "localized_name": "增強冰屬性傷害 大",
+    "description": "提升冰屬性攻擊傷害3.0%"
+  },
+  "BossDefeatReward_IceHorse_Dark": {
+    "localized_name": "增強暗屬性傷害 小",
+    "description": "提升暗屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_IceNarwhal": {
+    "localized_name": "增強冰屬性傷害 大",
+    "description": "提升冰屬性攻擊傷害3.0%"
+  },
+  "BossDefeatReward_IceNarwhal_Fire": {
+    "localized_name": "增強火屬性傷害 大",
+    "description": "提升火屬性攻擊傷害3.0%"
+  },
+  "BossDefeatReward_JetDragon": {
+    "localized_name": "增強龍屬性傷害 大",
+    "description": "提升龍屬性攻擊傷害3.0%"
+  },
+  "BossDefeatReward_KabukiMan": {
+    "localized_name": "增強火屬性傷害 中",
+    "description": "提升火屬性攻擊傷害2.0%"
+  },
+  "BossDefeatReward_KingAlpaca": {
+    "localized_name": "增強無屬性傷害 小",
+    "description": "提升無屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_KingAlpaca_Ice": {
+    "localized_name": "增強冰屬性傷害 中",
+    "description": "提升冰屬性攻擊傷害2.0%"
+  },
+  "BossDefeatReward_KingBahamut": {
+    "localized_name": "增強火屬性傷害 大",
+    "description": "提升火屬性攻擊傷害3.0%"
+  },
+  "BossDefeatReward_Kirin": {
+    "localized_name": "增強雷屬性傷害 小",
+    "description": "提升雷屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_Kitsunebi_Ice": {
+    "localized_name": "增強冰屬性傷害 大",
+    "description": "提升冰屬性攻擊傷害3.0%"
+  },
+  "BossDefeatReward_LazyCatfish": {
+    "localized_name": "增強地屬性傷害 小",
+    "description": "提升地屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_LazyDragon_Electric": {
+    "localized_name": "增強龍屬性傷害 小",
+    "description": "提升龍屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_LilyQueen": {
+    "localized_name": "增強草屬性傷害 大",
+    "description": "提升草屬性攻擊傷害3.0%"
+  },
+  "BossDefeatReward_LilyQueen_Dark": {
+    "localized_name": "增強暗屬性傷害 小",
+    "description": "提升暗屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_LotusDragon": {
+    "localized_name": "增強水屬性傷害 中",
+    "description": "提升水屬性攻擊傷害2.0%"
+  },
+  "BossDefeatReward_Manticore": {
+    "localized_name": "增強火屬性傷害 小",
+    "description": "提升火屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_MoonChild": {
+    "localized_name": "增強暗屬性傷害 中",
+    "description": "提升暗屬性攻擊傷害2.0%"
+  },
+  "BossDefeatReward_MopKing": {
+    "localized_name": "增強冰屬性傷害 小",
+    "description": "提升冰屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_MushroomLady": {
+    "localized_name": "增強草屬性傷害 小",
+    "description": "提升草屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_Mutant": {
+    "localized_name": "增強無屬性傷害 小",
+    "description": "提升無屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_MysteryMask": {
+    "localized_name": "增強暗屬性傷害 小",
+    "description": "提升暗屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_NaughtyCat": {
+    "localized_name": "增強無屬性傷害 小",
+    "description": "提升無屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_NightBlueHorse": {
+    "localized_name": "增強暗屬性傷害 小",
+    "description": "提升暗屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_PinkRabbit_Grass": {
+    "localized_name": "增強草屬性傷害 中",
+    "description": "提升草屬性攻擊傷害2.0%"
+  },
+  "BossDefeatReward_PlantSlime": {
+    "localized_name": "增強地屬性傷害 小",
+    "description": "提升地屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_PoseidonOrca": {
+    "localized_name": "增強水屬性傷害 大",
+    "description": "提升水屬性攻擊傷害3.0%"
+  },
+  "BossDefeatReward_PurpleSpider": {
+    "localized_name": "增強暗屬性傷害 小",
+    "description": "提升暗屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_QueenBee": {
+    "localized_name": "增強草屬性傷害 小",
+    "description": "提升草屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_RaijinDaughter_Water": {
+    "localized_name": "增強暗屬性傷害 小",
+    "description": "提升暗屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_RockBeast": {
+    "localized_name": "增強地屬性傷害 中",
+    "description": "提升地屬性攻擊傷害2.0%"
+  },
+  "BossDefeatReward_RockBeast_Ice": {
+    "localized_name": "增強冰屬性傷害 中",
+    "description": "提升冰屬性攻擊傷害2.0%"
+  },
+  "BossDefeatReward_Ronin": {
+    "localized_name": "增強火屬性傷害 中",
+    "description": "提升火屬性攻擊傷害2.0%"
+  },
+  "BossDefeatReward_SaintCentaur_1": {
+    "localized_name": "增強無屬性傷害 大",
+    "description": "提升無屬性攻擊傷害3.0%"
+  },
+  "BossDefeatReward_SaintCentaur_2": {
+    "localized_name": "增強暗屬性傷害 小",
+    "description": "提升暗屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_SakuraSaurus": {
+    "localized_name": "增強草屬性傷害 小",
+    "description": "提升草屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_SakuraSaurus_Water": {
+    "localized_name": "增強水屬性傷害 小",
+    "description": "提升水屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_ScorpionMan_Electric": {
+    "localized_name": "增強雷屬性傷害 小",
+    "description": "提升雷屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_SkyDragon": {
+    "localized_name": "增強龍屬性傷害 小",
+    "description": "提升龍屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_Suzaku": {
+    "localized_name": "增強火屬性傷害 大",
+    "description": "提升火屬性攻擊傷害3.0%"
+  },
+  "BossDefeatReward_ThunderBird": {
+    "localized_name": "增強雷屬性傷害 小",
+    "description": "提升雷屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_ThunderFluffyBird": {
+    "localized_name": "增強雷屬性傷害 小",
+    "description": "提升雷屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_Umihebi": {
+    "localized_name": "增強水屬性傷害 中",
+    "description": "提升水屬性攻擊傷害2.0%"
+  },
+  "BossDefeatReward_VioletFairy": {
+    "localized_name": "增強草屬性傷害 中",
+    "description": "提升草屬性攻擊傷害2.0%"
+  },
+  "BossDefeatReward_VolcanicMonster": {
+    "localized_name": "增強地屬性傷害 小",
+    "description": "提升地屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_VolcanoDragon": {
+    "localized_name": "增強火屬性傷害 小",
+    "description": "提升火屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_VolcanoDragon_Ice": {
+    "localized_name": "增強冰屬性傷害 中",
+    "description": "提升冰屬性攻擊傷害2.0%"
+  },
+  "BossDefeatReward_WeaselDragon": {
+    "localized_name": "增強冰屬性傷害 小",
+    "description": "提升冰屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_Werewolf_Ice": {
+    "localized_name": "增強冰屬性傷害 大",
+    "description": "提升冰屬性攻擊傷害3.0%"
+  },
+  "BossDefeatReward_WhiteDeer": {
+    "localized_name": "增強無屬性傷害 中",
+    "description": "提升無屬性攻擊傷害2.0%"
+  },
+  "BossDefeatReward_WhiteDeer_Dark": {
+    "localized_name": "增強暗屬性傷害 中",
+    "description": "提升暗屬性攻擊傷害2.0%"
+  },
+  "BossDefeatReward_WhiteMoth": {
+    "localized_name": "增強冰屬性傷害 小",
+    "description": "提升冰屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_WhiteShieldDragon": {
+    "localized_name": "增強龍屬性傷害 中",
+    "description": "提升龍屬性攻擊傷害2.0%"
+  },
+  "BossDefeatReward_WhiteTiger_Ground": {
+    "localized_name": "增強地屬性傷害 中",
+    "description": "提升地屬性攻擊傷害2.0%"
+  },
+  "BossDefeatReward_WingGolem": {
+    "localized_name": "增強地屬性傷害 小",
+    "description": "提升地屬性攻擊傷害1.0%"
+  },
+  "BossDefeatReward_Yeti_Grass": {
+    "localized_name": "增強草屬性傷害 小",
+    "description": "提升草屬性攻擊傷害1.0%"
+  },
+  "CaptureLevel_Up_1": {
+    "localized_name": "捕獲力強化+1",
+    "description": "捕獲力 +1.0"
+  },
+  "CaptureLevel_Up_2": {
+    "localized_name": "捕獲力強化+2",
+    "description": "捕獲力 +2.0"
+  },
+  "CaptureLevel_Up_3": {
+    "localized_name": "捕獲力強化+3",
+    "description": "捕獲力 +3.0"
+  },
+  "CaptureLevel_Up_4": {
+    "localized_name": "捕獲力強化+4",
+    "description": "捕獲力 +4.0"
+  },
+  "CaptureLevel_Up_5": {
+    "localized_name": "捕獲力強化+5",
+    "description": "捕獲力 +5.0"
+  },
+  "CaptureLevel_Up_6": {
+    "localized_name": "捕獲力強化+6",
+    "description": "捕獲力 +6.0"
+  },
+  "CollectItem_Berries": {
+    "localized_name": "摘取莓果",
+    "description": null
+  },
+  "CollectItem_Egg": {
+    "localized_name": "產蛋",
+    "description": null
+  },
+  "CollectItem_Milk": {
+    "localized_name": "產牛奶",
+    "description": null
+  },
+  "CollectItem_Money": {
+    "localized_name": "招財貓",
+    "description": null
+  },
+  "CollectItem_Sweets": {
+    "localized_name": "生產點心",
+    "description": null
+  },
+  "CollectItem_Wool_Alpaca": {
+    "localized_name": "產羊毛",
+    "description": null
+  },
+  "CollectItem_Wool_SheepBall": {
+    "localized_name": "產羊毛",
+    "description": null
+  },
+  "CollectItem_Wool_WhiteMoth": {
+    "localized_name": "絲織",
+    "description": null
+  },
+  "CoolTimeReduction_Down_1": {
+    "localized_name": "慢性子",
+    "description": "主動技能的冷卻時間延長-15.0%"
+  },
+  "CoolTimeReduction_Up_1": {
+    "localized_name": "沉著冷靜",
+    "description": "主動技能的冷卻時間縮短30.0% 攻擊+10.0%"
+  },
+  "CoolTimeReduction_Up_2": {
+    "localized_name": "急性子",
+    "description": "主動技能的冷卻時間縮短15.0%"
+  },
+  "CoolTimeReduction_Up_3": {
+    "localized_name": "疾風怒濤",
+    "description": "主動技能的冷卻時間縮短0.0% 攻擊+0.0%"
+  },
+  "CraftSpeed_down1": {
+    "localized_name": "笨手笨腳",
+    "description": "工作速度 -10.0%"
+  },
+  "CraftSpeed_down2": {
+    "localized_name": "偷懶成癮",
+    "description": "工作速度 -30.0%"
+  },
+  "CraftSpeed_up1": {
+    "localized_name": "認真",
+    "description": "工作速度 +20.0%"
+  },
+  "CraftSpeed_up2": {
+    "localized_name": "工匠精神",
+    "description": "工作速度 +50.0%"
+  },
+  "CraftSpeed_up3": {
+    "localized_name": "卓絕技藝",
+    "description": "工作速度 +75.0%"
+  },
+  "Defense_ACC_up1_Otomo_Only_Equip": {
+    "localized_name": "帕魯防禦力增加 Lv1",
+    "description": "防禦 +5.0%"
+  },
+  "Defense_ACC_up2_Otomo_Only_Equip": {
+    "localized_name": "帕魯防禦力增加 Lv2",
+    "description": "防禦 +10.0%"
+  },
+  "Defense_ACC_up3_Otomo_Only_Equip": {
+    "localized_name": "帕魯防禦力增加 Lv3",
+    "description": "防禦 +15.0%"
+  },
+  "Defense_ACC_up4_Otomo_Only_Equip": {
+    "localized_name": "帕魯防禦力增加 Lv4",
+    "description": "防禦 +20.0%"
+  },
+  "Deffence_down1": {
+    "localized_name": "弱不禁風",
+    "description": "防禦 -10.0%"
+  },
+  "Deffence_down2": {
+    "localized_name": "骨質疏鬆",
+    "description": "防禦 -20.0%"
+  },
+  "Deffence_up1": {
+    "localized_name": "堅硬皮膚",
+    "description": "防禦 +10.0%"
+  },
+  "Deffence_up2": {
+    "localized_name": "頑強肉體",
+    "description": "防禦力+20.0% 免疫硬直"
+  },
+  "Deffence_up2_2": {
+    "localized_name": "重量級",
+    "description": "防禦力+20.0% 免疫擊退"
+  },
+  "Deffence_up3": {
+    "localized_name": "金剛之軀",
+    "description": "防禦力+30.0% 免疫硬直 免疫擊退"
+  },
+  "Defuser_ExplosiveSpore_EquipSkill": {
+    "localized_name": "爆炸傷害無效",
+    "description": "Defuser_ExplosiveSpore +1.0 ExplosionResist +100.0%"
+  },
+  "DesertBoss": {
+    "localized_name": "治外法權",
+    "description": "改善交易價格+25.0%（不可疊加） 與他並肩作戰時，一切犯罪行為均被視為合法"
+  },
+  "ElectricBoss": {
+    "localized_name": "烈焰之心",
+    "description": "陷入點燃狀態時，生命值會快速恢復 玩家每跳舞1秒， 阿克塞爾的攻擊力和防禦力+3.0% 此效果最多可累積30層 距離上次累積超過10秒後，每秒減少3層"
+  },
+  "ElementBoost_Aqua_1_PAL": {
+    "localized_name": "喜歡玩水",
+    "description": "提升水屬性攻擊傷害10.0%"
+  },
+  "ElementBoost_Aqua_2_PAL": {
+    "localized_name": "海皇",
+    "description": "提升水屬性攻擊傷害30.0%"
+  },
+  "ElementBoost_Dark_1_BossDefeat": {
+    "localized_name": "增強暗屬性傷害 小",
+    "description": "提升暗屬性攻擊傷害1.0%"
+  },
+  "ElementBoost_Dark_1_Otomo_Only_Equip": {
+    "localized_name": "增強帕魯暗屬性傷害 Lv1",
+    "description": "提升暗屬性攻擊傷害6.0%"
+  },
+  "ElementBoost_Dark_1_PAL": {
+    "localized_name": "夜幕",
+    "description": "提升暗屬性攻擊傷害10.0%"
+  },
+  "ElementBoost_Dark_2_BossDefeat": {
+    "localized_name": "增強暗屬性傷害 中",
+    "description": "提升暗屬性攻擊傷害2.0%"
+  },
+  "ElementBoost_Dark_2_Otomo_Only_Equip": {
+    "localized_name": "增強帕魯暗屬性傷害 Lv2",
+    "description": "提升暗屬性攻擊傷害12.0%"
+  },
+  "ElementBoost_Dark_2_PAL": {
+    "localized_name": "冥王",
+    "description": "提升暗屬性攻擊傷害30.0%"
+  },
+  "ElementBoost_Dark_3_BossDefeat": {
+    "localized_name": "增強暗屬性傷害 大",
+    "description": "提升暗屬性攻擊傷害3.0%"
+  },
+  "ElementBoost_Dark_3_Otomo_Only_Equip": {
+    "localized_name": "增強帕魯暗屬性傷害 Lv3",
+    "description": "提升暗屬性攻擊傷害18.0%"
+  },
+  "ElementBoost_Dark_4_Otomo_Only_Equip": {
+    "localized_name": "增強帕魯暗屬性傷害 Lv4",
+    "description": "提升暗屬性攻擊傷害20.0%"
+  },
+  "ElementBoost_Dragon_1_BossDefeat": {
+    "localized_name": "增強龍屬性傷害 小",
+    "description": "提升龍屬性攻擊傷害1.0%"
+  },
+  "ElementBoost_Dragon_1_Otomo_Only_Equip": {
+    "localized_name": "增強帕魯龍屬性傷害 Lv1",
+    "description": "提升龍屬性攻擊傷害6.0%"
+  },
+  "ElementBoost_Dragon_1_PAL": {
+    "localized_name": "龍之血脈",
+    "description": "提升龍屬性攻擊傷害10.0%"
+  },
+  "ElementBoost_Dragon_2_BossDefeat": {
+    "localized_name": "增強龍屬性傷害 中",
+    "description": "提升龍屬性攻擊傷害2.0%"
+  },
+  "ElementBoost_Dragon_2_Otomo_Only_Equip": {
+    "localized_name": "增強帕魯龍屬性傷害 Lv2",
+    "description": "提升龍屬性攻擊傷害12.0%"
+  },
+  "ElementBoost_Dragon_2_PAL": {
+    "localized_name": "神龍",
+    "description": "提升龍屬性攻擊傷害30.0%"
+  },
+  "ElementBoost_Dragon_3_BossDefeat": {
+    "localized_name": "增強龍屬性傷害 大",
+    "description": "提升龍屬性攻擊傷害3.0%"
+  },
+  "ElementBoost_Dragon_3_Otomo_Only_Equip": {
+    "localized_name": "增強帕魯龍屬性傷害 Lv3",
+    "description": "提升龍屬性攻擊傷害18.0%"
+  },
+  "ElementBoost_Dragon_4_Otomo_Only_Equip": {
+    "localized_name": "增強帕魯龍屬性傷害 Lv4",
+    "description": "提升龍屬性攻擊傷害20.0%"
+  },
+  "ElementBoost_Earth_1_BossDefeat": {
+    "localized_name": "增強地屬性傷害 小",
+    "description": "提升地屬性攻擊傷害1.0%"
+  },
+  "ElementBoost_Earth_1_Otomo_Only_Equip": {
+    "localized_name": "增強帕魯地屬性傷害 Lv1",
+    "description": "提升地屬性攻擊傷害6.0%"
+  },
+  "ElementBoost_Earth_1_PAL": {
+    "localized_name": "大地之力",
+    "description": "提升地屬性攻擊傷害10.0%"
+  },
+  "ElementBoost_Earth_2_BossDefeat": {
+    "localized_name": "增強地屬性傷害 中",
+    "description": "提升地屬性攻擊傷害2.0%"
+  },
+  "ElementBoost_Earth_2_Otomo_Only_Equip": {
+    "localized_name": "增強帕魯地屬性傷害 Lv2",
+    "description": "提升地屬性攻擊傷害12.0%"
+  },
+  "ElementBoost_Earth_2_PAL": {
+    "localized_name": "岩帝",
+    "description": "提升地屬性攻擊傷害30.0%"
+  },
+  "ElementBoost_Earth_3_BossDefeat": {
+    "localized_name": "增強地屬性傷害 大",
+    "description": "提升地屬性攻擊傷害3.0%"
+  },
+  "ElementBoost_Earth_3_Otomo_Only_Equip": {
+    "localized_name": "增強帕魯地屬性傷害 Lv3",
+    "description": "提升地屬性攻擊傷害18.0%"
+  },
+  "ElementBoost_Earth_4_Otomo_Only_Equip": {
+    "localized_name": "增強帕魯地屬性傷害 Lv4",
+    "description": "提升地屬性攻擊傷害20.0%"
+  },
+  "ElementBoost_Electricity_1_BossDefeat": {
+    "localized_name": "增強雷屬性傷害 小",
+    "description": "提升雷屬性攻擊傷害1.0%"
+  },
+  "ElementBoost_Electricity_1_Otomo_Only_Equip": {
+    "localized_name": "增強帕魯雷屬性傷害 Lv1",
+    "description": "提升雷屬性攻擊傷害6.0%"
+  },
+  "ElementBoost_Electricity_2_BossDefeat": {
+    "localized_name": "增強雷屬性傷害 中",
+    "description": "提升雷屬性攻擊傷害2.0%"
+  },
+  "ElementBoost_Electricity_2_Otomo_Only_Equip": {
+    "localized_name": "增強帕魯雷屬性傷害 Lv2",
+    "description": "提升雷屬性攻擊傷害12.0%"
+  },
+  "ElementBoost_Electricity_3_BossDefeat": {
+    "localized_name": "增強雷屬性傷害 大",
+    "description": "提升雷屬性攻擊傷害3.0%"
+  },
+  "ElementBoost_Electricity_3_Otomo_Only_Equip": {
+    "localized_name": "增強帕魯雷屬性傷害 Lv3",
+    "description": "提升雷屬性攻擊傷害18.0%"
+  },
+  "ElementBoost_Electricity_4_Otomo_Only_Equip": {
+    "localized_name": "增強帕魯雷屬性傷害 Lv4",
+    "description": "提升雷屬性攻擊傷害20.0%"
+  },
+  "ElementBoost_Fire_1_BossDefeat": {
+    "localized_name": "增強火屬性傷害 小",
+    "description": "提升火屬性攻擊傷害1.0%"
+  },
+  "ElementBoost_Fire_1_Otomo_Only_Equip": {
+    "localized_name": "增強帕魯火屬性傷害 Lv1",
+    "description": "提升火屬性攻擊傷害6.0%"
+  },
+  "ElementBoost_Fire_1_PAL": {
+    "localized_name": "喜歡玩火",
+    "description": "提升火屬性攻擊傷害10.0%"
+  },
+  "ElementBoost_Fire_2_BossDefeat": {
+    "localized_name": "增強火屬性傷害 中",
+    "description": "提升火屬性攻擊傷害2.0%"
+  },
+  "ElementBoost_Fire_2_Otomo_Only_Equip": {
+    "localized_name": "增強帕魯火屬性傷害 Lv2",
+    "description": "提升火屬性攻擊傷害12.0%"
+  },
+  "ElementBoost_Fire_2_PAL": {
+    "localized_name": "炎帝",
+    "description": "提升火屬性攻擊傷害30.0%"
+  },
+  "ElementBoost_Fire_3_BossDefeat": {
+    "localized_name": "增強火屬性傷害 大",
+    "description": "提升火屬性攻擊傷害3.0%"
+  },
+  "ElementBoost_Fire_3_Otomo_Only_Equip": {
+    "localized_name": "增強帕魯火屬性傷害 Lv3",
+    "description": "提升火屬性攻擊傷害18.0%"
+  },
+  "ElementBoost_Fire_4_Otomo_Only_Equip": {
+    "localized_name": "增強帕魯火屬性傷害 Lv4",
+    "description": "提升火屬性攻擊傷害20.0%"
+  },
+  "ElementBoost_Ice_1_BossDefeat": {
+    "localized_name": "增強冰屬性傷害 小",
+    "description": "提升冰屬性攻擊傷害1.0%"
+  },
+  "ElementBoost_Ice_1_Otomo_Only_Equip": {
+    "localized_name": "增強帕魯冰屬性傷害 Lv1",
+    "description": "提升冰屬性攻擊傷害6.0%"
+  },
+  "ElementBoost_Ice_1_PAL": {
+    "localized_name": "冷血",
+    "description": "提升冰屬性攻擊傷害10.0%"
+  },
+  "ElementBoost_Ice_2_BossDefeat": {
+    "localized_name": "增強冰屬性傷害 中",
+    "description": "提升冰屬性攻擊傷害2.0%"
+  },
+  "ElementBoost_Ice_2_Otomo_Only_Equip": {
+    "localized_name": "增強帕魯冰屬性傷害 Lv2",
+    "description": "提升冰屬性攻擊傷害12.0%"
+  },
+  "ElementBoost_Ice_2_PAL": {
+    "localized_name": "冰帝",
+    "description": "提升冰屬性攻擊傷害30.0%"
+  },
+  "ElementBoost_Ice_3_BossDefeat": {
+    "localized_name": "增強冰屬性傷害 大",
+    "description": "提升冰屬性攻擊傷害3.0%"
+  },
+  "ElementBoost_Ice_3_Otomo_Only_Equip": {
+    "localized_name": "增強帕魯冰屬性傷害 Lv3",
+    "description": "提升冰屬性攻擊傷害18.0%"
+  },
+  "ElementBoost_Ice_4_Otomo_Only_Equip": {
+    "localized_name": "增強帕魯冰屬性傷害 Lv4",
+    "description": "提升冰屬性攻擊傷害20.0%"
+  },
+  "ElementBoost_Leaf_1_BossDefeat": {
+    "localized_name": "增強草屬性傷害 小",
+    "description": "提升草屬性攻擊傷害1.0%"
+  },
+  "ElementBoost_Leaf_1_Otomo_Only_Equip": {
+    "localized_name": "增強帕魯草屬性傷害 Lv1",
+    "description": "提升草屬性攻擊傷害6.0%"
+  },
+  "ElementBoost_Leaf_1_PAL": {
+    "localized_name": "草木馨香",
+    "description": "提升草屬性攻擊傷害10.0%"
+  },
+  "ElementBoost_Leaf_2_BossDefeat": {
+    "localized_name": "增強草屬性傷害 中",
+    "description": "提升草屬性攻擊傷害2.0%"
+  },
+  "ElementBoost_Leaf_2_Otomo_Only_Equip": {
+    "localized_name": "增強帕魯草屬性傷害 Lv2",
+    "description": "提升草屬性攻擊傷害12.0%"
+  },
+  "ElementBoost_Leaf_2_PAL": {
+    "localized_name": "精靈王",
+    "description": "提升草屬性攻擊傷害30.0%"
+  },
+  "ElementBoost_Leaf_3_BossDefeat": {
+    "localized_name": "增強草屬性傷害 大",
+    "description": "提升草屬性攻擊傷害3.0%"
+  },
+  "ElementBoost_Leaf_3_Otomo_Only_Equip": {
+    "localized_name": "增強帕魯草屬性傷害 Lv3",
+    "description": "提升草屬性攻擊傷害18.0%"
+  },
+  "ElementBoost_Leaf_4_Otomo_Only_Equip": {
+    "localized_name": "增強帕魯草屬性傷害 Lv4",
+    "description": "提升草屬性攻擊傷害20.0%"
+  },
+  "ElementBoost_Normal_1_BossDefeat": {
+    "localized_name": "增強無屬性傷害 小",
+    "description": "提升無屬性攻擊傷害1.0%"
+  },
+  "ElementBoost_Normal_1_Otomo_Only_Equip": {
+    "localized_name": "增強帕魯無屬性傷害 Lv1",
+    "description": "提升無屬性攻擊傷害6.0%"
+  },
+  "ElementBoost_Normal_1_PAL": {
+    "localized_name": "禪境",
+    "description": "提升無屬性攻擊傷害10.0%"
+  },
+  "ElementBoost_Normal_2_BossDefeat": {
+    "localized_name": "增強無屬性傷害 中",
+    "description": "提升無屬性攻擊傷害2.0%"
+  },
+  "ElementBoost_Normal_2_Otomo_Only_Equip": {
+    "localized_name": "增強帕魯無屬性傷害 Lv2",
+    "description": "提升無屬性攻擊傷害12.0%"
+  },
+  "ElementBoost_Normal_2_PAL": {
+    "localized_name": "聖天",
+    "description": "提升無屬性攻擊傷害30.0%"
+  },
+  "ElementBoost_Normal_3_BossDefeat": {
+    "localized_name": "增強無屬性傷害 大",
+    "description": "提升無屬性攻擊傷害3.0%"
+  },
+  "ElementBoost_Normal_3_Otomo_Only_Equip": {
+    "localized_name": "增強帕魯無屬性傷害 Lv3",
+    "description": "提升無屬性攻擊傷害18.0%"
+  },
+  "ElementBoost_Normal_4_Otomo_Only_Equip": {
+    "localized_name": "增強帕魯無屬性傷害 Lv4",
+    "description": "提升無屬性攻擊傷害20.0%"
+  },
+  "ElementBoost_Thunder_1_PAL": {
+    "localized_name": "電容",
+    "description": "提升雷屬性攻擊傷害10.0%"
+  },
+  "ElementBoost_Thunder_2_PAL": {
+    "localized_name": "雷帝",
+    "description": "提升雷屬性攻擊傷害30.0%"
+  },
+  "ElementBoost_Water_1_BossDefeat": {
+    "localized_name": "增強水屬性傷害 小",
+    "description": "提升水屬性攻擊傷害1.0%"
+  },
+  "ElementBoost_Water_1_Otomo_Only_Equip": {
+    "localized_name": "增強帕魯水屬性傷害 Lv1",
+    "description": "提升水屬性攻擊傷害6.0%"
+  },
+  "ElementBoost_Water_2_BossDefeat": {
+    "localized_name": "增強水屬性傷害 中",
+    "description": "提升水屬性攻擊傷害2.0%"
+  },
+  "ElementBoost_Water_2_Otomo_Only_Equip": {
+    "localized_name": "增強帕魯水屬性傷害 Lv2",
+    "description": "提升水屬性攻擊傷害12.0%"
+  },
+  "ElementBoost_Water_3_BossDefeat": {
+    "localized_name": "增強水屬性傷害 大",
+    "description": "提升水屬性攻擊傷害3.0%"
+  },
+  "ElementBoost_Water_3_Otomo_Only_Equip": {
+    "localized_name": "增強帕魯水屬性傷害 Lv3",
+    "description": "提升水屬性攻擊傷害18.0%"
+  },
+  "ElementBoost_Water_4_Otomo_Only_Equip": {
+    "localized_name": "增強帕魯水屬性傷害 Lv4",
+    "description": "提升水屬性攻擊傷害20.0%"
+  },
+  "ElementResist_Aqua_1": {
+    "localized_name": "減輕水屬性傷害 Lv1",
+    "description": "減輕水屬性傷害15.0%"
+  },
+  "ElementResist_Aqua_1_PAL": {
+    "localized_name": "防水性能",
+    "description": "減輕水屬性傷害10.0%"
+  },
+  "ElementResist_Aqua_2": {
+    "localized_name": "減輕水屬性傷害 Lv2",
+    "description": "減輕水屬性傷害25.0%"
+  },
+  "ElementResist_Aqua_3": {
+    "localized_name": "減輕水屬性傷害 Lv3",
+    "description": "減輕水屬性傷害30.0%"
+  },
+  "ElementResist_Aqua_4": {
+    "localized_name": "減輕水屬性傷害 Lv4",
+    "description": "減輕水屬性傷害35.0%"
+  },
+  "ElementResist_Dark_1": {
+    "localized_name": "減輕暗屬性傷害 Lv1",
+    "description": "減輕暗屬性傷害15.0%"
+  },
+  "ElementResist_Dark_1_PAL": {
+    "localized_name": "陽光開朗",
+    "description": "減輕暗屬性傷害10.0%"
+  },
+  "ElementResist_Dark_2": {
+    "localized_name": "減輕暗屬性傷害 Lv2",
+    "description": "減輕暗屬性傷害25.0%"
+  },
+  "ElementResist_Dark_3": {
+    "localized_name": "減輕暗屬性傷害 Lv3",
+    "description": "減輕暗屬性傷害30.0%"
+  },
+  "ElementResist_Dark_4": {
+    "localized_name": "減輕暗屬性傷害 Lv4",
+    "description": "減輕暗屬性傷害35.0%"
+  },
+  "ElementResist_Dragon_1": {
+    "localized_name": "減輕龍屬性傷害 Lv1",
+    "description": "減輕龍屬性傷害15.0%"
+  },
+  "ElementResist_Dragon_1_PAL": {
+    "localized_name": "屠龍者",
+    "description": "減輕龍屬性傷害10.0%"
+  },
+  "ElementResist_Dragon_2": {
+    "localized_name": "減輕龍屬性傷害 Lv2",
+    "description": "減輕龍屬性傷害25.0%"
+  },
+  "ElementResist_Dragon_3": {
+    "localized_name": "減輕龍屬性傷害 Lv3",
+    "description": "減輕龍屬性傷害30.0%"
+  },
+  "ElementResist_Dragon_4": {
+    "localized_name": "減輕龍屬性傷害 Lv4",
+    "description": "減輕龍屬性傷害35.0%"
+  },
+  "ElementResist_Earth_1": {
+    "localized_name": "減輕地屬性傷害 Lv1",
+    "description": "減輕地屬性傷害15.0%"
+  },
+  "ElementResist_Earth_1_PAL": {
+    "localized_name": "抗震結構",
+    "description": "減輕地屬性傷害10.0%"
+  },
+  "ElementResist_Earth_2": {
+    "localized_name": "減輕地屬性傷害 Lv2",
+    "description": "減輕地屬性傷害25.0%"
+  },
+  "ElementResist_Earth_3": {
+    "localized_name": "減輕地屬性傷害 Lv3",
+    "description": "減輕地屬性傷害30.0%"
+  },
+  "ElementResist_Earth_4": {
+    "localized_name": "減輕地屬性傷害 Lv4",
+    "description": "減輕地屬性傷害35.0%"
+  },
+  "ElementResist_Fire_1": {
+    "localized_name": "減輕火屬性傷害 Lv1",
+    "description": "減輕火屬性傷害15.0%"
+  },
+  "ElementResist_Fire_1_PAL": {
+    "localized_name": "擁抱烈日",
+    "description": "減輕火屬性傷害10.0%"
+  },
+  "ElementResist_Fire_2": {
+    "localized_name": "減輕火屬性傷害 Lv2",
+    "description": "減輕火屬性傷害25.0%"
+  },
+  "ElementResist_Fire_3": {
+    "localized_name": "減輕火屬性傷害 Lv3",
+    "description": "減輕火屬性傷害30.0%"
+  },
+  "ElementResist_Fire_4": {
+    "localized_name": "減輕火屬性傷害 Lv4",
+    "description": "減輕火屬性傷害35.0%"
+  },
+  "ElementResist_Ice_1": {
+    "localized_name": "減輕冰屬性傷害 Lv1",
+    "description": "減輕冰屬性傷害15.0%"
+  },
+  "ElementResist_Ice_1_PAL": {
+    "localized_name": "高溫體質",
+    "description": "減輕冰屬性傷害10.0%"
+  },
+  "ElementResist_Ice_2": {
+    "localized_name": "減輕冰屬性傷害 Lv2",
+    "description": "減輕冰屬性傷害25.0%"
+  },
+  "ElementResist_Ice_3": {
+    "localized_name": "減輕冰屬性傷害 Lv3",
+    "description": "減輕冰屬性傷害30.0%"
+  },
+  "ElementResist_Ice_4": {
+    "localized_name": "減輕冰屬性傷害 Lv4",
+    "description": "減輕冰屬性傷害35.0%"
+  },
+  "ElementResist_Leaf_1": {
+    "localized_name": "減輕草屬性傷害 Lv1",
+    "description": "減輕草屬性傷害15.0%"
+  },
+  "ElementResist_Leaf_1_PAL": {
+    "localized_name": "除草效果",
+    "description": "減輕草屬性傷害10.0%"
+  },
+  "ElementResist_Leaf_2": {
+    "localized_name": "減輕草屬性傷害 Lv2",
+    "description": "減輕草屬性傷害25.0%"
+  },
+  "ElementResist_Leaf_3": {
+    "localized_name": "減輕草屬性傷害 Lv3",
+    "description": "減輕草屬性傷害30.0%"
+  },
+  "ElementResist_Leaf_4": {
+    "localized_name": "減輕草屬性傷害 Lv4",
+    "description": "減輕草屬性傷害35.0%"
+  },
+  "ElementResist_Normal_1": {
+    "localized_name": "減輕無屬性傷害 Lv1",
+    "description": "減輕無屬性傷害15.0%"
+  },
+  "ElementResist_Normal_1_PAL": {
+    "localized_name": "一反常態",
+    "description": "減輕無屬性傷害10.0%"
+  },
+  "ElementResist_Normal_2": {
+    "localized_name": "減輕無屬性傷害 Lv2",
+    "description": "減輕無屬性傷害25.0%"
+  },
+  "ElementResist_Normal_3": {
+    "localized_name": "減輕無屬性傷害 Lv3",
+    "description": "減輕無屬性傷害30.0%"
+  },
+  "ElementResist_Normal_4": {
+    "localized_name": "減輕無屬性傷害 Lv4",
+    "description": "減輕無屬性傷害35.0%"
+  },
+  "ElementResist_Thunder_1": {
+    "localized_name": "減輕雷屬性傷害 Lv1",
+    "description": "減輕雷屬性傷害15.0%"
+  },
+  "ElementResist_Thunder_1_PAL": {
+    "localized_name": "絕緣體",
+    "description": "減輕雷屬性傷害10.0%"
+  },
+  "ElementResist_Thunder_2": {
+    "localized_name": "減輕雷屬性傷害 Lv2",
+    "description": "減輕雷屬性傷害25.0%"
+  },
+  "ElementResist_Thunder_3": {
+    "localized_name": "減輕雷屬性傷害 Lv3",
+    "description": "減輕雷屬性傷害30.0%"
+  },
+  "ElementResist_Thunder_4": {
+    "localized_name": "減輕雷屬性傷害 Lv4",
+    "description": "減輕雷屬性傷害35.0%"
+  },
+  "EternalFlame": {
+    "localized_name": "永炎",
+    "description": "提升火屬性攻擊傷害30.0% 提升雷屬性攻擊傷害30.0%"
+  },
+  "ForestBoss": {
+    "localized_name": "保護執行",
+    "description": "對帕魯造成的傷害-999.0% 對人類造成的傷害+150.0%"
+  },
+  "FriendshipPoint_Increase_EquipSkill": {
+    "localized_name": "隊伍帕魯信賴度的上升量增加",
+    "description": "信賴度 +50.0%"
+  },
+  "FullStomach_Down_1_BossDefeat": {
+    "localized_name": "FullStomach_Down_1_BossDefeat",
+    "description": "減少飽足度下降速度<NumBlue_13>+10.0%</>"
+  },
+  "GYM_BlackGriffon_otomo": {
+    "localized_name": "生物改造",
+    "description": "SAN值不會下降 若他在隊伍中，手術費用-50%（不可疊加） 若他在據點裡，分派到配種牧場的帕魯產蛋速度+50.0%（不可疊加）"
+  },
+  "GYM_BlueSkyDragon_otomo": {
+    "localized_name": "天衣無縫",
+    "description": "免疫所有異常狀態 受到的所有屬性傷害減少15.0% 移動速度+20.0% 最大耐力+50.0%"
+  },
+  "GYM_ElecPanda_Otomo": {
+    "localized_name": "動手吧！",
+    "description": "使用夥伴技能攻擊時，攻擊力和防禦力+50.0% 若她在隊伍中，打倒敵人時，有10%的機率掉落金幣（不可疊加）"
+  },
+  "GYM_Horus_otomo": {
+    "localized_name": "沙域之主",
+    "description": "若他在隊伍中，通緝犯討伐證明的掉落量+100.0%（不可疊加） 與他並肩作戰時，一切犯罪行為均被視為合法"
+  },
+  "GYM_LilyQueen_otomo": {
+    "localized_name": "慈愛鼓舞",
+    "description": "發動夥伴技能時，恢復目標的攻擊力在30秒內+50.0%"
+  },
+  "GYM_MoonQueen_otomo": {
+    "localized_name": "狂花碎月",
+    "description": "夜晚期間，玩家的移動速度+15.0%（不可疊加） 玩家的近戰攻擊傷害+20.0%（不可疊加） 玩家的近戰攻擊速度+20.0%（不可疊加）"
+  },
+  "GYM_NAME_Desert": {
+    "localized_name": "帕洛斯群島自衛隊幹部",
+    "description": "攻擊 +20.0% MoveSpeed +10.0%"
+  },
+  "GYM_NAME_Forest": {
+    "localized_name": "帕魯保護團體 創立者",
+    "description": "攻擊 +20.0% MoveSpeed +10.0%"
+  },
+  "GYM_NAME_Meadow": {
+    "localized_name": "雷恩盜獵團的幹部",
+    "description": "攻擊+20.0% 提升移動速度+10.0%"
+  },
+  "GYM_NAME_Sakurajima": {
+    "localized_name": "月花眾的首領",
+    "description": "攻擊 +20.0% MoveSpeed +10.0%"
+  },
+  "GYM_NAME_Snow": {
+    "localized_name": "帕魯基因研究部隊 隊長",
+    "description": "攻擊 +20.0% MoveSpeed +10.0%"
+  },
+  "GYM_NAME_Viking": {
+    "localized_name": "天墜之民 首領",
+    "description": "攻擊 +20.0% MoveSpeed +10.0%"
+  },
+  "GYM_NAME_Volcano": {
+    "localized_name": "永炎同心會 靈魂領袖",
+    "description": "攻擊 +20.0% MoveSpeed +10.0%"
+  },
+  "GYM_ThunderDragonMan_otomo": {
+    "localized_name": "極限脈動",
+    "description": "免疫點燃傷害 玩家每跳舞1秒， 阿克塞爾 & 波魯傑克斯的攻擊力和防禦力+1.0% 此效果最多可累積30層 距離上次累積超過10秒後，每秒減少3層"
+  },
+  "GrassBoss": {
+    "localized_name": "交出來！",
+    "description": "若她在隊伍中，打倒敵人時，道具掉落量+30.0%（不可疊加） 若她在隊伍中，打倒敵人時，有10%的機率掉落金幣（不可疊加）"
+  },
+  "HP_ACC_up1": {
+    "localized_name": "提升生命值 Lv1",
+    "description": "生命值上限 +10.0%"
+  },
+  "HP_ACC_up2": {
+    "localized_name": "提升生命值 Lv2",
+    "description": "生命值上限 +15.0%"
+  },
+  "HP_ACC_up3": {
+    "localized_name": "提升生命值 Lv3",
+    "description": "生命值上限 +20.0%"
+  },
+  "HP_ACC_up4": {
+    "localized_name": "提升生命值 Lv4",
+    "description": "生命值上限 +25.0%"
+  },
+  "Invader": {
+    "localized_name": "侵略者",
+    "description": "提升暗屬性攻擊傷害30.0% 提升龍屬性攻擊傷害30.0%"
+  },
+  "Invalid_ToxicGas_EquipSkill": {
+    "localized_name": "腐霧傷害無效",
+    "description": "InvalidToxicGas"
+  },
+  "JumpCount_Increase1": {
+    "localized_name": "連續跳躍次數+1",
+    "description": "連續跳躍次數+1"
+  },
+  "JumpCount_Increase2": {
+    "localized_name": "連續跳躍次數+2",
+    "description": "連續跳躍次數+2"
+  },
+  "JumpCount_Increase3": {
+    "localized_name": "連續跳躍次數+3",
+    "description": "連續跳躍次數+3"
+  },
+  "JumpPower_Increase": {
+    "localized_name": "跳躍力強化",
+    "description": "跳躍力強化"
+  },
+  "Legend": {
+    "localized_name": "傳說",
+    "description": "攻擊+20.0% 防禦+20.0% 提升移動速度+20.0%"
+  },
+  "MaxInventoryWeight_up": {
+    "localized_name": "提升負重上限 Lv1",
+    "description": "負重上限 +50.0%"
+  },
+  "MaxInventoryWeight_up2": {
+    "localized_name": "提升負重上限 Lv2",
+    "description": "負重上限 +150.0%"
+  },
+  "MaxInventoryWeight_up3": {
+    "localized_name": "提升負重上限 Lv3",
+    "description": "負重上限 +200.0%"
+  },
+  "MaxInventoryWeight_up_Equip_1": {
+    "localized_name": "提升負重上限 Lv1",
+    "description": "負重上限 +50.0%"
+  },
+  "MaxInventoryWeight_up_Equip_2": {
+    "localized_name": "提升負重上限 Lv2",
+    "description": "負重上限 +100.0%"
+  },
+  "MaxInventoryWeight_up_Equip_3": {
+    "localized_name": "提升負重上限 Lv3",
+    "description": "負重上限 +200.0%"
+  },
+  "MaxInventoryWeight_up_Equip_4": {
+    "localized_name": "提升負重上限 Lv4",
+    "description": "負重上限 +300.0%"
+  },
+  "MiniNushi": {
+    "localized_name": "大獵物",
+    "description": "提升水屬性攻擊傷害5.0% 提升冰屬性攻擊傷害5.0% 防禦+5.0%"
+  },
+  "MoveSpeed_up_1": {
+    "localized_name": "俐落",
+    "description": "提升移動速度+10.0%"
+  },
+  "MoveSpeed_up_2": {
+    "localized_name": "運動健將",
+    "description": "提升移動速度+20.0%"
+  },
+  "MoveSpeed_up_3": {
+    "localized_name": "神速",
+    "description": "提升移動速度+30.0%"
+  },
+  "MutationPal_Babysitter": {
+    "localized_name": "寶寶保母",
+    "description": "在據點內時，分派到配種牧場的帕魯的 產蛋速度+30.0%，孵化速度+30.0%"
+  },
+  "MutationPal_ExplosionResist": {
+    "localized_name": "重裝甲",
+    "description": "免疫爆炸傷害"
+  },
+  "MutationPal_Immortal": {
+    "localized_name": "不死之身",
+    "description": "造成傷害時將恢復等同於傷害量5.0%的生命值 帕魯生命值自然恢復量+100.0% 攻擊力+15.0%"
+  },
+  "MutationPal_Mutant": {
+    "localized_name": "特殊體質",
+    "description": "帕魯和玩家的生命值自然恢復量+50.0% 防禦力+25.0% 免疫中毒傷害 免疫灼熱傷害"
+  },
+  "NightOwl": {
+    "localized_name": "夜貓子",
+    "description": "因為總是熬夜，白天常常睡午覺。"
+  },
+  "Nocturnal": {
+    "localized_name": "不眠",
+    "description": "即使到夜晚也不會睡覺，會一直工作。"
+  },
+  "NonKilling": {
+    "localized_name": "手下留情",
+    "description": "和平主義者。 使攻擊目標的生命值不會小於1。"
+  },
+  "Noukin": {
+    "localized_name": "腦筋",
+    "description": "攻擊 +30.0% 工作速度 -50.0%"
+  },
+  "Nushi": {
+    "localized_name": "湖之主",
+    "description": "提升水屬性攻擊傷害20.0% 提升冰屬性攻擊傷害20.0% 防禦+20.0%"
+  },
+  "OctaviaArmorVampire": {
+    "localized_name": "血液燃料",
+    "description": "造成傷害時將恢復等同於傷害量1.0%的生命值"
+  },
+  "PAL_ALLAttack_down1": {
+    "localized_name": "膽小",
+    "description": "攻擊 -10.0%"
+  },
+  "PAL_ALLAttack_down2": {
+    "localized_name": "消極主義者",
+    "description": "攻擊 -20.0%"
+  },
+  "PAL_ALLAttack_up1": {
+    "localized_name": "勇敢",
+    "description": "攻擊 +10.0%"
+  },
+  "PAL_ALLAttack_up2": {
+    "localized_name": "兇猛",
+    "description": "攻擊 +20.0%"
+  },
+  "PAL_ALLAttack_up3": {
+    "localized_name": "鬼神",
+    "description": "攻擊 +30.0% 防禦 +5.0%"
+  },
+  "PAL_CorporateSlave": {
+    "localized_name": "社畜",
+    "description": "工作速度 +30.0% 攻擊 -30.0%"
+  },
+  "PAL_FullStomach_Down_1": {
+    "localized_name": "小鳥胃",
+    "description": "減少飽足度下降速度<NumBlue_13>+10.0%</>"
+  },
+  "PAL_FullStomach_Down_2": {
+    "localized_name": "節食大師",
+    "description": "減少飽足度下降速度<NumBlue_13>+15.0%</>"
+  },
+  "PAL_FullStomach_Down_3": {
+    "localized_name": "極限絕食",
+    "description": "減少飽足度下降速度<NumBlue_13>+20.0%</>"
+  },
+  "PAL_FullStomach_Up_1": {
+    "localized_name": "貪吃",
+    "description": "增加飽足度下降速度<NumRed_13>+10.0%</>"
+  },
+  "PAL_FullStomach_Up_2": {
+    "localized_name": "無底之胃",
+    "description": "增加飽足度下降速度<NumRed_13>+15.0%</>"
+  },
+  "PAL_Sanity_Down_1": {
+    "localized_name": "正向思考",
+    "description": "減少SAN值下降速度<NumBlue_13>+10.0%</>"
+  },
+  "PAL_Sanity_Down_2": {
+    "localized_name": "工作狂",
+    "description": "減少SAN值下降速度<NumBlue_13>+15.0%</>"
+  },
+  "PAL_Sanity_Down_3": {
+    "localized_name": "明鏡止水",
+    "description": "減少SAN值下降速度<NumBlue_13>+20.0%</>"
+  },
+  "PAL_Sanity_Up_1": {
+    "localized_name": "情緒不穩",
+    "description": "增加SAN值下降速度<NumRed_13>+10.0%</>"
+  },
+  "PAL_Sanity_Up_2": {
+    "localized_name": "毀滅欲望",
+    "description": "增加SAN值下降速度<NumRed_13>+15.0%</>"
+  },
+  "PAL_SpiritualInst": {
+    "localized_name": "zh-Hant Text",
+    "description": "工作速度 -10.0% 防禦 -10.0%"
+  },
+  "PAL_conceited": {
+    "localized_name": "自戀狂",
+    "description": "工作速度 +10.0% 防禦 -10.0%"
+  },
+  "PAL_masochist": {
+    "localized_name": "受虐狂",
+    "description": "防禦 +15.0% 攻擊 -15.0%"
+  },
+  "PAL_oraora": {
+    "localized_name": "強勢",
+    "description": "攻擊 +10.0% 防禦 -10.0%"
+  },
+  "PAL_rude": {
+    "localized_name": "粗暴",
+    "description": "攻擊 +15.0% 工作速度 -10.0%"
+  },
+  "PAL_sadist": {
+    "localized_name": "虐待狂",
+    "description": "攻擊 +15.0% 防禦 -15.0%"
+  },
+  "PalExp_Increase_1_Otomo_Only_Equip": {
+    "localized_name": "帕魯經驗獲取增加 Lv1",
+    "description": "PalExp_Increase +30.0%"
+  },
+  "PalExp_Increase_2_Otomo_Only_Equip": {
+    "localized_name": "帕魯經驗獲取增加 Lv2",
+    "description": "PalExp_Increase +40.0%"
+  },
+  "PalExp_Increase_3_Otomo_Only_Equip": {
+    "localized_name": "帕魯經驗獲取增加 Lv3",
+    "description": "PalExp_Increase +50.0%"
+  },
+  "PlayerSP_DecreaseRate_Passive": {
+    "localized_name": "防過勞幫手",
+    "description": "玩家的耐力消耗量減緩+5.0%"
+  },
+  "Rare": {
+    "localized_name": "稀有",
+    "description": "攻擊 +15.0% 防禦 +15.0% 工作速度 +20.0%"
+  },
+  "ReloadSpeedUp_Passive": {
+    "localized_name": "裝填大師",
+    "description": "提升玩家的裝填速度+4.0%"
+  },
+  "RideJumpCount_Increase1": {
+    "localized_name": "身輕如燕",
+    "description": "騎乘期間連續跳躍次數+1"
+  },
+  "RideJumpCount_Increase2": {
+    "localized_name": "凌空微步",
+    "description": "騎乘期間連續跳躍次數+2"
+  },
+  "SakurajimaBoss": {
+    "localized_name": "月花美刃",
+    "description": "夜晚期間，玩家的移動速度+15.0%（不可疊加） 與她並肩作戰時，玩家的近戰攻擊 不消耗耐力，且必定造成暴擊"
+  },
+  "SalePrice_Down_1": {
+    "localized_name": "寒酸",
+    "description": "交易價格惡化-10.0%"
+  },
+  "SalePrice_Up_1": {
+    "localized_name": "高貴",
+    "description": "改善交易價格+5.0%"
+  },
+  "SalePrice_Up_2": {
+    "localized_name": "貴族",
+    "description": "改善交易價格+3.0%"
+  },
+  "Salvation": {
+    "localized_name": "救世主",
+    "description": "提升無屬性攻擊傷害30.0% 提升草屬性攻擊傷害30.0%"
+  },
+  "SelfDeathAddItemDrop_up_1": {
+    "localized_name": "小小心意",
+    "description": "該帕魯道具掉落量+15.0%"
+  },
+  "SelfDeathAddItemDrop_up_2": {
+    "localized_name": "奉獻精神",
+    "description": "該帕魯道具掉落量+50.0%"
+  },
+  "SelfDeathAddItemDrop_up_3": {
+    "localized_name": "慷慨就義",
+    "description": "該帕魯道具掉落量+100.0%"
+  },
+  "SnowBoss": {
+    "localized_name": "基因改造",
+    "description": "SAN值不會下降 若他在隊伍中，研究速度+30.0%（不可疊加） 若他在據點裡，突變機率+2.0%（不可疊加）"
+  },
+  "SnowTigerBeastman_otomo": {
+    "localized_name": "矢志不移",
+    "description": "免疫硬直 免疫擊退 使用夥伴技能攻擊時，比約恩 & 霜牙王的攻擊力和防禦力在15秒內+30.0%（不可疊加）"
+  },
+  "SorajimaBoss": {
+    "localized_name": "澄心如鏡",
+    "description": "免疫所有異常狀態 自然恢復速度+500.0% 生命值越高，造成的傷害越高（最高+50.0%）"
+  },
+  "SphereModule_Curve": {
+    "localized_name": "投擲曲線+1",
+    "description": null
+  },
+  "SphereModule_Curve2": {
+    "localized_name": "滑球模組",
+    "description": null
+  },
+  "SphereModule_Heavy": {
+    "localized_name": "帕魯球重量+1",
+    "description": null
+  },
+  "SphereModule_Homing": {
+    "localized_name": "追蹤模組",
+    "description": null
+  },
+  "SphereModule_Sniper": {
+    "localized_name": "投擲距離+1",
+    "description": null
+  },
+  "SphereModule_Sniper2": {
+    "localized_name": "投擲距離+2",
+    "description": null
+  },
+  "Stamina_Down_1": {
+    "localized_name": "家裡蹲",
+    "description": "最大耐力-25.0% ※此效果僅對可騎乘的帕魯有效。"
+  },
+  "Stamina_Up_1": {
+    "localized_name": "無限精力",
+    "description": "最大耐力+50.0% ※此效果僅對可騎乘的帕魯有效。"
+  },
+  "Stamina_Up_2": {
+    "localized_name": "健康寶寶",
+    "description": "最大耐力+25.0% ※此效果僅對可騎乘的帕魯有效。"
+  },
+  "Stamina_Up_3": {
+    "localized_name": "永動機",
+    "description": "最大耐力+75.0% ※此效果僅對可騎乘的帕魯有效。"
+  },
+  "StonDrop_Boost_1": {
+    "localized_name": "提升採礦量 Lv1",
+    "description": "石材/礦石掉落量稍微增加"
+  },
+  "StonDrop_Boost_2": {
+    "localized_name": "提升採礦量 Lv2",
+    "description": "石材/礦石掉落量增加"
+  },
+  "StonDrop_Boost_3": {
+    "localized_name": "提升採礦量 Lv3",
+    "description": "石材/礦石掉落量顯著增加"
+  },
+  "StonDrop_Boost_4": {
+    "localized_name": "提升採礦量 Lv4",
+    "description": "石材/礦石掉落量大量增加"
+  },
+  "StonDrop_Boost_5": {
+    "localized_name": "提升採礦量 Lv5",
+    "description": "石材/礦石掉落量極大量增加"
+  },
+  "StonWoodDrop_Boost": {
+    "localized_name": "挖掘/採伐量增加",
+    "description": "木材/石材/礦石掉落量大量增加"
+  },
+  "SwimSpeed_up_1": {
+    "localized_name": "悠然泳姿",
+    "description": "提升水上移動速度+30.0%"
+  },
+  "SwimSpeed_up_2": {
+    "localized_name": "游泳健將",
+    "description": "提升水上移動速度+40.0%"
+  },
+  "SwimSpeed_up_3": {
+    "localized_name": "破浪王者",
+    "description": "提升水上移動速度+50.0%"
+  },
+  "TemperatureResist_Cold1": {
+    "localized_name": "耐寒 Lv1",
+    "description": "TemperatureResist_Cold +1.0"
+  },
+  "TemperatureResist_Cold2": {
+    "localized_name": "耐寒 Lv2",
+    "description": "TemperatureResist_Cold +2.0"
+  },
+  "TemperatureResist_Cold3": {
+    "localized_name": "耐寒 Lv3",
+    "description": "TemperatureResist_Cold +3.0"
+  },
+  "TemperatureResist_Heat1": {
+    "localized_name": "耐暑 Lv1",
+    "description": "TemperatureResist_Heat +1.0"
+  },
+  "TemperatureResist_Heat1Cold1": {
+    "localized_name": "耐暑 Lv1 / 耐寒 Lv1",
+    "description": "TemperatureResist_Cold +1.0 TemperatureResist_Heat +1.0"
+  },
+  "TemperatureResist_Heat2": {
+    "localized_name": "耐暑 Lv2",
+    "description": "TemperatureResist_Heat +2.0"
+  },
+  "TemperatureResist_Heat2Cold2": {
+    "localized_name": "耐暑 Lv2 / 耐寒 Lv2",
+    "description": "TemperatureResist_Cold +2.0 TemperatureResist_Heat +2.0"
+  },
+  "TemperatureResist_Heat3": {
+    "localized_name": "耐暑 Lv3",
+    "description": "TemperatureResist_Heat +3.0"
+  },
+  "TemperatureResist_Heat3Cold3": {
+    "localized_name": "耐暑 Lv3 / 耐寒 Lv3",
+    "description": "TemperatureResist_Cold +3.0 TemperatureResist_Heat +3.0"
+  },
+  "Test_PalEgg_HatchingSpeed_Up": {
+    "localized_name": "博愛主義者",
+    "description": "當分配到配種牧場時，產出蛋的速度將加快 100.0%。"
+  },
+  "TrainerATK_UP_1": {
+    "localized_name": "突襲指揮官",
+    "description": "提升玩家的攻擊10.0%"
+  },
+  "TrainerDEF_UP_1": {
+    "localized_name": "鐵壁軍師",
+    "description": "提升玩家的防禦10.0%"
+  },
+  "TrainerLogging_up1": {
+    "localized_name": "採伐領袖",
+    "description": "提升玩家的採伐效率25.0%"
+  },
+  "TrainerMining_up1": {
+    "localized_name": "礦山首領",
+    "description": "提升玩家的挖掘效率25.0%"
+  },
+  "TrainerWorkSpeed_UP_1": {
+    "localized_name": "啦啦隊",
+    "description": "提升玩家的工作速度25.0%"
+  },
+  "Vampire": {
+    "localized_name": "吸血鬼",
+    "description": "造成傷害時將恢復等同於傷害量5.0%的生命值 即使到夜晚也不會睡覺，會一直工作。"
+  },
+  "VikingBoss": {
+    "localized_name": "不屈不撓",
+    "description": "免疫硬直 免疫擊退 受到致命傷害時，會以1點生命值存活，並進入持續10秒的無敵狀態，期間攻擊力+100.0% 效果結束後陷入瀕死狀態"
+  },
+  "Witch": {
+    "localized_name": "魔女",
+    "description": "提升暗屬性攻擊傷害30.0% 提升冰屬性攻擊傷害30.0%"
+  },
+  "WoodDrop_Boost_1": {
+    "localized_name": "提升採伐量 Lv1",
+    "description": "木材掉落量稍微增加"
+  },
+  "WoodDrop_Boost_2": {
+    "localized_name": "提升採伐量 Lv2",
+    "description": "木材掉落量增加"
+  },
+  "WoodDrop_Boost_3": {
+    "localized_name": "提升採伐量 Lv3",
+    "description": "木材掉落量顯著增加"
+  },
+  "WoodDrop_Boost_4": {
+    "localized_name": "提升採伐量 Lv4",
+    "description": "木材掉落量大量增加"
+  },
+  "WoodDrop_Boost_5": {
+    "localized_name": "提升採伐量 Lv5",
+    "description": "木材掉落量極大量增加"
+  },
+  "WorkSpeed_ACC_up1": {
+    "localized_name": "高速作業 Lv1",
+    "description": "工作速度 +10.0%"
+  },
+  "WorkSpeed_ACC_up2": {
+    "localized_name": "高速作業 Lv2",
+    "description": "工作速度 +15.0%"
+  },
+  "WorkSpeed_ACC_up3": {
+    "localized_name": "高速作業 Lv3",
+    "description": "工作速度 +20.0%"
+  },
+  "WorkSpeed_ACC_up4": {
+    "localized_name": "高速作業 Lv4",
+    "description": "工作速度 +25.0%"
+  },
+  "WorkSuitabilityAddRank_MonsterFarm_1": {
+    "localized_name": "牧場之子",
+    "description": "牧場的工作適應性+1"
+  },
+  "WorkSuitabilityAddRank_MonsterFarm_2": {
+    "localized_name": "牧場之主",
+    "description": "牧場的工作適應性+2"
+  },
+  "WorldTreeDragon": {
+    "localized_name": "恆穩態",
+    "description": "帕魯生命值自然恢復量+1000.0% 騎乘期間，玩家受到敵人攻擊時不會受到傷害（仍會受到即死效果） 世界樹區域的樹木/礦石不會因接近而消失"
+  },
+  "WorldTree_ATK": {
+    "localized_name": "雙刃聖劍",
+    "description": "攻擊+50.0% 防禦-30.0% 世界樹區域的樹木/礦石不會因接近而消失"
+  },
+  "WorldTree_ATK_DEF": {
+    "localized_name": "破壞神",
+    "description": "攻擊+40.0% 防禦+20.0% 最大生命值-50.0% 世界樹區域的樹木/礦石不會因接近而消失"
+  },
+  "WorldTree_CraftSpeed": {
+    "localized_name": "惡魔之手",
+    "description": "工作速度<NumBlue_13>+</>90.0<NumBlue_13>%</> SAN值下降速度加快<NumRed_13>+15.0%</> 世界樹區域的樹木/礦石不會因接近而消失"
+  },
+  "WorldTree_DEF": {
+    "localized_name": "守護聖盾",
+    "description": "防禦+50.0% 攻擊-30.0% 世界樹區域的樹木/礦石不會因接近而消失"
+  },
+  "WorldTree_FullStomach": {
+    "localized_name": "神樹苗床",
+    "description": "減少飽足度下降速度+50.0% 最大生命值-20.0% 世界樹區域的樹木/礦石不會因接近而消失"
+  },
+  "WorldTree_MoveSpeed": {
+    "localized_name": "次元跳躍",
+    "description": "移動速度提升<NumBlue_13>+</>50.0<NumBlue_13>%</> 飽足度下降速度加速<NumRed_13>+15.0%</> 世界樹區域的樹木/礦石不會因接近而消失"
+  },
+  "WorldTree_Sanity": {
+    "localized_name": "仙人",
+    "description": "減少SAN值下降速度<NumBlue_13>+50.0%</> 工作速度-20.0<NumRed_13>%</> 世界樹區域的樹木/礦石不會因接近而消失"
+  },
+  "YakushimaDagameBoost_Magic_Equip": {
+    "localized_name": "神聖之力 魔法",
+    "description": "DamageUpIfEquipped_YakushimaMagicWeapon +20.0%"
+  },
+  "YakushimaDagameBoost_Melee_Equip": {
+    "localized_name": "神聖之力 近戰",
+    "description": "DamageUpIfEquipped_YakushimaMeleeWeapon +20.0%"
+  },
+  "YakushimaDagameBoost_Ranged_Equip": {
+    "localized_name": "神聖之力 遠程",
+    "description": "DamageUpIfEquipped_YakushimaRangedWeapon +20.0%"
+  },
+  "YakushimaDagameBoost_Summon_Equip": {
+    "localized_name": "神聖之力 召喚",
+    "description": "DamageUpIfEquipped_YakushimaSummonWeapon +20.0%"
+  },
+  "YakushimaProtection_Equip": {
+    "localized_name": "神聖守護",
+    "description": "ForYakushimaDefenceRate +30.0%"
+  },
+  "defense_ACC_up1": {
+    "localized_name": "提升防禦 Lv1",
+    "description": "防禦 +10.0%"
+  },
+  "defense_ACC_up2": {
+    "localized_name": "提升防禦 Lv2",
+    "description": "防禦 +15.0%"
+  },
+  "defense_ACC_up3": {
+    "localized_name": "提升防禦 Lv3",
+    "description": "防禦 +20.0%"
+  },
+  "defense_ACC_up4": {
+    "localized_name": "提升防禦 Lv4",
+    "description": "防禦 +25.0%"
+  }
+}

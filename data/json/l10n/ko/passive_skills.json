@@ -1,0 +1,1754 @@
+{
+  "AirDash_1": {
+    "localized_name": "공중 대시 +1",
+    "description": "공중 대시 +1"
+  },
+  "AirDash_2": {
+    "localized_name": "공중 대시 +2",
+    "description": "공중 대시 +2"
+  },
+  "AirDash_3": {
+    "localized_name": "공중 대시 +3",
+    "description": "공중 대시 +3"
+  },
+  "AirDash_4": {
+    "localized_name": "공중 대시 +4",
+    "description": "공중 대시 +4"
+  },
+  "Alien": {
+    "localized_name": "미지의 생체세포",
+    "description": "공격 +10.0% 화염 속성 피해 경감 15.0% 번개 속성 피해 경감 15.0%"
+  },
+  "Attack_ACC_up1": {
+    "localized_name": "공격 증가 Lv1",
+    "description": "공격 +5.0%"
+  },
+  "Attack_ACC_up1_Armor": {
+    "localized_name": "공격 증가 (소) Lv1",
+    "description": "공격 +3.0%"
+  },
+  "Attack_ACC_up1_Otomo_Only_Equip": {
+    "localized_name": "팰 공격 증가 Lv1",
+    "description": "공격 +4.0%"
+  },
+  "Attack_ACC_up2": {
+    "localized_name": "공격 증가 Lv2",
+    "description": "공격 +10.0%"
+  },
+  "Attack_ACC_up2_Armor": {
+    "localized_name": "공격 증가 (소) Lv2",
+    "description": "공격 +6.0%"
+  },
+  "Attack_ACC_up2_Otomo_Only_Equip": {
+    "localized_name": "팰 공격 증가 Lv2",
+    "description": "공격 +8.0%"
+  },
+  "Attack_ACC_up3": {
+    "localized_name": "공격 증가 Lv3",
+    "description": "공격 +15.0%"
+  },
+  "Attack_ACC_up3_Armor": {
+    "localized_name": "공격 증가 (소) Lv3",
+    "description": "공격 +9.0%"
+  },
+  "Attack_ACC_up3_Otomo_Only_Equip": {
+    "localized_name": "팰 공격 증가 Lv3",
+    "description": "공격 +12.0%"
+  },
+  "Attack_ACC_up4": {
+    "localized_name": "공격 증가 Lv4",
+    "description": "공격 +20.0%"
+  },
+  "Attack_ACC_up4_Armor": {
+    "localized_name": "공격 증가 (소) Lv4",
+    "description": "공격 +12.0%"
+  },
+  "Attack_ACC_up4_Otomo_Only_Equip": {
+    "localized_name": "팰 공격 증가 Lv4",
+    "description": "공격 +16.0%"
+  },
+  "AutoHPRegeneRate_Passive": {
+    "localized_name": "힐링 코치",
+    "description": "플레이어의 HP 자연 회복량 +5.0%"
+  },
+  "AvoidDurationUp_EquipSkill_2": {
+    "localized_name": "회피 시 무적 시간 연장",
+    "description": "AvoidDurationUp_EquipSkill +20.0%"
+  },
+  "BossDefeatReward_AmaterasuWolf_Dark": {
+    "localized_name": "어둠 속성 피해 강화 (소)",
+    "description": "어둠 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_Anubis": {
+    "localized_name": "땅 속성 피해 강화 (소)",
+    "description": "땅 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_BadCatgirl": {
+    "localized_name": "어둠 속성 피해 강화 (소)",
+    "description": "어둠 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_BerryGoat_Dark": {
+    "localized_name": "풀 속성 피해 강화 (중)",
+    "description": "풀 속성 공격 피해 증가 2.0%"
+  },
+  "BossDefeatReward_BlackMetalDragon": {
+    "localized_name": "용 속성 피해 강화 (중)",
+    "description": "용 속성 공격 피해 증가 2.0%"
+  },
+  "BossDefeatReward_BlackPuppy": {
+    "localized_name": "어둠 속성 피해 강화 (소)",
+    "description": "어둠 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_BlueDragon": {
+    "localized_name": "물 속성 피해 강화 (소)",
+    "description": "물 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_BlueThunderHorse": {
+    "localized_name": "번개 속성 피해 강화 (중)",
+    "description": "번개 속성 공격 피해 증가 2.0%"
+  },
+  "BossDefeatReward_BlueberryFairy": {
+    "localized_name": "풀 속성 피해 강화 (중)",
+    "description": "풀 속성 공격 피해 증가 2.0%"
+  },
+  "BossDefeatReward_CactusDoll": {
+    "localized_name": "풀 속성 피해 강화 (소)",
+    "description": "풀 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_CaptainPenguin": {
+    "localized_name": "물 속성 피해 강화 (소)",
+    "description": "물 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_CatMage": {
+    "localized_name": "어둠 속성 피해 강화 (소)",
+    "description": "어둠 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_CatVampire": {
+    "localized_name": "어둠 속성 피해 강화 (소)",
+    "description": "어둠 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_CubeTurtle": {
+    "localized_name": "땅 속성 피해 강화 (소)",
+    "description": "땅 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_CubeTurtle_Neutral": {
+    "localized_name": "무속성 피해 강화 (중)",
+    "description": "무속성 공격 피해 증가 2.0%"
+  },
+  "BossDefeatReward_DarkScorpion": {
+    "localized_name": "어둠 속성 피해 강화 (소)",
+    "description": "어둠 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_DarkScorpion_Ground": {
+    "localized_name": "땅 속성 피해 강화 (소)",
+    "description": "땅 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_DomeArmorDragon": {
+    "localized_name": "용 속성 피해 강화 (대)",
+    "description": "용 속성 공격 피해 증가 3.0%"
+  },
+  "BossDefeatReward_ElecLizard": {
+    "localized_name": "번개 속성 피해 강화 (소)",
+    "description": "번개 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_ElecPanda": {
+    "localized_name": "번개 속성 피해 강화 (중)",
+    "description": "번개 속성 공격 피해 증가 2.0%"
+  },
+  "BossDefeatReward_ElecSnail": {
+    "localized_name": "번개 속성 피해 강화 (소)",
+    "description": "번개 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_FairyDragon": {
+    "localized_name": "용 속성 피해 강화 (소)",
+    "description": "용 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_FengyunDeeper": {
+    "localized_name": "무속성 피해 강화 (소)",
+    "description": "무속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_FengyunDeeper_Electric": {
+    "localized_name": "번개 속성 피해 강화 (중)",
+    "description": "번개 속성 공격 피해 증가 2.0%"
+  },
+  "BossDefeatReward_FireKirin": {
+    "localized_name": "화염 속성 피해 강화 (소)",
+    "description": "화염 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_FlameBuffalo": {
+    "localized_name": "화염 속성 피해 강화 (소)",
+    "description": "화염 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_FlowerDinosaur_Electric": {
+    "localized_name": "번개 속성 피해 강화 (소)",
+    "description": "번개 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_FlowerDoll": {
+    "localized_name": "풀 속성 피해 강화 (소)",
+    "description": "풀 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_FoxExorcist": {
+    "localized_name": "화염 속성 피해 강화 (중)",
+    "description": "화염 속성 공격 피해 증가 2.0%"
+  },
+  "BossDefeatReward_FoxMage": {
+    "localized_name": "화염 속성 피해 강화 (소)",
+    "description": "화염 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_GhostDragon": {
+    "localized_name": "용 속성 피해 강화 (중)",
+    "description": "용 속성 공격 피해 증가 2.0%"
+  },
+  "BossDefeatReward_GhostRabbit": {
+    "localized_name": "어둠 속성 피해 강화 (소)",
+    "description": "어둠 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_GoldenHorse": {
+    "localized_name": "땅 속성 피해 강화 (중)",
+    "description": "땅 속성 공격 피해 증가 2.0%"
+  },
+  "BossDefeatReward_GrassGolem": {
+    "localized_name": "풀 속성 피해 강화 (중)",
+    "description": "풀 속성 공격 피해 증가 2.0%"
+  },
+  "BossDefeatReward_GrassGolem_Dark": {
+    "localized_name": "어둠 속성 피해 강화 (중)",
+    "description": "어둠 속성 공격 피해 증가 2.0%"
+  },
+  "BossDefeatReward_GrassMammoth": {
+    "localized_name": "풀 속성 피해 강화 (중)",
+    "description": "풀 속성 공격 피해 증가 2.0%"
+  },
+  "BossDefeatReward_GrassPanda_Electric": {
+    "localized_name": "번개 속성 피해 강화 (소)",
+    "description": "번개 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_GrassRabbitMan": {
+    "localized_name": "풀 속성 피해 강화 (소)",
+    "description": "풀 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_GrimGirl": {
+    "localized_name": "어둠 속성 피해 강화 (소)",
+    "description": "어둠 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_HawkBird": {
+    "localized_name": "무속성 피해 강화 (소)",
+    "description": "무속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_HerculesBeetle": {
+    "localized_name": "땅 속성 피해 강화 (소)",
+    "description": "땅 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_HerculesBeetle_Ground": {
+    "localized_name": "땅 속성 피해 강화 (중)",
+    "description": "땅 속성 공격 피해 증가 2.0%"
+  },
+  "BossDefeatReward_Horus_Water": {
+    "localized_name": "물 속성 피해 강화 (중)",
+    "description": "물 속성 공격 피해 증가 2.0%"
+  },
+  "BossDefeatReward_IceFox": {
+    "localized_name": "얼음 속성 피해 강화 (소)",
+    "description": "얼음 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_IceHorse": {
+    "localized_name": "얼음 속성 피해 강화 (대)",
+    "description": "얼음 속성 공격 피해 증가 3.0%"
+  },
+  "BossDefeatReward_IceHorse_Dark": {
+    "localized_name": "어둠 속성 피해 강화 (소)",
+    "description": "어둠 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_IceNarwhal": {
+    "localized_name": "얼음 속성 피해 강화 (대)",
+    "description": "얼음 속성 공격 피해 증가 3.0%"
+  },
+  "BossDefeatReward_IceNarwhal_Fire": {
+    "localized_name": "화염 속성 피해 강화 (대)",
+    "description": "화염 속성 공격 피해 증가 3.0%"
+  },
+  "BossDefeatReward_JetDragon": {
+    "localized_name": "용 속성 피해 강화 (대)",
+    "description": "용 속성 공격 피해 증가 3.0%"
+  },
+  "BossDefeatReward_KabukiMan": {
+    "localized_name": "화염 속성 피해 강화 (중)",
+    "description": "화염 속성 공격 피해 증가 2.0%"
+  },
+  "BossDefeatReward_KingAlpaca": {
+    "localized_name": "무속성 피해 강화 (소)",
+    "description": "무속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_KingAlpaca_Ice": {
+    "localized_name": "얼음 속성 피해 강화 (중)",
+    "description": "얼음 속성 공격 피해 증가 2.0%"
+  },
+  "BossDefeatReward_KingBahamut": {
+    "localized_name": "화염 속성 피해 강화 (대)",
+    "description": "화염 속성 공격 피해 증가 3.0%"
+  },
+  "BossDefeatReward_Kirin": {
+    "localized_name": "번개 속성 피해 강화 (소)",
+    "description": "번개 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_Kitsunebi_Ice": {
+    "localized_name": "얼음 속성 피해 강화 (대)",
+    "description": "얼음 속성 공격 피해 증가 3.0%"
+  },
+  "BossDefeatReward_LazyCatfish": {
+    "localized_name": "땅 속성 피해 강화 (소)",
+    "description": "땅 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_LazyDragon_Electric": {
+    "localized_name": "용 속성 피해 강화 (소)",
+    "description": "용 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_LilyQueen": {
+    "localized_name": "풀 속성 피해 강화 (대)",
+    "description": "풀 속성 공격 피해 증가 3.0%"
+  },
+  "BossDefeatReward_LilyQueen_Dark": {
+    "localized_name": "어둠 속성 피해 강화 (소)",
+    "description": "어둠 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_LotusDragon": {
+    "localized_name": "물 속성 피해 강화 (중)",
+    "description": "물 속성 공격 피해 증가 2.0%"
+  },
+  "BossDefeatReward_Manticore": {
+    "localized_name": "화염 속성 피해 강화 (소)",
+    "description": "화염 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_MoonChild": {
+    "localized_name": "어둠 속성 피해 강화 (중)",
+    "description": "어둠 속성 공격 피해 증가 2.0%"
+  },
+  "BossDefeatReward_MopKing": {
+    "localized_name": "얼음 속성 피해 강화 (소)",
+    "description": "얼음 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_MushroomLady": {
+    "localized_name": "풀 속성 피해 강화 (소)",
+    "description": "풀 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_Mutant": {
+    "localized_name": "무속성 피해 강화 (소)",
+    "description": "무속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_MysteryMask": {
+    "localized_name": "어둠 속성 피해 강화 (소)",
+    "description": "어둠 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_NaughtyCat": {
+    "localized_name": "무속성 피해 강화 (소)",
+    "description": "무속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_NightBlueHorse": {
+    "localized_name": "어둠 속성 피해 강화 (소)",
+    "description": "어둠 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_PinkRabbit_Grass": {
+    "localized_name": "풀 속성 피해 강화 (중)",
+    "description": "풀 속성 공격 피해 증가 2.0%"
+  },
+  "BossDefeatReward_PlantSlime": {
+    "localized_name": "땅 속성 피해 강화 (소)",
+    "description": "땅 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_PoseidonOrca": {
+    "localized_name": "물 속성 피해 강화 (대)",
+    "description": "물 속성 공격 피해 증가 3.0%"
+  },
+  "BossDefeatReward_PurpleSpider": {
+    "localized_name": "어둠 속성 피해 강화 (소)",
+    "description": "어둠 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_QueenBee": {
+    "localized_name": "풀 속성 피해 강화 (소)",
+    "description": "풀 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_RaijinDaughter_Water": {
+    "localized_name": "어둠 속성 피해 강화 (소)",
+    "description": "어둠 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_RockBeast": {
+    "localized_name": "땅 속성 피해 강화 (중)",
+    "description": "땅 속성 공격 피해 증가 2.0%"
+  },
+  "BossDefeatReward_RockBeast_Ice": {
+    "localized_name": "얼음 속성 피해 강화 (중)",
+    "description": "얼음 속성 공격 피해 증가 2.0%"
+  },
+  "BossDefeatReward_Ronin": {
+    "localized_name": "화염 속성 피해 강화 (중)",
+    "description": "화염 속성 공격 피해 증가 2.0%"
+  },
+  "BossDefeatReward_SaintCentaur_1": {
+    "localized_name": "무속성 피해 강화 (대)",
+    "description": "무속성 공격 피해 증가 3.0%"
+  },
+  "BossDefeatReward_SaintCentaur_2": {
+    "localized_name": "어둠 속성 피해 강화 (소)",
+    "description": "어둠 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_SakuraSaurus": {
+    "localized_name": "풀 속성 피해 강화 (소)",
+    "description": "풀 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_SakuraSaurus_Water": {
+    "localized_name": "물 속성 피해 강화 (소)",
+    "description": "물 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_ScorpionMan_Electric": {
+    "localized_name": "번개 속성 피해 강화 (소)",
+    "description": "번개 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_SkyDragon": {
+    "localized_name": "용 속성 피해 강화 (소)",
+    "description": "용 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_Suzaku": {
+    "localized_name": "화염 속성 피해 강화 (대)",
+    "description": "화염 속성 공격 피해 증가 3.0%"
+  },
+  "BossDefeatReward_ThunderBird": {
+    "localized_name": "번개 속성 피해 강화 (소)",
+    "description": "번개 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_ThunderFluffyBird": {
+    "localized_name": "번개 속성 피해 강화 (소)",
+    "description": "번개 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_Umihebi": {
+    "localized_name": "물 속성 피해 강화 (중)",
+    "description": "물 속성 공격 피해 증가 2.0%"
+  },
+  "BossDefeatReward_VioletFairy": {
+    "localized_name": "풀 속성 피해 강화 (중)",
+    "description": "풀 속성 공격 피해 증가 2.0%"
+  },
+  "BossDefeatReward_VolcanicMonster": {
+    "localized_name": "땅 속성 피해 강화 (소)",
+    "description": "땅 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_VolcanoDragon": {
+    "localized_name": "화염 속성 피해 강화 (소)",
+    "description": "화염 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_VolcanoDragon_Ice": {
+    "localized_name": "얼음 속성 피해 강화 (중)",
+    "description": "얼음 속성 공격 피해 증가 2.0%"
+  },
+  "BossDefeatReward_WeaselDragon": {
+    "localized_name": "얼음 속성 피해 강화 (소)",
+    "description": "얼음 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_Werewolf_Ice": {
+    "localized_name": "얼음 속성 피해 강화 (대)",
+    "description": "얼음 속성 공격 피해 증가 3.0%"
+  },
+  "BossDefeatReward_WhiteDeer": {
+    "localized_name": "무속성 피해 강화 (중)",
+    "description": "무속성 공격 피해 증가 2.0%"
+  },
+  "BossDefeatReward_WhiteDeer_Dark": {
+    "localized_name": "어둠 속성 피해 강화 (중)",
+    "description": "어둠 속성 공격 피해 증가 2.0%"
+  },
+  "BossDefeatReward_WhiteMoth": {
+    "localized_name": "얼음 속성 피해 강화 (소)",
+    "description": "얼음 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_WhiteShieldDragon": {
+    "localized_name": "용 속성 피해 강화 (중)",
+    "description": "용 속성 공격 피해 증가 2.0%"
+  },
+  "BossDefeatReward_WhiteTiger_Ground": {
+    "localized_name": "땅 속성 피해 강화 (중)",
+    "description": "땅 속성 공격 피해 증가 2.0%"
+  },
+  "BossDefeatReward_WingGolem": {
+    "localized_name": "땅 속성 피해 강화 (소)",
+    "description": "땅 속성 공격 피해 증가 1.0%"
+  },
+  "BossDefeatReward_Yeti_Grass": {
+    "localized_name": "풀 속성 피해 강화 (소)",
+    "description": "풀 속성 공격 피해 증가 1.0%"
+  },
+  "CaptureLevel_Up_1": {
+    "localized_name": "포획력 강화 +1",
+    "description": "포획력 +1.0"
+  },
+  "CaptureLevel_Up_2": {
+    "localized_name": "포획력 강화 +2",
+    "description": "포획력 +2.0"
+  },
+  "CaptureLevel_Up_3": {
+    "localized_name": "포획력 강화 +3",
+    "description": "포획력 +3.0"
+  },
+  "CaptureLevel_Up_4": {
+    "localized_name": "포획력 강화 +4",
+    "description": "포획력 +4.0"
+  },
+  "CaptureLevel_Up_5": {
+    "localized_name": "포획력 강화 +5",
+    "description": "포획력 +5.0"
+  },
+  "CaptureLevel_Up_6": {
+    "localized_name": "포획력 강화 +6",
+    "description": "포획력 +6.0"
+  },
+  "CollectItem_Berries": {
+    "localized_name": "열매 채집",
+    "description": null
+  },
+  "CollectItem_Egg": {
+    "localized_name": "알 생산",
+    "description": null
+  },
+  "CollectItem_Milk": {
+    "localized_name": "우유 생산",
+    "description": null
+  },
+  "CollectItem_Money": {
+    "localized_name": "금화 수집",
+    "description": null
+  },
+  "CollectItem_Sweets": {
+    "localized_name": "과자 생산",
+    "description": null
+  },
+  "CollectItem_Wool_Alpaca": {
+    "localized_name": "양털 생산",
+    "description": null
+  },
+  "CollectItem_Wool_SheepBall": {
+    "localized_name": "양털 생산",
+    "description": null
+  },
+  "CollectItem_Wool_WhiteMoth": {
+    "localized_name": "비단 짜기",
+    "description": null
+  },
+  "CoolTimeReduction_Down_1": {
+    "localized_name": "느긋함",
+    "description": "액티브 스킬 쿨타임 연장 -15.0%"
+  },
+  "CoolTimeReduction_Up_1": {
+    "localized_name": "냉철함",
+    "description": "액티브 스킬 쿨타임 단축 30.0% 공격 +10.0%"
+  },
+  "CoolTimeReduction_Up_2": {
+    "localized_name": "성급함",
+    "description": "액티브 스킬 쿨타임 단축 15.0%"
+  },
+  "CoolTimeReduction_Up_3": {
+    "localized_name": "질풍노도",
+    "description": "액티브 스킬 쿨타임 단축 0.0% 공격 +0.0%"
+  },
+  "CraftSpeed_down1": {
+    "localized_name": "서투름",
+    "description": "작업 속도 -10.0%"
+  },
+  "CraftSpeed_down2": {
+    "localized_name": "농땡이치는 버릇",
+    "description": "작업 속도 -30.0%"
+  },
+  "CraftSpeed_up1": {
+    "localized_name": "성실함",
+    "description": "작업 속도 +20.0%"
+  },
+  "CraftSpeed_up2": {
+    "localized_name": "장인 기질",
+    "description": "작업 속도 +50.0%"
+  },
+  "CraftSpeed_up3": {
+    "localized_name": "초절기교",
+    "description": "작업 속도 +75.0%"
+  },
+  "Defense_ACC_up1_Otomo_Only_Equip": {
+    "localized_name": "팰 방어 증가 Lv1",
+    "description": "방어 +5.0%"
+  },
+  "Defense_ACC_up2_Otomo_Only_Equip": {
+    "localized_name": "팰 방어 증가 Lv2",
+    "description": "방어 +10.0%"
+  },
+  "Defense_ACC_up3_Otomo_Only_Equip": {
+    "localized_name": "팰 방어 증가 Lv3",
+    "description": "방어 +15.0%"
+  },
+  "Defense_ACC_up4_Otomo_Only_Equip": {
+    "localized_name": "팰 방어 증가 Lv4",
+    "description": "방어 +20.0%"
+  },
+  "Deffence_down1": {
+    "localized_name": "약한 맷집",
+    "description": "방어 -10.0%"
+  },
+  "Deffence_down2": {
+    "localized_name": "부실한 뼈",
+    "description": "방어 -20.0%"
+  },
+  "Deffence_up1": {
+    "localized_name": "단단한 피부",
+    "description": "방어 +10.0%"
+  },
+  "Deffence_up2": {
+    "localized_name": "억센 육체",
+    "description": "방어 +20.0% 피격 경직 무효"
+  },
+  "Deffence_up2_2": {
+    "localized_name": "헤비급",
+    "description": "방어 +20.0% 넉백 무효"
+  },
+  "Deffence_up3": {
+    "localized_name": "다이아몬드 보디",
+    "description": "방어 +30.0% 피격 경직 무효 넉백 무효"
+  },
+  "Defuser_ExplosiveSpore_EquipSkill": {
+    "localized_name": "폭발 피해 경감",
+    "description": "Defuser_ExplosiveSpore +1.0 ExplosionResist +100.0%"
+  },
+  "DesertBoss": {
+    "localized_name": "치외법권",
+    "description": "거래 가격 개선 +25.0% (중복 불가) 함께 싸우는 동안 여러 범죄 행위가 합법화된다"
+  },
+  "ElectricBoss": {
+    "localized_name": "플레임 하트",
+    "description": "화상 중 HP가 고속으로 회복된다 플레이어가 1초 동안 춤을 출 때마다 액슬의 공격 및 방어 +3.0% 이 효과는 최대 30회 축적된다 마지막 축적 수가 증가한 뒤 10초가 경과하면, 매초마다 축적 수가 3회씩 감소한다"
+  },
+  "ElementBoost_Aqua_1_PAL": {
+    "localized_name": "물놀이 선호",
+    "description": "물 속성 공격 피해 증가 10.0%"
+  },
+  "ElementBoost_Aqua_2_PAL": {
+    "localized_name": "해황",
+    "description": "물 속성 공격 피해 증가 30.0%"
+  },
+  "ElementBoost_Dark_1_BossDefeat": {
+    "localized_name": "어둠 속성 피해 강화 (소)",
+    "description": "어둠 속성 공격 피해 증가 1.0%"
+  },
+  "ElementBoost_Dark_1_Otomo_Only_Equip": {
+    "localized_name": "팰 어둠 속성 피해 강화 Lv1",
+    "description": "어둠 속성 공격 피해 증가 6.0%"
+  },
+  "ElementBoost_Dark_1_PAL": {
+    "localized_name": "밤의 장막",
+    "description": "어둠 속성 공격 피해 증가 10.0%"
+  },
+  "ElementBoost_Dark_2_BossDefeat": {
+    "localized_name": "어둠 속성 피해 강화 (중)",
+    "description": "어둠 속성 공격 피해 증가 2.0%"
+  },
+  "ElementBoost_Dark_2_Otomo_Only_Equip": {
+    "localized_name": "팰 어둠 속성 피해 강화 Lv2",
+    "description": "어둠 속성 공격 피해 증가 12.0%"
+  },
+  "ElementBoost_Dark_2_PAL": {
+    "localized_name": "명왕",
+    "description": "어둠 속성 공격 피해 증가 30.0%"
+  },
+  "ElementBoost_Dark_3_BossDefeat": {
+    "localized_name": "어둠 속성 피해 강화 (대)",
+    "description": "어둠 속성 공격 피해 증가 3.0%"
+  },
+  "ElementBoost_Dark_3_Otomo_Only_Equip": {
+    "localized_name": "팰 어둠 속성 피해 강화 Lv3",
+    "description": "어둠 속성 공격 피해 증가 18.0%"
+  },
+  "ElementBoost_Dark_4_Otomo_Only_Equip": {
+    "localized_name": "팰 어둠 속성 피해 강화 Lv4",
+    "description": "어둠 속성 공격 피해 증가 20.0%"
+  },
+  "ElementBoost_Dragon_1_BossDefeat": {
+    "localized_name": "용 속성 피해 강화 (소)",
+    "description": "용 속성 공격 피해 증가 1.0%"
+  },
+  "ElementBoost_Dragon_1_Otomo_Only_Equip": {
+    "localized_name": "팰 용 속성 피해 강화 Lv1",
+    "description": "용 속성 공격 피해 증가 6.0%"
+  },
+  "ElementBoost_Dragon_1_PAL": {
+    "localized_name": "용의 혈족",
+    "description": "용 속성 공격 피해 증가 10.0%"
+  },
+  "ElementBoost_Dragon_2_BossDefeat": {
+    "localized_name": "용 속성 피해 강화 (중)",
+    "description": "용 속성 공격 피해 증가 2.0%"
+  },
+  "ElementBoost_Dragon_2_Otomo_Only_Equip": {
+    "localized_name": "팰 용 속성 피해 강화 Lv2",
+    "description": "용 속성 공격 피해 증가 12.0%"
+  },
+  "ElementBoost_Dragon_2_PAL": {
+    "localized_name": "신룡",
+    "description": "용 속성 공격 피해 증가 30.0%"
+  },
+  "ElementBoost_Dragon_3_BossDefeat": {
+    "localized_name": "용 속성 피해 강화 (대)",
+    "description": "용 속성 공격 피해 증가 3.0%"
+  },
+  "ElementBoost_Dragon_3_Otomo_Only_Equip": {
+    "localized_name": "팰 용 속성 피해 강화 Lv3",
+    "description": "용 속성 공격 피해 증가 18.0%"
+  },
+  "ElementBoost_Dragon_4_Otomo_Only_Equip": {
+    "localized_name": "팰 용 속성 피해 강화 Lv4",
+    "description": "용 속성 공격 피해 증가 20.0%"
+  },
+  "ElementBoost_Earth_1_BossDefeat": {
+    "localized_name": "땅 속성 피해 강화 (소)",
+    "description": "땅 속성 공격 피해 증가 1.0%"
+  },
+  "ElementBoost_Earth_1_Otomo_Only_Equip": {
+    "localized_name": "팰 땅 속성 피해 강화 Lv1",
+    "description": "땅 속성 공격 피해 증가 6.0%"
+  },
+  "ElementBoost_Earth_1_PAL": {
+    "localized_name": "대지의 힘",
+    "description": "땅 속성 공격 피해 증가 10.0%"
+  },
+  "ElementBoost_Earth_2_BossDefeat": {
+    "localized_name": "땅 속성 피해 강화 (중)",
+    "description": "땅 속성 공격 피해 증가 2.0%"
+  },
+  "ElementBoost_Earth_2_Otomo_Only_Equip": {
+    "localized_name": "팰 땅 속성 피해 강화 Lv2",
+    "description": "땅 속성 공격 피해 증가 12.0%"
+  },
+  "ElementBoost_Earth_2_PAL": {
+    "localized_name": "지제",
+    "description": "땅 속성 공격 피해 증가 30.0%"
+  },
+  "ElementBoost_Earth_3_BossDefeat": {
+    "localized_name": "땅 속성 피해 강화 (대)",
+    "description": "땅 속성 공격 피해 증가 3.0%"
+  },
+  "ElementBoost_Earth_3_Otomo_Only_Equip": {
+    "localized_name": "팰 땅 속성 피해 강화 Lv3",
+    "description": "땅 속성 공격 피해 증가 18.0%"
+  },
+  "ElementBoost_Earth_4_Otomo_Only_Equip": {
+    "localized_name": "팰 땅 속성 피해 강화 Lv4",
+    "description": "땅 속성 공격 피해 증가 20.0%"
+  },
+  "ElementBoost_Electricity_1_BossDefeat": {
+    "localized_name": "번개 속성 피해 강화 (소)",
+    "description": "번개 속성 공격 피해 증가 1.0%"
+  },
+  "ElementBoost_Electricity_1_Otomo_Only_Equip": {
+    "localized_name": "팰 번개 속성 피해 강화 Lv1",
+    "description": "번개 속성 공격 피해 증가 6.0%"
+  },
+  "ElementBoost_Electricity_2_BossDefeat": {
+    "localized_name": "번개 속성 피해 강화 (중)",
+    "description": "번개 속성 공격 피해 증가 2.0%"
+  },
+  "ElementBoost_Electricity_2_Otomo_Only_Equip": {
+    "localized_name": "팰 번개 속성 피해 강화 Lv2",
+    "description": "번개 속성 공격 피해 증가 12.0%"
+  },
+  "ElementBoost_Electricity_3_BossDefeat": {
+    "localized_name": "번개 속성 피해 강화 (대)",
+    "description": "번개 속성 공격 피해 증가 3.0%"
+  },
+  "ElementBoost_Electricity_3_Otomo_Only_Equip": {
+    "localized_name": "팰 번개 속성 피해 강화 Lv3",
+    "description": "번개 속성 공격 피해 증가 18.0%"
+  },
+  "ElementBoost_Electricity_4_Otomo_Only_Equip": {
+    "localized_name": "팰 번개 속성 피해 강화 Lv4",
+    "description": "번개 속성 공격 피해 증가 20.0%"
+  },
+  "ElementBoost_Fire_1_BossDefeat": {
+    "localized_name": "화염 속성 피해 강화 (소)",
+    "description": "화염 속성 공격 피해 증가 1.0%"
+  },
+  "ElementBoost_Fire_1_Otomo_Only_Equip": {
+    "localized_name": "팰 화염 속성 피해 강화 Lv1",
+    "description": "화염 속성 공격 피해 증가 6.0%"
+  },
+  "ElementBoost_Fire_1_PAL": {
+    "localized_name": "불놀이 선호",
+    "description": "화염 속성 공격 피해 증가 10.0%"
+  },
+  "ElementBoost_Fire_2_BossDefeat": {
+    "localized_name": "화염 속성 피해 강화 (중)",
+    "description": "화염 속성 공격 피해 증가 2.0%"
+  },
+  "ElementBoost_Fire_2_Otomo_Only_Equip": {
+    "localized_name": "팰 화염 속성 피해 강화 Lv2",
+    "description": "화염 속성 공격 피해 증가 12.0%"
+  },
+  "ElementBoost_Fire_2_PAL": {
+    "localized_name": "염제",
+    "description": "화염 속성 공격 피해 증가 30.0%"
+  },
+  "ElementBoost_Fire_3_BossDefeat": {
+    "localized_name": "화염 속성 피해 강화 (대)",
+    "description": "화염 속성 공격 피해 증가 3.0%"
+  },
+  "ElementBoost_Fire_3_Otomo_Only_Equip": {
+    "localized_name": "팰 화염 속성 피해 강화 Lv3",
+    "description": "화염 속성 공격 피해 증가 18.0%"
+  },
+  "ElementBoost_Fire_4_Otomo_Only_Equip": {
+    "localized_name": "팰 화염 속성 피해 강화 Lv4",
+    "description": "화염 속성 공격 피해 증가 20.0%"
+  },
+  "ElementBoost_Ice_1_BossDefeat": {
+    "localized_name": "얼음 속성 피해 강화 (소)",
+    "description": "얼음 속성 공격 피해 증가 1.0%"
+  },
+  "ElementBoost_Ice_1_Otomo_Only_Equip": {
+    "localized_name": "팰 얼음 속성 피해 강화 Lv1",
+    "description": "얼음 속성 공격 피해 증가 6.0%"
+  },
+  "ElementBoost_Ice_1_PAL": {
+    "localized_name": "냉혈",
+    "description": "얼음 속성 공격 피해 증가 10.0%"
+  },
+  "ElementBoost_Ice_2_BossDefeat": {
+    "localized_name": "얼음 속성 피해 강화 (중)",
+    "description": "얼음 속성 공격 피해 증가 2.0%"
+  },
+  "ElementBoost_Ice_2_Otomo_Only_Equip": {
+    "localized_name": "팰 얼음 속성 피해 강화 Lv2",
+    "description": "얼음 속성 공격 피해 증가 12.0%"
+  },
+  "ElementBoost_Ice_2_PAL": {
+    "localized_name": "빙제",
+    "description": "얼음 속성 공격 피해 증가 30.0%"
+  },
+  "ElementBoost_Ice_3_BossDefeat": {
+    "localized_name": "얼음 속성 피해 강화 (대)",
+    "description": "얼음 속성 공격 피해 증가 3.0%"
+  },
+  "ElementBoost_Ice_3_Otomo_Only_Equip": {
+    "localized_name": "팰 얼음 속성 피해 강화 Lv3",
+    "description": "얼음 속성 공격 피해 증가 18.0%"
+  },
+  "ElementBoost_Ice_4_Otomo_Only_Equip": {
+    "localized_name": "팰 얼음 속성 피해 강화 Lv4",
+    "description": "얼음 속성 공격 피해 증가 20.0%"
+  },
+  "ElementBoost_Leaf_1_BossDefeat": {
+    "localized_name": "풀 속성 피해 강화 (소)",
+    "description": "풀 속성 공격 피해 증가 1.0%"
+  },
+  "ElementBoost_Leaf_1_Otomo_Only_Equip": {
+    "localized_name": "팰 풀 속성 피해 강화 Lv1",
+    "description": "풀 속성 공격 피해 증가 6.0%"
+  },
+  "ElementBoost_Leaf_1_PAL": {
+    "localized_name": "초목의 향기",
+    "description": "풀 속성 공격 피해 증가 10.0%"
+  },
+  "ElementBoost_Leaf_2_BossDefeat": {
+    "localized_name": "풀 속성 피해 강화 (중)",
+    "description": "풀 속성 공격 피해 증가 2.0%"
+  },
+  "ElementBoost_Leaf_2_Otomo_Only_Equip": {
+    "localized_name": "팰 풀 속성 피해 강화 Lv2",
+    "description": "풀 속성 공격 피해 증가 12.0%"
+  },
+  "ElementBoost_Leaf_2_PAL": {
+    "localized_name": "정령왕",
+    "description": "풀 속성 공격 피해 증가 30.0%"
+  },
+  "ElementBoost_Leaf_3_BossDefeat": {
+    "localized_name": "풀 속성 피해 강화 (대)",
+    "description": "풀 속성 공격 피해 증가 3.0%"
+  },
+  "ElementBoost_Leaf_3_Otomo_Only_Equip": {
+    "localized_name": "팰 풀 속성 피해 강화 Lv3",
+    "description": "풀 속성 공격 피해 증가 18.0%"
+  },
+  "ElementBoost_Leaf_4_Otomo_Only_Equip": {
+    "localized_name": "팰 풀 속성 피해 강화 Lv4",
+    "description": "풀 속성 공격 피해 증가 20.0%"
+  },
+  "ElementBoost_Normal_1_BossDefeat": {
+    "localized_name": "무속성 피해 강화 (소)",
+    "description": "무속성 공격 피해 증가 1.0%"
+  },
+  "ElementBoost_Normal_1_Otomo_Only_Equip": {
+    "localized_name": "팰 무속성 피해 강화 Lv1",
+    "description": "무속성 공격 피해 증가 6.0%"
+  },
+  "ElementBoost_Normal_1_PAL": {
+    "localized_name": "무의 경지",
+    "description": "무속성 공격 피해 증가 10.0%"
+  },
+  "ElementBoost_Normal_2_BossDefeat": {
+    "localized_name": "무속성 피해 강화 (중)",
+    "description": "무속성 공격 피해 증가 2.0%"
+  },
+  "ElementBoost_Normal_2_Otomo_Only_Equip": {
+    "localized_name": "팰 무속성 피해 강화 Lv2",
+    "description": "무속성 공격 피해 증가 12.0%"
+  },
+  "ElementBoost_Normal_2_PAL": {
+    "localized_name": "성천",
+    "description": "무속성 공격 피해 증가 30.0%"
+  },
+  "ElementBoost_Normal_3_BossDefeat": {
+    "localized_name": "무속성 피해 강화 (대)",
+    "description": "무속성 공격 피해 증가 3.0%"
+  },
+  "ElementBoost_Normal_3_Otomo_Only_Equip": {
+    "localized_name": "팰 무속성 피해 강화 Lv3",
+    "description": "무속성 공격 피해 증가 18.0%"
+  },
+  "ElementBoost_Normal_4_Otomo_Only_Equip": {
+    "localized_name": "팰 무속성 피해 강화 Lv4",
+    "description": "무속성 공격 피해 증가 20.0%"
+  },
+  "ElementBoost_Thunder_1_PAL": {
+    "localized_name": "콘덴서",
+    "description": "번개 속성 공격 피해 증가 10.0%"
+  },
+  "ElementBoost_Thunder_2_PAL": {
+    "localized_name": "뇌제",
+    "description": "번개 속성 공격 피해 증가 30.0%"
+  },
+  "ElementBoost_Water_1_BossDefeat": {
+    "localized_name": "물 속성 피해 강화 (소)",
+    "description": "물 속성 공격 피해 증가 1.0%"
+  },
+  "ElementBoost_Water_1_Otomo_Only_Equip": {
+    "localized_name": "팰 물 속성 피해 강화 Lv1",
+    "description": "물 속성 공격 피해 증가 6.0%"
+  },
+  "ElementBoost_Water_2_BossDefeat": {
+    "localized_name": "물 속성 피해 강화 (중)",
+    "description": "물 속성 공격 피해 증가 2.0%"
+  },
+  "ElementBoost_Water_2_Otomo_Only_Equip": {
+    "localized_name": "팰 물 속성 피해 강화 Lv2",
+    "description": "물 속성 공격 피해 증가 12.0%"
+  },
+  "ElementBoost_Water_3_BossDefeat": {
+    "localized_name": "물 속성 피해 강화 (대)",
+    "description": "물 속성 공격 피해 증가 3.0%"
+  },
+  "ElementBoost_Water_3_Otomo_Only_Equip": {
+    "localized_name": "팰 물 속성 피해 강화 Lv3",
+    "description": "물 속성 공격 피해 증가 18.0%"
+  },
+  "ElementBoost_Water_4_Otomo_Only_Equip": {
+    "localized_name": "팰 물 속성 피해 강화 Lv4",
+    "description": "물 속성 공격 피해 증가 20.0%"
+  },
+  "ElementResist_Aqua_1": {
+    "localized_name": "물 속성 피해 경감 Lv1",
+    "description": "물 속성 피해 경감 15.0%"
+  },
+  "ElementResist_Aqua_1_PAL": {
+    "localized_name": "방수 가공",
+    "description": "물 속성 피해 경감 10.0%"
+  },
+  "ElementResist_Aqua_2": {
+    "localized_name": "물 속성 피해 경감 Lv2",
+    "description": "물 속성 피해 경감 25.0%"
+  },
+  "ElementResist_Aqua_3": {
+    "localized_name": "물 속성 피해 경감 Lv3",
+    "description": "물 속성 피해 경감 30.0%"
+  },
+  "ElementResist_Aqua_4": {
+    "localized_name": "물 속성 피해 경감 Lv4",
+    "description": "물 속성 피해 경감 35.0%"
+  },
+  "ElementResist_Dark_1": {
+    "localized_name": "어둠 속성 피해 경감 Lv1",
+    "description": "어둠 속성 피해 경감 15.0%"
+  },
+  "ElementResist_Dark_1_PAL": {
+    "localized_name": "밝은 성격",
+    "description": "어둠 속성 피해 경감 10.0%"
+  },
+  "ElementResist_Dark_2": {
+    "localized_name": "어둠 속성 피해 경감 Lv2",
+    "description": "어둠 속성 피해 경감 25.0%"
+  },
+  "ElementResist_Dark_3": {
+    "localized_name": "어둠 속성 피해 경감 Lv3",
+    "description": "어둠 속성 피해 경감 30.0%"
+  },
+  "ElementResist_Dark_4": {
+    "localized_name": "어둠 속성 피해 경감 Lv4",
+    "description": "어둠 속성 피해 경감 35.0%"
+  },
+  "ElementResist_Dragon_1": {
+    "localized_name": "용 속성 피해 경감 Lv1",
+    "description": "용 속성 피해 경감 15.0%"
+  },
+  "ElementResist_Dragon_1_PAL": {
+    "localized_name": "용 학살자",
+    "description": "용 속성 피해 경감 10.0%"
+  },
+  "ElementResist_Dragon_2": {
+    "localized_name": "용 속성 피해 경감 Lv2",
+    "description": "용 속성 피해 경감 25.0%"
+  },
+  "ElementResist_Dragon_3": {
+    "localized_name": "용 속성 피해 경감 Lv3",
+    "description": "용 속성 피해 경감 30.0%"
+  },
+  "ElementResist_Dragon_4": {
+    "localized_name": "용 속성 피해 경감 Lv4",
+    "description": "용 속성 피해 경감 35.0%"
+  },
+  "ElementResist_Earth_1": {
+    "localized_name": "땅 속성 피해 경감 Lv1",
+    "description": "땅 속성 피해 경감 15.0%"
+  },
+  "ElementResist_Earth_1_PAL": {
+    "localized_name": "내진 구조",
+    "description": "땅 속성 피해 경감 10.0%"
+  },
+  "ElementResist_Earth_2": {
+    "localized_name": "땅 속성 피해 경감 Lv2",
+    "description": "땅 속성 피해 경감 25.0%"
+  },
+  "ElementResist_Earth_3": {
+    "localized_name": "땅 속성 피해 경감 Lv3",
+    "description": "땅 속성 피해 경감 30.0%"
+  },
+  "ElementResist_Earth_4": {
+    "localized_name": "땅 속성 피해 경감 Lv4",
+    "description": "땅 속성 피해 경감 35.0%"
+  },
+  "ElementResist_Fire_1": {
+    "localized_name": "화염 속성 피해 경감 Lv1",
+    "description": "화염 속성 피해 경감 15.0%"
+  },
+  "ElementResist_Fire_1_PAL": {
+    "localized_name": "일광욕 선호",
+    "description": "화염 속성 피해 경감 10.0%"
+  },
+  "ElementResist_Fire_2": {
+    "localized_name": "화염 속성 피해 경감 Lv2",
+    "description": "화염 속성 피해 경감 25.0%"
+  },
+  "ElementResist_Fire_3": {
+    "localized_name": "화염 속성 피해 경감 Lv3",
+    "description": "화염 속성 피해 경감 30.0%"
+  },
+  "ElementResist_Fire_4": {
+    "localized_name": "화염 속성 피해 경감 Lv4",
+    "description": "화염 속성 피해 경감 35.0%"
+  },
+  "ElementResist_Ice_1": {
+    "localized_name": "얼음 속성 피해 경감 Lv1",
+    "description": "얼음 속성 피해 경감 15.0%"
+  },
+  "ElementResist_Ice_1_PAL": {
+    "localized_name": "고온 체질",
+    "description": "얼음 속성 피해 경감 10.0%"
+  },
+  "ElementResist_Ice_2": {
+    "localized_name": "얼음 속성 피해 경감 Lv2",
+    "description": "얼음 속성 피해 경감 25.0%"
+  },
+  "ElementResist_Ice_3": {
+    "localized_name": "얼음 속성 피해 경감 Lv3",
+    "description": "얼음 속성 피해 경감 30.0%"
+  },
+  "ElementResist_Ice_4": {
+    "localized_name": "얼음 속성 피해 경감 Lv4",
+    "description": "얼음 속성 피해 경감 35.0%"
+  },
+  "ElementResist_Leaf_1": {
+    "localized_name": "풀 속성 피해 경감 Lv1",
+    "description": "풀 속성 피해 경감 15.0%"
+  },
+  "ElementResist_Leaf_1_PAL": {
+    "localized_name": "방초 효과",
+    "description": "풀 속성 피해 경감 10.0%"
+  },
+  "ElementResist_Leaf_2": {
+    "localized_name": "풀 속성 피해 경감 Lv2",
+    "description": "풀 속성 피해 경감 25.0%"
+  },
+  "ElementResist_Leaf_3": {
+    "localized_name": "풀 속성 피해 경감 Lv3",
+    "description": "풀 속성 피해 경감 30.0%"
+  },
+  "ElementResist_Leaf_4": {
+    "localized_name": "풀 속성 피해 경감 Lv4",
+    "description": "풀 속성 피해 경감 35.0%"
+  },
+  "ElementResist_Normal_1": {
+    "localized_name": "무속성 피해 경감 Lv1",
+    "description": "무속성 피해 경감 15.0%"
+  },
+  "ElementResist_Normal_1_PAL": {
+    "localized_name": "어브노멀",
+    "description": "무속성 피해 경감 10.0%"
+  },
+  "ElementResist_Normal_2": {
+    "localized_name": "무속성 피해 경감 Lv2",
+    "description": "무속성 피해 경감 25.0%"
+  },
+  "ElementResist_Normal_3": {
+    "localized_name": "무속성 피해 경감 Lv3",
+    "description": "무속성 피해 경감 30.0%"
+  },
+  "ElementResist_Normal_4": {
+    "localized_name": "무속성 피해 경감 Lv4",
+    "description": "무속성 피해 경감 35.0%"
+  },
+  "ElementResist_Thunder_1": {
+    "localized_name": "번개 속성 피해 경감 Lv1",
+    "description": "번개 속성 피해 경감 15.0%"
+  },
+  "ElementResist_Thunder_1_PAL": {
+    "localized_name": "절연체",
+    "description": "번개 속성 피해 경감 10.0%"
+  },
+  "ElementResist_Thunder_2": {
+    "localized_name": "번개 속성 피해 경감 Lv2",
+    "description": "번개 속성 피해 경감 25.0%"
+  },
+  "ElementResist_Thunder_3": {
+    "localized_name": "번개 속성 피해 경감 Lv3",
+    "description": "번개 속성 피해 경감 30.0%"
+  },
+  "ElementResist_Thunder_4": {
+    "localized_name": "번개 속성 피해 경감 Lv4",
+    "description": "번개 속성 피해 경감 35.0%"
+  },
+  "EternalFlame": {
+    "localized_name": "영원한 불꽃",
+    "description": "화염 속성 공격 피해 증가 30.0% 번개 속성 공격 피해 증가 30.0%"
+  },
+  "ForestBoss": {
+    "localized_name": "애호 집행",
+    "description": "팰에게 주는 피해량 -999.0% 인간에게 주는 피해량 +150.0%"
+  },
+  "FriendshipPoint_Increase_EquipSkill": {
+    "localized_name": "보유 팰의 신뢰도 상승량 증가",
+    "description": "신뢰도 +50.0%"
+  },
+  "FullStomach_Down_1_BossDefeat": {
+    "localized_name": "FullStomach_Down_1_BossDefeat",
+    "description": "포만도 쉽게 내려가지 않음 <NumBlue_13>+10.0%</>"
+  },
+  "GYM_BlackGriffon_otomo": {
+    "localized_name": "생체 개변",
+    "description": "SAN 수치가 감소하지 않는다 보유하고 있는 동안 수술 비용 -50% (중복 불가) 거점에 있는 동안 배합 목장에 배치한 팰의 알 생산 속도 +50.0% (중복 불가)"
+  },
+  "GYM_BlueSkyDragon_otomo": {
+    "localized_name": "천의무봉",
+    "description": "모든 상태 이상 무효 모든 속성 피해 경감 15.0% 이동 속도 상승 +20.0% 최대 기력 +50.0%"
+  },
+  "GYM_ElecPanda_Otomo": {
+    "localized_name": "해치워 버려!",
+    "description": "파트너 스킬로 공격하는 동안 공격 및 방어 +50.0% 보유하고 있는 동안 쓰러뜨린 적이 10% 확률로 금화를 드롭한다 (중복 불가)"
+  },
+  "GYM_Horus_otomo": {
+    "localized_name": "모래밭의 주인",
+    "description": "보유하고 있는 동안 현상범 토벌 증표 드롭량 +100.0% (중복 불가) 함께 싸우는 동안 모든 범죄 행위가 합법화된다"
+  },
+  "GYM_LilyQueen_otomo": {
+    "localized_name": "자애로운 격려",
+    "description": "파트너 스킬 발동 시 회복 대상의 공격이 30초 동안 +50.0%"
+  },
+  "GYM_MoonQueen_otomo": {
+    "localized_name": "광화수월",
+    "description": "밤 시간 동안 플레이어의 이동 속도 상승 +15.0% (중복 불가) 플레이어의 근접 공격 피해량 +20.0% (중복 불가) 플레이어의 근접 공격 속도 +20.0% (중복 불가)"
+  },
+  "GYM_NAME_Desert": {
+    "localized_name": "팰파고스섬 자경단 간부",
+    "description": "공격 +20.0% MoveSpeed +10.0%"
+  },
+  "GYM_NAME_Forest": {
+    "localized_name": "팰 애호 단체 창시자",
+    "description": "공격 +20.0% MoveSpeed +10.0%"
+  },
+  "GYM_NAME_Meadow": {
+    "localized_name": "레인 밀렵단 간부",
+    "description": "공격 +20.0% 이동 속도 상승 +10.0%"
+  },
+  "GYM_NAME_Sakurajima": {
+    "localized_name": "달꽃단 대장",
+    "description": "공격 +20.0% MoveSpeed +10.0%"
+  },
+  "GYM_NAME_Snow": {
+    "localized_name": "팰 유전자 연구 부대 대장",
+    "description": "공격 +20.0% MoveSpeed +10.0%"
+  },
+  "GYM_NAME_Viking": {
+    "localized_name": "천락의 민족 수령",
+    "description": "공격 +20.0% MoveSpeed +10.0%"
+  },
+  "GYM_NAME_Volcano": {
+    "localized_name": "영원한 불꽃의 동지의 영혼 지도자",
+    "description": "공격 +20.0% MoveSpeed +10.0%"
+  },
+  "GYM_ThunderDragonMan_otomo": {
+    "localized_name": "프라임 비트",
+    "description": "화상 상태 이상 피해 무효 플레이어가 1초 동안 춤을 출 때마다 액슬&볼젝스의 공격 및 방어 +1.0% 이 효과는 최대 30회까지 축적된다 마지막 축적 수가 증가한 뒤 10초가 경과하면, 매초마다 축적 수가 3회씩 감소한다"
+  },
+  "GrassBoss": {
+    "localized_name": "당장 이리 내!",
+    "description": "보유하고 있는 동안 쓰러뜨린 적의 아이템 드롭량 +30.0% (중복 불가) 보유하고 있는 동안 쓰러뜨린 적이 10% 확률로 금화를 드롭한다 (중복 불가)"
+  },
+  "HP_ACC_up1": {
+    "localized_name": "HP 증가 Lv1",
+    "description": "최대 HP +10.0%"
+  },
+  "HP_ACC_up2": {
+    "localized_name": "HP 증가 Lv2",
+    "description": "최대 HP +15.0%"
+  },
+  "HP_ACC_up3": {
+    "localized_name": "HP 증가 Lv3",
+    "description": "최대 HP +20.0%"
+  },
+  "HP_ACC_up4": {
+    "localized_name": "HP 증가 Lv4",
+    "description": "최대 HP +25.0%"
+  },
+  "Invader": {
+    "localized_name": "침략자",
+    "description": "어둠 속성 공격 피해 증가 30.0% 용 속성 공격 피해 증가 30.0%"
+  },
+  "Invalid_ToxicGas_EquipSkill": {
+    "localized_name": "독가스 피해 무효",
+    "description": "InvalidToxicGas"
+  },
+  "JumpCount_Increase1": {
+    "localized_name": "점프 횟수 증가 +1",
+    "description": "점프 횟수 증가 +1"
+  },
+  "JumpCount_Increase2": {
+    "localized_name": "점프 횟수 증가 +2",
+    "description": "점프 횟수 증가 +2"
+  },
+  "JumpCount_Increase3": {
+    "localized_name": "점프 횟수 증가 +3",
+    "description": "점프 횟수 증가 +3"
+  },
+  "JumpPower_Increase": {
+    "localized_name": "점프력 강화",
+    "description": "점프력 강화"
+  },
+  "Legend": {
+    "localized_name": "전설",
+    "description": "공격 +20.0% 방어 +20.0% 이동 속도 상승 +20.0%"
+  },
+  "MaxInventoryWeight_up": {
+    "localized_name": "최대 소지 중량 증가 Lv1",
+    "description": "소지 중량 +50.0%"
+  },
+  "MaxInventoryWeight_up2": {
+    "localized_name": "최대 소지 중량 증가 Lv2",
+    "description": "소지 중량 +150.0%"
+  },
+  "MaxInventoryWeight_up3": {
+    "localized_name": "최대 소지 중량 증가 Lv3",
+    "description": "소지 중량 +200.0%"
+  },
+  "MaxInventoryWeight_up_Equip_1": {
+    "localized_name": "최대 소지 중량 증가 Lv1",
+    "description": "소지 중량 +50.0%"
+  },
+  "MaxInventoryWeight_up_Equip_2": {
+    "localized_name": "최대 소지 중량 증가 Lv2",
+    "description": "소지 중량 +100.0%"
+  },
+  "MaxInventoryWeight_up_Equip_3": {
+    "localized_name": "최대 소지 중량 증가 Lv3",
+    "description": "소지 중량 +200.0%"
+  },
+  "MaxInventoryWeight_up_Equip_4": {
+    "localized_name": "최대 소지 중량 증가 Lv4",
+    "description": "소지 중량 +300.0%"
+  },
+  "MiniNushi": {
+    "localized_name": "월척",
+    "description": "물 속성 공격 피해 증가 5.0% 얼음 속성 공격 피해 증가 5.0% 방어 +5.0%"
+  },
+  "MoveSpeed_up_1": {
+    "localized_name": "재빠름",
+    "description": "이동 속도 상승 +10.0%"
+  },
+  "MoveSpeed_up_2": {
+    "localized_name": "달리기 왕",
+    "description": "이동 속도 상승 +20.0%"
+  },
+  "MoveSpeed_up_3": {
+    "localized_name": "신속",
+    "description": "이동 속도 상승 +30.0%"
+  },
+  "MutationPal_Babysitter": {
+    "localized_name": "베이비시터",
+    "description": "거점에 있는 동안 배합 목장에 배치한 팰의 알 생산 속도 +30.0%, 부화 속도 +30.0%"
+  },
+  "MutationPal_ExplosionResist": {
+    "localized_name": "중장갑",
+    "description": "폭발 피해 <Status_Up>무효</>"
+  },
+  "MutationPal_Immortal": {
+    "localized_name": "불사신",
+    "description": "준 피해의 5.0%를 흡수하여 HP를 회복한다. 팰 HP 자연 회복량 +100.0% 공격 +15.0%"
+  },
+  "MutationPal_Mutant": {
+    "localized_name": "특이 체질",
+    "description": "팰과 플레이어의 HP 자연 회복량 +50.0% 방어 +25.0% 독 상태 이상 피해 무효 화상 상태 이상 피해 무효"
+  },
+  "NightOwl": {
+    "localized_name": "밤샘",
+    "description": "한밤중에도 일어나 있기 때문인지, 낮잠을 자주 잔다."
+  },
+  "Nocturnal": {
+    "localized_name": "불면",
+    "description": "밤이 되어도 잠들지 않고 계속 일한다."
+  },
+  "NonKilling": {
+    "localized_name": "힘 조절",
+    "description": "평화주의자. 공격 대상의 HP를 1 미만으로 깎을 수 없게 된다."
+  },
+  "Noukin": {
+    "localized_name": "운동 바보",
+    "description": "공격 +30.0% 작업 속도 -50.0%"
+  },
+  "Nushi": {
+    "localized_name": "터주",
+    "description": "물 속성 공격 피해 증가 20.0% 얼음 속성 공격 피해 증가 20.0% 방어 +20.0%"
+  },
+  "OctaviaArmorVampire": {
+    "localized_name": "블러드 퓨얼",
+    "description": "준 피해의 1.0%를 흡수하여 HP를 회복한다."
+  },
+  "PAL_ALLAttack_down1": {
+    "localized_name": "겁쟁이",
+    "description": "공격 -10.0%"
+  },
+  "PAL_ALLAttack_down2": {
+    "localized_name": "무사주의자",
+    "description": "공격 -20.0%"
+  },
+  "PAL_ALLAttack_up1": {
+    "localized_name": "용감",
+    "description": "공격 +10.0%"
+  },
+  "PAL_ALLAttack_up2": {
+    "localized_name": "사나움",
+    "description": "공격 +20.0%"
+  },
+  "PAL_ALLAttack_up3": {
+    "localized_name": "귀신",
+    "description": "공격 +30.0% 방어 +5.0%"
+  },
+  "PAL_CorporateSlave": {
+    "localized_name": "일 노예",
+    "description": "작업 속도 +30.0% 공격 -30.0%"
+  },
+  "PAL_FullStomach_Down_1": {
+    "localized_name": "소식",
+    "description": "포만도 쉽게 내려가지 않음 <NumBlue_13>+10.0%</>"
+  },
+  "PAL_FullStomach_Down_2": {
+    "localized_name": "식습관의 달인",
+    "description": "포만도 쉽게 내려가지 않음 <NumBlue_13>+15.0%</>"
+  },
+  "PAL_FullStomach_Down_3": {
+    "localized_name": "절식의 극의",
+    "description": "포만도 쉽게 내려가지 않음 <NumBlue_13>+20.0%</>"
+  },
+  "PAL_FullStomach_Up_1": {
+    "localized_name": "먹보",
+    "description": "포만도 쉽게 내려감 <NumRed_13>+10.0%</>"
+  },
+  "PAL_FullStomach_Up_2": {
+    "localized_name": "블랙홀 위장",
+    "description": "포만도 쉽게 내려감 <NumRed_13>+15.0%</>"
+  },
+  "PAL_Sanity_Down_1": {
+    "localized_name": "긍정적인 사고",
+    "description": "SAN 수치 쉽게 내려가지 않음 <NumBlue_13>+10.0%</>"
+  },
+  "PAL_Sanity_Down_2": {
+    "localized_name": "일 중독",
+    "description": "SAN 수치 쉽게 내려가지 않음 <NumBlue_13>+15.0%</>"
+  },
+  "PAL_Sanity_Down_3": {
+    "localized_name": "부동명왕의 마음",
+    "description": "SAN 수치 쉽게 내려가지 않음 <NumBlue_13>+20.0%</>"
+  },
+  "PAL_Sanity_Up_1": {
+    "localized_name": "정신 불안정",
+    "description": "SAN 수치 쉽게 내려감 <NumRed_13>+10.0%</>"
+  },
+  "PAL_Sanity_Up_2": {
+    "localized_name": "파멸 기원",
+    "description": "SAN 수치 쉽게 내려감 <NumRed_13>+15.0%</>"
+  },
+  "PAL_SpiritualInst": {
+    "localized_name": "ko_Text",
+    "description": "작업 속도 -10.0% 방어 -10.0%"
+  },
+  "PAL_conceited": {
+    "localized_name": "자만심",
+    "description": "작업 속도 +10.0% 방어 -10.0%"
+  },
+  "PAL_masochist": {
+    "localized_name": "마조히스트",
+    "description": "방어 +15.0% 공격 -15.0%"
+  },
+  "PAL_oraora": {
+    "localized_name": "불량배",
+    "description": "공격 +10.0% 방어 -10.0%"
+  },
+  "PAL_rude": {
+    "localized_name": "난폭함",
+    "description": "공격 +15.0% 작업 속도 -10.0%"
+  },
+  "PAL_sadist": {
+    "localized_name": "사디스트",
+    "description": "공격 +15.0% 방어 -15.0%"
+  },
+  "PalExp_Increase_1_Otomo_Only_Equip": {
+    "localized_name": "팰 경험치 획득량 증가 Lv1",
+    "description": "PalExp_Increase +30.0%"
+  },
+  "PalExp_Increase_2_Otomo_Only_Equip": {
+    "localized_name": "팰 경험치 획득량 증가 Lv2",
+    "description": "PalExp_Increase +40.0%"
+  },
+  "PalExp_Increase_3_Otomo_Only_Equip": {
+    "localized_name": "팰 경험치 획득량 증가 Lv3",
+    "description": "PalExp_Increase +50.0%"
+  },
+  "PlayerSP_DecreaseRate_Passive": {
+    "localized_name": "피로 관리사",
+    "description": "플레이어의 기력 감소량 경감 +5.0%"
+  },
+  "Rare": {
+    "localized_name": "희귀",
+    "description": "공격 +15.0% 방어 +15.0% 작업 속도 +20.0%"
+  },
+  "ReloadSpeedUp_Passive": {
+    "localized_name": "재장전의 달인",
+    "description": "플레이어의 재장전 속도 상승 +4.0%"
+  },
+  "RideJumpCount_Increase1": {
+    "localized_name": "가벼운 몸",
+    "description": "탑승 중 점프 횟수 +1"
+  },
+  "RideJumpCount_Increase2": {
+    "localized_name": "하늘 뛰기",
+    "description": "탑승 중 점프 횟수 +2"
+  },
+  "SakurajimaBoss": {
+    "localized_name": "월화미인",
+    "description": "밤 시간 동안 플레이어의 이동 속도 상승 +15.0% (중복 불가) 함께 싸우는 동안 플레이어의 근접 공격이 기력을 소모하지 않으며, 항상 치명타로 적용된다"
+  },
+  "SalePrice_Down_1": {
+    "localized_name": "초라함",
+    "description": "거래 가격 악화 -10.0%"
+  },
+  "SalePrice_Up_1": {
+    "localized_name": "고귀",
+    "description": "거래 가격 개선 +5.0%"
+  },
+  "SalePrice_Up_2": {
+    "localized_name": "좋은 혈통",
+    "description": "거래 가격 개선 +3.0%"
+  },
+  "Salvation": {
+    "localized_name": "구세주",
+    "description": "무속성 공격 피해 증가 30.0% 풀 속성 공격 피해 증가 30.0%"
+  },
+  "SelfDeathAddItemDrop_up_1": {
+    "localized_name": "나누는 마음",
+    "description": "이 팰의 드롭 아이템 +15.0%"
+  },
+  "SelfDeathAddItemDrop_up_2": {
+    "localized_name": "서비스 정신",
+    "description": "이 팰의 드롭 아이템 +50.0%"
+  },
+  "SelfDeathAddItemDrop_up_3": {
+    "localized_name": "호쾌한 대접",
+    "description": "이 팰의 드롭 아이템 +100.0%"
+  },
+  "SnowBoss": {
+    "localized_name": "유전자 개조",
+    "description": "SAN 수치가 감소하지 않는다 거점에 있는 동안 연구 속도 +30.0% (중복 불가) 거점에 있는 동안 돌연변이 발생 확률 +2.0% (중복 불가)"
+  },
+  "SnowTigerBeastman_otomo": {
+    "localized_name": "불퇴전",
+    "description": "피격 경직 무효 넉백 무효 파트너 스킬로 공격했을 때 15초 간 비에른&빙호우거의 공격 및 방어 +30.0% (중복 불가)"
+  },
+  "SorajimaBoss": {
+    "localized_name": "명경지수",
+    "description": "모든 상태 이상 무효 자연 회복 속도 +500.0% HP가 높을수록 주는 피해량 상승 (최대 +50.0%)"
+  },
+  "SphereModule_Curve": {
+    "localized_name": "스피어 커브 +1",
+    "description": null
+  },
+  "SphereModule_Curve2": {
+    "localized_name": "스피어 슬라이더",
+    "description": null
+  },
+  "SphereModule_Heavy": {
+    "localized_name": "스피어 중량 +1",
+    "description": null
+  },
+  "SphereModule_Homing": {
+    "localized_name": "스피어 호밍",
+    "description": null
+  },
+  "SphereModule_Sniper": {
+    "localized_name": "스피어 비거리 +1",
+    "description": null
+  },
+  "SphereModule_Sniper2": {
+    "localized_name": "스피어 비거리 +2",
+    "description": null
+  },
+  "Stamina_Down_1": {
+    "localized_name": "은둔형 외톨이",
+    "description": "최대 기력 -25.0% ※탑승 가능한 팰에게만 적용"
+  },
+  "Stamina_Up_1": {
+    "localized_name": "넘쳐나는 기력",
+    "description": "최대 기력 +50.0% ※탑승 가능한 팰에게만 적용"
+  },
+  "Stamina_Up_2": {
+    "localized_name": "건강한 우량아",
+    "description": "최대 기력 +25.0% ※탑승 가능한 팰에게만 적용"
+  },
+  "Stamina_Up_3": {
+    "localized_name": "영구기관",
+    "description": "최대 기력 +75.0% ※탑승 가능한 팰에게만 적용"
+  },
+  "StonDrop_Boost_1": {
+    "localized_name": "채굴량 증가 Lv1",
+    "description": "석재 및 광석 드롭량이 약간 증가한다"
+  },
+  "StonDrop_Boost_2": {
+    "localized_name": "채굴량 증가 Lv2",
+    "description": "석재 및 광석 드롭량이 증가한다"
+  },
+  "StonDrop_Boost_3": {
+    "localized_name": "채굴량 증가 Lv3",
+    "description": "석재 및 광석 드롭량이 크게 증가한다"
+  },
+  "StonDrop_Boost_4": {
+    "localized_name": "채굴량 증가 Lv4",
+    "description": "석재 및 광석 드롭량이 상당히 증가한다"
+  },
+  "StonDrop_Boost_5": {
+    "localized_name": "채굴량 증가 Lv5",
+    "description": "석재 및 광석 드롭량이 아주 크게 증가한다"
+  },
+  "StonWoodDrop_Boost": {
+    "localized_name": "벌목 및 채굴량 증가",
+    "description": "목재, 석재, 광석 드롭량이 상당히 증가한다"
+  },
+  "SwimSpeed_up_1": {
+    "localized_name": "유연한 헤엄",
+    "description": "물 위 이동 속도 상승 +30.0%"
+  },
+  "SwimSpeed_up_2": {
+    "localized_name": "수영의 달인",
+    "description": "물 위 이동 속도 상승 +40.0%"
+  },
+  "SwimSpeed_up_3": {
+    "localized_name": "파도타기 왕",
+    "description": "물 위 이동 속도 상승 +50.0%"
+  },
+  "TemperatureResist_Cold1": {
+    "localized_name": "내한 Lv1",
+    "description": "TemperatureResist_Cold +1.0"
+  },
+  "TemperatureResist_Cold2": {
+    "localized_name": "내한 Lv2",
+    "description": "TemperatureResist_Cold +2.0"
+  },
+  "TemperatureResist_Cold3": {
+    "localized_name": "내한 Lv3",
+    "description": "TemperatureResist_Cold +3.0"
+  },
+  "TemperatureResist_Heat1": {
+    "localized_name": "내열 Lv1",
+    "description": "TemperatureResist_Heat +1.0"
+  },
+  "TemperatureResist_Heat1Cold1": {
+    "localized_name": "내열 Lv1 / 내한 Lv1",
+    "description": "TemperatureResist_Cold +1.0 TemperatureResist_Heat +1.0"
+  },
+  "TemperatureResist_Heat2": {
+    "localized_name": "내열 Lv2",
+    "description": "TemperatureResist_Heat +2.0"
+  },
+  "TemperatureResist_Heat2Cold2": {
+    "localized_name": "내열 Lv2 / 내한 Lv2",
+    "description": "TemperatureResist_Cold +2.0 TemperatureResist_Heat +2.0"
+  },
+  "TemperatureResist_Heat3": {
+    "localized_name": "내열 Lv3",
+    "description": "TemperatureResist_Heat +3.0"
+  },
+  "TemperatureResist_Heat3Cold3": {
+    "localized_name": "내열 Lv3 / 내한 Lv3",
+    "description": "TemperatureResist_Cold +3.0 TemperatureResist_Heat +3.0"
+  },
+  "Test_PalEgg_HatchingSpeed_Up": {
+    "localized_name": "박애주의자",
+    "description": "배합 목장에 배치된 동안 알 생산 속도가 100.0% 증가한다"
+  },
+  "TrainerATK_UP_1": {
+    "localized_name": "돌격 지휘자",
+    "description": "플레이어의 공격 증가 10.0%"
+  },
+  "TrainerDEF_UP_1": {
+    "localized_name": "철옹성의 책사",
+    "description": "플레이어의 방어 증가 10.0%"
+  },
+  "TrainerLogging_up1": {
+    "localized_name": "벌목 관리자",
+    "description": "플레이어의 벌목 효율 증가 25.0%"
+  },
+  "TrainerMining_up1": {
+    "localized_name": "광산 관리자",
+    "description": "플레이어의 채굴 효율 증가 25.0%"
+  },
+  "TrainerWorkSpeed_UP_1": {
+    "localized_name": "동기 부여",
+    "description": "플레이어의 작업 속도 증가 25.0%"
+  },
+  "Vampire": {
+    "localized_name": "흡혈귀",
+    "description": "준 피해의 5.0%를 흡수하여 HP를 회복한다. 밤이 되어도 잠들지 않고 계속 일한다."
+  },
+  "VikingBoss": {
+    "localized_name": "불요불굴",
+    "description": "피격 경직 무효 넉백 무효 치명적인 피해를 입을 경우 HP 1로 버틴 후, 10초 동안 무적 상태 및 공격 +100.0% 효과 종료 후 빈사 상태가 된다"
+  },
+  "Witch": {
+    "localized_name": "마녀",
+    "description": "어둠 속성 공격 피해 증가 30.0% 얼음 속성 공격 피해 증가 30.0%"
+  },
+  "WoodDrop_Boost_1": {
+    "localized_name": "벌목량 증가 Lv1",
+    "description": "목재 드롭량이 약간 증가한다"
+  },
+  "WoodDrop_Boost_2": {
+    "localized_name": "벌목량 증가 Lv2",
+    "description": "목재 드롭량이 증가한다"
+  },
+  "WoodDrop_Boost_3": {
+    "localized_name": "벌목량 증가 Lv3",
+    "description": "목재 드롭량이 크게 증가한다"
+  },
+  "WoodDrop_Boost_4": {
+    "localized_name": "벌목량 증가 Lv4",
+    "description": "목재 드롭량이 상당히 증가한다"
+  },
+  "WoodDrop_Boost_5": {
+    "localized_name": "벌목량 증가 Lv5",
+    "description": "목재 드롭량이 아주 크게 증가한다"
+  },
+  "WorkSpeed_ACC_up1": {
+    "localized_name": "고속 작업 Lv1",
+    "description": "작업 속도 +10.0%"
+  },
+  "WorkSpeed_ACC_up2": {
+    "localized_name": "고속 작업 Lv2",
+    "description": "작업 속도 +15.0%"
+  },
+  "WorkSpeed_ACC_up3": {
+    "localized_name": "고속 작업 Lv3",
+    "description": "작업 속도 +20.0%"
+  },
+  "WorkSpeed_ACC_up4": {
+    "localized_name": "고속 작업 Lv4",
+    "description": "작업 속도 +25.0%"
+  },
+  "WorkSuitabilityAddRank_MonsterFarm_1": {
+    "localized_name": "목장 아이",
+    "description": "목장의 작업 적성 +1"
+  },
+  "WorkSuitabilityAddRank_MonsterFarm_2": {
+    "localized_name": "목장 주인",
+    "description": "목장의 작업 적성 +2"
+  },
+  "WorldTreeDragon": {
+    "localized_name": "호메오스타시스",
+    "description": "팰의 HP 자연 회복량 +1000.0% 탑승 중 플레이어가 적에게 받는 피해를 무효화(즉사 효과는 무효 불가) 세계수의 나무와 바위는 접근해도 소멸되지 않는다"
+  },
+  "WorldTree_ATK": {
+    "localized_name": "양날의 성검",
+    "description": "공격 +50.0% 방어 -30.0% 세계수의 나무나 바위에 접근해도 소멸되지 않는다"
+  },
+  "WorldTree_ATK_DEF": {
+    "localized_name": "파괴신",
+    "description": "공격 +40.0% 방어 +20.0% 최대 HP -50.0% 세계수의 나무나 바위에 접근해도 소멸되지 않는다"
+  },
+  "WorldTree_CraftSpeed": {
+    "localized_name": "악마의 손",
+    "description": "작업 속도 <NumBlue_13>+</>90.0<NumBlue_13>%</> SAN 수치 쉽게 내려감 <NumRed_13>+15.0%</> 세계수의 나무나 바위에 접근해도 소멸되지 않는다"
+  },
+  "WorldTree_DEF": {
+    "localized_name": "성역의 육벽",
+    "description": "방어 +50.0% 공격 -30.0% 세계수의 나무나 바위에 접근해도 소멸되지 않는다"
+  },
+  "WorldTree_FullStomach": {
+    "localized_name": "신수의 못자리",
+    "description": "포만도 쉽게 내려가지 않음 +50.0% 최대 HP -20.0% 세계수의 나무와 바위는 접근해도 소멸되지 않는다"
+  },
+  "WorldTree_MoveSpeed": {
+    "localized_name": "차원 도약",
+    "description": "이동 속도 상승 <NumBlue_13>+</>50.0<NumBlue_13>%</> 포만도 쉽게 내려감 <NumRed_13>+15.0%</> 세계수의 나무나 바위에 접근해도 소멸되지 않는다"
+  },
+  "WorldTree_Sanity": {
+    "localized_name": "선인",
+    "description": "SAN 수치 쉽게 내려가지 않음 <NumBlue_13>+50.0%</> 작업 속도 -20.0<NumRed_13>%</> 세계수의 나무나 바위에 접근해도 소멸되지 않는다"
+  },
+  "YakushimaDagameBoost_Magic_Equip": {
+    "localized_name": "신성한 힘 (마법)",
+    "description": "DamageUpIfEquipped_YakushimaMagicWeapon +20.0%"
+  },
+  "YakushimaDagameBoost_Melee_Equip": {
+    "localized_name": "신성한 힘 (근거리)",
+    "description": "DamageUpIfEquipped_YakushimaMeleeWeapon +20.0%"
+  },
+  "YakushimaDagameBoost_Ranged_Equip": {
+    "localized_name": "신성한 힘 (원거리)",
+    "description": "DamageUpIfEquipped_YakushimaRangedWeapon +20.0%"
+  },
+  "YakushimaDagameBoost_Summon_Equip": {
+    "localized_name": "신성한 힘 (소환)",
+    "description": "DamageUpIfEquipped_YakushimaSummonWeapon +20.0%"
+  },
+  "YakushimaProtection_Equip": {
+    "localized_name": "신성한 수호",
+    "description": "ForYakushimaDefenceRate +30.0%"
+  },
+  "defense_ACC_up1": {
+    "localized_name": "방어 증가 Lv1",
+    "description": "방어 +10.0%"
+  },
+  "defense_ACC_up2": {
+    "localized_name": "방어 증가 Lv2",
+    "description": "방어 +15.0%"
+  },
+  "defense_ACC_up3": {
+    "localized_name": "방어 증가 Lv3",
+    "description": "방어 +20.0%"
+  },
+  "defense_ACC_up4": {
+    "localized_name": "방어 증가 Lv4",
+    "description": "방어 +25.0%"
+  }
+}

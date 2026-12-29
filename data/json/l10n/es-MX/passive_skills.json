@@ -1,0 +1,1754 @@
+{
+  "AirDash_1": {
+    "localized_name": "Propulsión aérea +1",
+    "description": "Propulsión aérea +1"
+  },
+  "AirDash_2": {
+    "localized_name": "Propulsión aérea +2",
+    "description": "Propulsión aérea +2"
+  },
+  "AirDash_3": {
+    "localized_name": "Propulsión aérea +3",
+    "description": "Propulsión aérea +3"
+  },
+  "AirDash_4": {
+    "localized_name": "Propulsión aérea +4",
+    "description": "Propulsión aérea +4"
+  },
+  "Alien": {
+    "localized_name": "Células biológicas desconocidas",
+    "description": "Ataque +10.0% Reducción del daño de tipo fuego: 15.0% Reducción del daño de tipo rayo: 15.0%"
+  },
+  "Attack_ACC_up1": {
+    "localized_name": "Aumento de ataque Nv. 1",
+    "description": "Ataque +5.0%"
+  },
+  "Attack_ACC_up1_Armor": {
+    "localized_name": "Aumento de ataque (menor) Nv. 1",
+    "description": "Ataque +3.0%"
+  },
+  "Attack_ACC_up1_Otomo_Only_Equip": {
+    "localized_name": "Aumento de ataque de los Pals Nv. 1",
+    "description": "Ataque +4.0%"
+  },
+  "Attack_ACC_up2": {
+    "localized_name": "Aumento de ataque Nv. 2",
+    "description": "Ataque +10.0%"
+  },
+  "Attack_ACC_up2_Armor": {
+    "localized_name": "Aumento de ataque (menor) Nv. 2",
+    "description": "Ataque +6.0%"
+  },
+  "Attack_ACC_up2_Otomo_Only_Equip": {
+    "localized_name": "Aumento de ataque de los Pals Nv. 2",
+    "description": "Ataque +8.0%"
+  },
+  "Attack_ACC_up3": {
+    "localized_name": "Aumento de ataque Nv. 3",
+    "description": "Ataque +15.0%"
+  },
+  "Attack_ACC_up3_Armor": {
+    "localized_name": "Aumento de ataque (menor) Nv. 3",
+    "description": "Ataque +9.0%"
+  },
+  "Attack_ACC_up3_Otomo_Only_Equip": {
+    "localized_name": "Aumento de ataque de los Pals Nv. 3",
+    "description": "Ataque +12.0%"
+  },
+  "Attack_ACC_up4": {
+    "localized_name": "Aumento de ataque Nv. 4",
+    "description": "Ataque +20.0%"
+  },
+  "Attack_ACC_up4_Armor": {
+    "localized_name": "Aumento de ataque (menor) Nv. 4",
+    "description": "Ataque +12.0%"
+  },
+  "Attack_ACC_up4_Otomo_Only_Equip": {
+    "localized_name": "Aumento de ataque de los Pals Nv. 4",
+    "description": "Ataque +16.0%"
+  },
+  "AutoHPRegeneRate_Passive": {
+    "localized_name": "Instructor de curación",
+    "description": "Regeneración de PV del jugador +5.0%"
+  },
+  "AvoidDurationUp_EquipSkill_2": {
+    "localized_name": "Extensión de invulnerabilidad al esquivar",
+    "description": "AvoidDurationUp_EquipSkill +20.0%"
+  },
+  "BossDefeatReward_AmaterasuWolf_Dark": {
+    "localized_name": "Aumenta un poco el daño tipo oscuridad",
+    "description": "Aumenta el daño de los ataques de tipo oscuridad en un 1.0 %"
+  },
+  "BossDefeatReward_Anubis": {
+    "localized_name": "Aumenta un poco el daño tipo tierra",
+    "description": "Aumenta el daño de los ataques de tipo tierra en un 1.0 %"
+  },
+  "BossDefeatReward_BadCatgirl": {
+    "localized_name": "Aumenta un poco el daño tipo oscuridad",
+    "description": "Aumenta el daño de los ataques de tipo oscuridad en un 1.0 %"
+  },
+  "BossDefeatReward_BerryGoat_Dark": {
+    "localized_name": "Aumenta el daño tipo planta",
+    "description": "Aumenta el daño de los ataques de tipo planta en un 2.0 %"
+  },
+  "BossDefeatReward_BlackMetalDragon": {
+    "localized_name": "Aumenta el daño tipo dragón",
+    "description": "Aumenta el daño de los ataques tipo dragón en un 2.0 %"
+  },
+  "BossDefeatReward_BlackPuppy": {
+    "localized_name": "Aumenta un poco el daño tipo oscuridad",
+    "description": "Aumenta el daño de los ataques de tipo oscuridad en un 1.0 %"
+  },
+  "BossDefeatReward_BlueDragon": {
+    "localized_name": "Aumenta un poco el daño tipo agua",
+    "description": "Aumenta el daño de los ataques de tipo agua en un 1.0 %"
+  },
+  "BossDefeatReward_BlueThunderHorse": {
+    "localized_name": "Aumenta el daño tipo rayo",
+    "description": "Aumenta el daño de los ataques de tipo rayo en un 2.0 %"
+  },
+  "BossDefeatReward_BlueberryFairy": {
+    "localized_name": "Aumenta el daño tipo planta",
+    "description": "Aumenta el daño de los ataques de tipo planta en un 2.0 %"
+  },
+  "BossDefeatReward_CactusDoll": {
+    "localized_name": "Aumenta un poco el daño tipo planta",
+    "description": "Aumenta el daño de los ataques de tipo planta en un 1.0 %"
+  },
+  "BossDefeatReward_CaptainPenguin": {
+    "localized_name": "Aumenta un poco el daño tipo agua",
+    "description": "Aumenta el daño de los ataques de tipo agua en un 1.0 %"
+  },
+  "BossDefeatReward_CatMage": {
+    "localized_name": "Aumenta un poco el daño tipo oscuridad",
+    "description": "Aumenta el daño de los ataques de tipo oscuridad en un 1.0 %"
+  },
+  "BossDefeatReward_CatVampire": {
+    "localized_name": "Aumenta un poco el daño tipo oscuridad",
+    "description": "Aumenta el daño de los ataques de tipo oscuridad en un 1.0 %"
+  },
+  "BossDefeatReward_CubeTurtle": {
+    "localized_name": "Aumenta un poco el daño tipo tierra",
+    "description": "Aumenta el daño de los ataques de tipo tierra en un 1.0 %"
+  },
+  "BossDefeatReward_CubeTurtle_Neutral": {
+    "localized_name": "Aumenta el daño no elemental",
+    "description": "Aumenta el daño de los ataques no elementales en un 2.0 %"
+  },
+  "BossDefeatReward_DarkScorpion": {
+    "localized_name": "Aumenta un poco el daño tipo oscuridad",
+    "description": "Aumenta el daño de los ataques de tipo oscuridad en un 1.0 %"
+  },
+  "BossDefeatReward_DarkScorpion_Ground": {
+    "localized_name": "Aumenta un poco el daño tipo tierra",
+    "description": "Aumenta el daño de los ataques de tipo tierra en un 1.0 %"
+  },
+  "BossDefeatReward_DomeArmorDragon": {
+    "localized_name": "Aumenta mucho el daño tipo dragón",
+    "description": "Aumenta el daño de los ataques tipo dragón en un 3.0 %"
+  },
+  "BossDefeatReward_ElecLizard": {
+    "localized_name": "Aumenta un poco el daño tipo rayo",
+    "description": "Aumenta el daño de los ataques de tipo rayo en un 1.0 %"
+  },
+  "BossDefeatReward_ElecPanda": {
+    "localized_name": "Aumenta el daño tipo rayo",
+    "description": "Aumenta el daño de los ataques de tipo rayo en un 2.0 %"
+  },
+  "BossDefeatReward_ElecSnail": {
+    "localized_name": "Aumenta un poco el daño tipo rayo",
+    "description": "Aumenta el daño de los ataques de tipo rayo en un 1.0 %"
+  },
+  "BossDefeatReward_FairyDragon": {
+    "localized_name": "Aumenta un poco el daño tipo dragón",
+    "description": "Aumenta el daño de los ataques tipo dragón en un 1.0 %"
+  },
+  "BossDefeatReward_FengyunDeeper": {
+    "localized_name": "Aumenta un poco el daño no elemental",
+    "description": "Aumenta el daño de los ataques no elementales en un 1.0 %"
+  },
+  "BossDefeatReward_FengyunDeeper_Electric": {
+    "localized_name": "Aumenta el daño tipo rayo",
+    "description": "Aumenta el daño de los ataques de tipo rayo en un 2.0 %"
+  },
+  "BossDefeatReward_FireKirin": {
+    "localized_name": "Aumenta un poco el daño tipo fuego",
+    "description": "Aumenta el daño de los ataques de tipo fuego en un 1.0 %"
+  },
+  "BossDefeatReward_FlameBuffalo": {
+    "localized_name": "Aumenta un poco el daño tipo fuego",
+    "description": "Aumenta el daño de los ataques de tipo fuego en un 1.0 %"
+  },
+  "BossDefeatReward_FlowerDinosaur_Electric": {
+    "localized_name": "Aumenta un poco el daño tipo rayo",
+    "description": "Aumenta el daño de los ataques de tipo rayo en un 1.0 %"
+  },
+  "BossDefeatReward_FlowerDoll": {
+    "localized_name": "Aumenta un poco el daño tipo planta",
+    "description": "Aumenta el daño de los ataques de tipo planta en un 1.0 %"
+  },
+  "BossDefeatReward_FoxExorcist": {
+    "localized_name": "Aumenta el daño tipo fuego",
+    "description": "Aumenta el daño de los ataques de tipo fuego en un 2.0 %"
+  },
+  "BossDefeatReward_FoxMage": {
+    "localized_name": "Aumenta un poco el daño tipo fuego",
+    "description": "Aumenta el daño de los ataques de tipo fuego en un 1.0 %"
+  },
+  "BossDefeatReward_GhostDragon": {
+    "localized_name": "Aumenta el daño tipo dragón",
+    "description": "Aumenta el daño de los ataques tipo dragón en un 2.0 %"
+  },
+  "BossDefeatReward_GhostRabbit": {
+    "localized_name": "Aumenta un poco el daño tipo oscuridad",
+    "description": "Aumenta el daño de los ataques de tipo oscuridad en un 1.0 %"
+  },
+  "BossDefeatReward_GoldenHorse": {
+    "localized_name": "Aumenta el daño tipo tierra",
+    "description": "Aumenta el daño de los ataques de tipo tierra en un 2.0 %"
+  },
+  "BossDefeatReward_GrassGolem": {
+    "localized_name": "Aumenta el daño tipo planta",
+    "description": "Aumenta el daño de los ataques de tipo planta en un 2.0 %"
+  },
+  "BossDefeatReward_GrassGolem_Dark": {
+    "localized_name": "Aumenta el daño tipo oscuridad",
+    "description": "Aumenta el daño de los ataques de tipo oscuridad en un 2.0 %"
+  },
+  "BossDefeatReward_GrassMammoth": {
+    "localized_name": "Aumenta el daño tipo planta",
+    "description": "Aumenta el daño de los ataques de tipo planta en un 2.0 %"
+  },
+  "BossDefeatReward_GrassPanda_Electric": {
+    "localized_name": "Aumenta un poco el daño tipo rayo",
+    "description": "Aumenta el daño de los ataques de tipo rayo en un 1.0 %"
+  },
+  "BossDefeatReward_GrassRabbitMan": {
+    "localized_name": "Aumenta un poco el daño tipo planta",
+    "description": "Aumenta el daño de los ataques de tipo planta en un 1.0 %"
+  },
+  "BossDefeatReward_GrimGirl": {
+    "localized_name": "Aumenta un poco el daño tipo oscuridad",
+    "description": "Aumenta el daño de los ataques de tipo oscuridad en un 1.0 %"
+  },
+  "BossDefeatReward_HawkBird": {
+    "localized_name": "Aumenta un poco el daño no elemental",
+    "description": "Aumenta el daño de los ataques no elementales en un 1.0 %"
+  },
+  "BossDefeatReward_HerculesBeetle": {
+    "localized_name": "Aumenta un poco el daño tipo tierra",
+    "description": "Aumenta el daño de los ataques de tipo tierra en un 1.0 %"
+  },
+  "BossDefeatReward_HerculesBeetle_Ground": {
+    "localized_name": "Aumenta el daño tipo tierra",
+    "description": "Aumenta el daño de los ataques de tipo tierra en un 2.0 %"
+  },
+  "BossDefeatReward_Horus_Water": {
+    "localized_name": "Aumenta el daño tipo agua",
+    "description": "Aumenta el daño de los ataques de tipo agua en un 2.0 %"
+  },
+  "BossDefeatReward_IceFox": {
+    "localized_name": "Aumenta un poco el daño tipo hielo",
+    "description": "Aumenta el daño de los ataques de tipo hielo en un 1.0 %"
+  },
+  "BossDefeatReward_IceHorse": {
+    "localized_name": "Aumenta mucho el daño tipo hielo",
+    "description": "Aumenta el daño de los ataques de tipo hielo en un 3.0 %"
+  },
+  "BossDefeatReward_IceHorse_Dark": {
+    "localized_name": "Aumenta un poco el daño tipo oscuridad",
+    "description": "Aumenta el daño de los ataques de tipo oscuridad en un 1.0 %"
+  },
+  "BossDefeatReward_IceNarwhal": {
+    "localized_name": "Aumenta mucho el daño tipo hielo",
+    "description": "Aumenta el daño de los ataques de tipo hielo en un 3.0 %"
+  },
+  "BossDefeatReward_IceNarwhal_Fire": {
+    "localized_name": "Aumenta mucho el daño tipo fuego",
+    "description": "Aumenta el daño de los ataques de tipo fuego en un 3.0 %"
+  },
+  "BossDefeatReward_JetDragon": {
+    "localized_name": "Aumenta mucho el daño tipo dragón",
+    "description": "Aumenta el daño de los ataques tipo dragón en un 3.0 %"
+  },
+  "BossDefeatReward_KabukiMan": {
+    "localized_name": "Aumenta el daño tipo fuego",
+    "description": "Aumenta el daño de los ataques de tipo fuego en un 2.0 %"
+  },
+  "BossDefeatReward_KingAlpaca": {
+    "localized_name": "Aumenta un poco el daño no elemental",
+    "description": "Aumenta el daño de los ataques no elementales en un 1.0 %"
+  },
+  "BossDefeatReward_KingAlpaca_Ice": {
+    "localized_name": "Aumenta el daño tipo hielo",
+    "description": "Aumenta el daño de los ataques de tipo hielo en un 2.0 %"
+  },
+  "BossDefeatReward_KingBahamut": {
+    "localized_name": "Aumenta mucho el daño tipo fuego",
+    "description": "Aumenta el daño de los ataques de tipo fuego en un 3.0 %"
+  },
+  "BossDefeatReward_Kirin": {
+    "localized_name": "Aumenta un poco el daño tipo rayo",
+    "description": "Aumenta el daño de los ataques de tipo rayo en un 1.0 %"
+  },
+  "BossDefeatReward_Kitsunebi_Ice": {
+    "localized_name": "Aumenta mucho el daño tipo hielo",
+    "description": "Aumenta el daño de los ataques de tipo hielo en un 3.0 %"
+  },
+  "BossDefeatReward_LazyCatfish": {
+    "localized_name": "Aumenta un poco el daño tipo tierra",
+    "description": "Aumenta el daño de los ataques de tipo tierra en un 1.0 %"
+  },
+  "BossDefeatReward_LazyDragon_Electric": {
+    "localized_name": "Aumenta un poco el daño tipo dragón",
+    "description": "Aumenta el daño de los ataques tipo dragón en un 1.0 %"
+  },
+  "BossDefeatReward_LilyQueen": {
+    "localized_name": "Aumenta mucho el daño tipo planta",
+    "description": "Aumenta el daño de los ataques de tipo planta en un 3.0 %"
+  },
+  "BossDefeatReward_LilyQueen_Dark": {
+    "localized_name": "Aumenta un poco el daño tipo oscuridad",
+    "description": "Aumenta el daño de los ataques de tipo oscuridad en un 1.0 %"
+  },
+  "BossDefeatReward_LotusDragon": {
+    "localized_name": "Aumenta el daño tipo agua",
+    "description": "Aumenta el daño de los ataques de tipo agua en un 2.0 %"
+  },
+  "BossDefeatReward_Manticore": {
+    "localized_name": "Aumenta un poco el daño tipo fuego",
+    "description": "Aumenta el daño de los ataques de tipo fuego en un 1.0 %"
+  },
+  "BossDefeatReward_MoonChild": {
+    "localized_name": "Aumenta el daño tipo oscuridad",
+    "description": "Aumenta el daño de los ataques de tipo oscuridad en un 2.0 %"
+  },
+  "BossDefeatReward_MopKing": {
+    "localized_name": "Aumenta un poco el daño tipo hielo",
+    "description": "Aumenta el daño de los ataques de tipo hielo en un 1.0 %"
+  },
+  "BossDefeatReward_MushroomLady": {
+    "localized_name": "Aumenta un poco el daño tipo planta",
+    "description": "Aumenta el daño de los ataques de tipo planta en un 1.0 %"
+  },
+  "BossDefeatReward_Mutant": {
+    "localized_name": "Aumenta un poco el daño no elemental",
+    "description": "Aumenta el daño de los ataques no elementales en un 1.0 %"
+  },
+  "BossDefeatReward_MysteryMask": {
+    "localized_name": "Aumenta un poco el daño tipo oscuridad",
+    "description": "Aumenta el daño de los ataques de tipo oscuridad en un 1.0 %"
+  },
+  "BossDefeatReward_NaughtyCat": {
+    "localized_name": "Aumenta un poco el daño no elemental",
+    "description": "Aumenta el daño de los ataques no elementales en un 1.0 %"
+  },
+  "BossDefeatReward_NightBlueHorse": {
+    "localized_name": "Aumenta un poco el daño tipo oscuridad",
+    "description": "Aumenta el daño de los ataques de tipo oscuridad en un 1.0 %"
+  },
+  "BossDefeatReward_PinkRabbit_Grass": {
+    "localized_name": "Aumenta el daño tipo planta",
+    "description": "Aumenta el daño de los ataques de tipo planta en un 2.0 %"
+  },
+  "BossDefeatReward_PlantSlime": {
+    "localized_name": "Aumenta un poco el daño tipo tierra",
+    "description": "Aumenta el daño de los ataques de tipo tierra en un 1.0 %"
+  },
+  "BossDefeatReward_PoseidonOrca": {
+    "localized_name": "Aumenta mucho el daño de tipo agua",
+    "description": "Aumenta el daño de los ataques de tipo agua en un 3.0 %"
+  },
+  "BossDefeatReward_PurpleSpider": {
+    "localized_name": "Aumenta un poco el daño tipo oscuridad",
+    "description": "Aumenta el daño de los ataques de tipo oscuridad en un 1.0 %"
+  },
+  "BossDefeatReward_QueenBee": {
+    "localized_name": "Aumenta un poco el daño tipo planta",
+    "description": "Aumenta el daño de los ataques de tipo planta en un 1.0 %"
+  },
+  "BossDefeatReward_RaijinDaughter_Water": {
+    "localized_name": "Aumenta un poco el daño tipo oscuridad",
+    "description": "Aumenta el daño de los ataques de tipo oscuridad en un 1.0 %"
+  },
+  "BossDefeatReward_RockBeast": {
+    "localized_name": "Aumenta el daño tipo tierra",
+    "description": "Aumenta el daño de los ataques de tipo tierra en un 2.0 %"
+  },
+  "BossDefeatReward_RockBeast_Ice": {
+    "localized_name": "Aumenta el daño tipo hielo",
+    "description": "Aumenta el daño de los ataques de tipo hielo en un 2.0 %"
+  },
+  "BossDefeatReward_Ronin": {
+    "localized_name": "Aumenta el daño tipo fuego",
+    "description": "Aumenta el daño de los ataques de tipo fuego en un 2.0 %"
+  },
+  "BossDefeatReward_SaintCentaur_1": {
+    "localized_name": "Aumenta mucho el daño no elemental",
+    "description": "Aumenta el daño de los ataques no elementales en un 3.0 %"
+  },
+  "BossDefeatReward_SaintCentaur_2": {
+    "localized_name": "Aumenta un poco el daño tipo oscuridad",
+    "description": "Aumenta el daño de los ataques de tipo oscuridad en un 1.0 %"
+  },
+  "BossDefeatReward_SakuraSaurus": {
+    "localized_name": "Aumenta un poco el daño tipo planta",
+    "description": "Aumenta el daño de los ataques de tipo planta en un 1.0 %"
+  },
+  "BossDefeatReward_SakuraSaurus_Water": {
+    "localized_name": "Aumenta un poco el daño tipo agua",
+    "description": "Aumenta el daño de los ataques de tipo agua en un 1.0 %"
+  },
+  "BossDefeatReward_ScorpionMan_Electric": {
+    "localized_name": "Aumenta un poco el daño tipo rayo",
+    "description": "Aumenta el daño de los ataques de tipo rayo en un 1.0 %"
+  },
+  "BossDefeatReward_SkyDragon": {
+    "localized_name": "Aumenta un poco el daño tipo dragón",
+    "description": "Aumenta el daño de los ataques tipo dragón en un 1.0 %"
+  },
+  "BossDefeatReward_Suzaku": {
+    "localized_name": "Aumenta mucho el daño tipo fuego",
+    "description": "Aumenta el daño de los ataques de tipo fuego en un 3.0 %"
+  },
+  "BossDefeatReward_ThunderBird": {
+    "localized_name": "Aumenta un poco el daño tipo rayo",
+    "description": "Aumenta el daño de los ataques de tipo rayo en un 1.0 %"
+  },
+  "BossDefeatReward_ThunderFluffyBird": {
+    "localized_name": "Aumenta un poco el daño tipo rayo",
+    "description": "Aumenta el daño de los ataques de tipo rayo en un 1.0 %"
+  },
+  "BossDefeatReward_Umihebi": {
+    "localized_name": "Aumenta el daño tipo agua",
+    "description": "Aumenta el daño de los ataques de tipo agua en un 2.0 %"
+  },
+  "BossDefeatReward_VioletFairy": {
+    "localized_name": "Aumenta el daño tipo planta",
+    "description": "Aumenta el daño de los ataques de tipo planta en un 2.0 %"
+  },
+  "BossDefeatReward_VolcanicMonster": {
+    "localized_name": "Aumenta un poco el daño tipo tierra",
+    "description": "Aumenta el daño de los ataques de tipo tierra en un 1.0 %"
+  },
+  "BossDefeatReward_VolcanoDragon": {
+    "localized_name": "Aumenta un poco el daño tipo fuego",
+    "description": "Aumenta el daño de los ataques de tipo fuego en un 1.0 %"
+  },
+  "BossDefeatReward_VolcanoDragon_Ice": {
+    "localized_name": "Aumenta el daño tipo hielo",
+    "description": "Aumenta el daño de los ataques de tipo hielo en un 2.0 %"
+  },
+  "BossDefeatReward_WeaselDragon": {
+    "localized_name": "Aumenta un poco el daño tipo hielo",
+    "description": "Aumenta el daño de los ataques de tipo hielo en un 1.0 %"
+  },
+  "BossDefeatReward_Werewolf_Ice": {
+    "localized_name": "Aumenta mucho el daño tipo hielo",
+    "description": "Aumenta el daño de los ataques de tipo hielo en un 3.0 %"
+  },
+  "BossDefeatReward_WhiteDeer": {
+    "localized_name": "Aumenta el daño no elemental",
+    "description": "Aumenta el daño de los ataques no elementales en un 2.0 %"
+  },
+  "BossDefeatReward_WhiteDeer_Dark": {
+    "localized_name": "Aumenta el daño tipo oscuridad",
+    "description": "Aumenta el daño de los ataques de tipo oscuridad en un 2.0 %"
+  },
+  "BossDefeatReward_WhiteMoth": {
+    "localized_name": "Aumenta un poco el daño tipo hielo",
+    "description": "Aumenta el daño de los ataques de tipo hielo en un 1.0 %"
+  },
+  "BossDefeatReward_WhiteShieldDragon": {
+    "localized_name": "Aumenta el daño tipo dragón",
+    "description": "Aumenta el daño de los ataques tipo dragón en un 2.0 %"
+  },
+  "BossDefeatReward_WhiteTiger_Ground": {
+    "localized_name": "Aumenta el daño tipo tierra",
+    "description": "Aumenta el daño de los ataques de tipo tierra en un 2.0 %"
+  },
+  "BossDefeatReward_WingGolem": {
+    "localized_name": "Aumenta un poco el daño tipo tierra",
+    "description": "Aumenta el daño de los ataques de tipo tierra en un 1.0 %"
+  },
+  "BossDefeatReward_Yeti_Grass": {
+    "localized_name": "Aumenta un poco el daño tipo planta",
+    "description": "Aumenta el daño de los ataques de tipo planta en un 1.0 %"
+  },
+  "CaptureLevel_Up_1": {
+    "localized_name": "Mejora del poder de captura +1",
+    "description": "Poder de captura +1.0"
+  },
+  "CaptureLevel_Up_2": {
+    "localized_name": "Mejora del poder de captura +2",
+    "description": "Poder de captura +2.0"
+  },
+  "CaptureLevel_Up_3": {
+    "localized_name": "Mejora del poder de captura +3",
+    "description": "Poder de captura +3.0"
+  },
+  "CaptureLevel_Up_4": {
+    "localized_name": "Mejora del poder de captura +4",
+    "description": "Poder de captura +4.0"
+  },
+  "CaptureLevel_Up_5": {
+    "localized_name": "Mejora del poder de captura +5",
+    "description": "Poder de captura +5.0"
+  },
+  "CaptureLevel_Up_6": {
+    "localized_name": "Mejora del poder de captura +6",
+    "description": "Poder de captura +6.0"
+  },
+  "CollectItem_Berries": {
+    "localized_name": "Fruticultor",
+    "description": null
+  },
+  "CollectItem_Egg": {
+    "localized_name": "Ponehuevos",
+    "description": null
+  },
+  "CollectItem_Milk": {
+    "localized_name": "Lactífero",
+    "description": null
+  },
+  "CollectItem_Money": {
+    "localized_name": "Perlas a los cerdos",
+    "description": null
+  },
+  "CollectItem_Sweets": {
+    "localized_name": "Pastelero",
+    "description": null
+  },
+  "CollectItem_Wool_Alpaca": {
+    "localized_name": "Lanero",
+    "description": null
+  },
+  "CollectItem_Wool_SheepBall": {
+    "localized_name": "Lanero",
+    "description": null
+  },
+  "CollectItem_Wool_WhiteMoth": {
+    "localized_name": "Tejedor de seda",
+    "description": null
+  },
+  "CoolTimeReduction_Down_1": {
+    "localized_name": "A mi ritmo",
+    "description": "Aumento del tiempo de espera de habilidades activas: -15.0%"
+  },
+  "CoolTimeReduction_Up_1": {
+    "localized_name": "Tranquilo y sereno",
+    "description": "Reducción del tiempo de espera de habilidades activas: 30.0% Ataque +10.0%"
+  },
+  "CoolTimeReduction_Up_2": {
+    "localized_name": "Impaciente",
+    "description": "Reducción del tiempo de espera de habilidades activas: 15.0%"
+  },
+  "CoolTimeReduction_Up_3": {
+    "localized_name": "Torbellino",
+    "description": "Reducción del tiempo de espera de habilidades activas: 0.0% Ataque + 0.0%"
+  },
+  "CraftSpeed_down1": {
+    "localized_name": "Torpeza",
+    "description": "Velocidad de trabajo -10.0%"
+  },
+  "CraftSpeed_down2": {
+    "localized_name": "Flojera",
+    "description": "Velocidad de trabajo -30.0%"
+  },
+  "CraftSpeed_up1": {
+    "localized_name": "Disciplina",
+    "description": "Velocidad de trabajo +20.0%"
+  },
+  "CraftSpeed_up2": {
+    "localized_name": "Espíritu artesano",
+    "description": "Velocidad de trabajo +50.0%"
+  },
+  "CraftSpeed_up3": {
+    "localized_name": "Maestro artesano",
+    "description": "Velocidad de trabajo +75.0%"
+  },
+  "Defense_ACC_up1_Otomo_Only_Equip": {
+    "localized_name": "Aumento de defensa de los Pals Nv. 1",
+    "description": "Defensa +5.0%"
+  },
+  "Defense_ACC_up2_Otomo_Only_Equip": {
+    "localized_name": "Aumento de defensa de los Pals Nv. 2",
+    "description": "Defensa +10.0%"
+  },
+  "Defense_ACC_up3_Otomo_Only_Equip": {
+    "localized_name": "Aumento de defensa de los Pals Nv. 3",
+    "description": "Defensa +15.0%"
+  },
+  "Defense_ACC_up4_Otomo_Only_Equip": {
+    "localized_name": "Aumento de defensa de los Pals Nv. 4",
+    "description": "Defensa +20.0%"
+  },
+  "Deffence_down1": {
+    "localized_name": "Vulnerable",
+    "description": "Defensa -10.0%"
+  },
+  "Deffence_down2": {
+    "localized_name": "Frágil",
+    "description": "Defensa -20.0%"
+  },
+  "Deffence_up1": {
+    "localized_name": "Piel curtida",
+    "description": "Defensa +10.0%"
+  },
+  "Deffence_up2": {
+    "localized_name": "Cuerpo pétreo",
+    "description": "Defensa +20.0% Inmunidad a interrupciones"
+  },
+  "Deffence_up2_2": {
+    "localized_name": "Peso pesado",
+    "description": "Defensa +20.0% Inmunidad a derribos"
+  },
+  "Deffence_up3": {
+    "localized_name": "Cuerpo adamantino",
+    "description": "Defensa +30.0% Inmunidad a interrupciones Inmunidad a derribos"
+  },
+  "Defuser_ExplosiveSpore_EquipSkill": {
+    "localized_name": "Reducción de daño por explosión",
+    "description": "Defuser_ExplosiveSpore +1.0 ExplosionResist +100.0%"
+  },
+  "DesertBoss": {
+    "localized_name": "Extraterritorialidad",
+    "description": "Mejora de precios comerciales +25.0% (No acumulable) Mientras luchan juntos, cualquier actividad delictiva queda legalizada"
+  },
+  "ElectricBoss": {
+    "localized_name": "Corazón de fuego",
+    "description": "Mientras esté en llamas, recupera PV rápidamente Por cada segundo que el jugador baile, el ataque y la defensa de Axel aumentan en +3.0% Este efecto puede acumularse hasta 30 veces Si pasan 10 segundos desde la última vez que aumentaron las acumulaciones, estas disminuirán en 3 por segundo"
+  },
+  "ElementBoost_Aqua_1_PAL": {
+    "localized_name": "Proagua",
+    "description": "Aumenta el daño de los ataques de tipo agua en un 10.0 %"
+  },
+  "ElementBoost_Aqua_2_PAL": {
+    "localized_name": "Emperador del mar",
+    "description": "Aumenta el daño de los ataques de tipo agua en un 30.0 %"
+  },
+  "ElementBoost_Dark_1_BossDefeat": {
+    "localized_name": "Aumenta un poco el daño tipo oscuridad",
+    "description": "Aumenta el daño de los ataques de tipo oscuridad en un 1.0 %"
+  },
+  "ElementBoost_Dark_1_Otomo_Only_Equip": {
+    "localized_name": "Aumenta mucho el daño de tipo oscuridad de los Pals Nv. 1",
+    "description": "Aumenta el daño de los ataques de tipo oscuridad en un 6.0 %"
+  },
+  "ElementBoost_Dark_1_PAL": {
+    "localized_name": "Manto nocturno",
+    "description": "Aumenta el daño de los ataques de tipo oscuridad en un 10.0 %"
+  },
+  "ElementBoost_Dark_2_BossDefeat": {
+    "localized_name": "Aumenta el daño tipo oscuridad",
+    "description": "Aumenta el daño de los ataques de tipo oscuridad en un 2.0 %"
+  },
+  "ElementBoost_Dark_2_Otomo_Only_Equip": {
+    "localized_name": "Aumenta mucho el daño de tipo oscuridad de los Pals Nv. 2",
+    "description": "Aumenta el daño de los ataques de tipo oscuridad en un 12.0 %"
+  },
+  "ElementBoost_Dark_2_PAL": {
+    "localized_name": "Rey del inframundo",
+    "description": "Aumenta el daño de los ataques de tipo oscuridad en un 30.0 %"
+  },
+  "ElementBoost_Dark_3_BossDefeat": {
+    "localized_name": "Aumenta mucho el daño tipo oscuridad",
+    "description": "Aumenta el daño de los ataques de tipo oscuridad en un 3.0 %"
+  },
+  "ElementBoost_Dark_3_Otomo_Only_Equip": {
+    "localized_name": "Aumenta mucho el daño de tipo oscuridad de los Pals Nv. 3",
+    "description": "Aumenta el daño de los ataques de tipo oscuridad en un 18.0 %"
+  },
+  "ElementBoost_Dark_4_Otomo_Only_Equip": {
+    "localized_name": "Aumenta mucho el daño de tipo oscuridad de los Pals Nv. 4",
+    "description": "Aumenta el daño de los ataques de tipo oscuridad en un 20.0 %"
+  },
+  "ElementBoost_Dragon_1_BossDefeat": {
+    "localized_name": "Aumenta un poco el daño tipo dragón",
+    "description": "Aumenta el daño de los ataques tipo dragón en un 1.0 %"
+  },
+  "ElementBoost_Dragon_1_Otomo_Only_Equip": {
+    "localized_name": "Aumenta mucho el daño de tipo dragón de los Pals Nv. 1",
+    "description": "Aumenta el daño de los ataques tipo dragón en un 6.0 %"
+  },
+  "ElementBoost_Dragon_1_PAL": {
+    "localized_name": "Linaje dragón",
+    "description": "Aumenta el daño de los ataques tipo dragón en un 10.0 %"
+  },
+  "ElementBoost_Dragon_2_BossDefeat": {
+    "localized_name": "Aumenta el daño tipo dragón",
+    "description": "Aumenta el daño de los ataques tipo dragón en un 2.0 %"
+  },
+  "ElementBoost_Dragon_2_Otomo_Only_Equip": {
+    "localized_name": "Aumenta mucho el daño de tipo dragón de los Pals Nv. 2",
+    "description": "Aumenta el daño de los ataques tipo dragón en un 12.0 %"
+  },
+  "ElementBoost_Dragon_2_PAL": {
+    "localized_name": "Dragón divino",
+    "description": "Aumenta el daño de los ataques tipo dragón en un 30.0 %"
+  },
+  "ElementBoost_Dragon_3_BossDefeat": {
+    "localized_name": "Aumenta mucho el daño tipo dragón",
+    "description": "Aumenta el daño de los ataques tipo dragón en un 3.0 %"
+  },
+  "ElementBoost_Dragon_3_Otomo_Only_Equip": {
+    "localized_name": "Aumenta mucho el daño tipo dragón de los Pals Nv. 3",
+    "description": "Aumenta el daño de los ataques tipo dragón en un 18.0 %"
+  },
+  "ElementBoost_Dragon_4_Otomo_Only_Equip": {
+    "localized_name": "Aumenta mucho el daño tipo dragón de los Pals Nv. 4",
+    "description": "Aumenta el daño de los ataques tipo dragón en un 20.0 %"
+  },
+  "ElementBoost_Earth_1_BossDefeat": {
+    "localized_name": "Aumenta un poco el daño tipo tierra",
+    "description": "Aumenta el daño de los ataques de tipo tierra en un 1.0 %"
+  },
+  "ElementBoost_Earth_1_Otomo_Only_Equip": {
+    "localized_name": "Aumenta mucho el daño de tipo tierra de los Pals Nv. 1",
+    "description": "Aumenta el daño de los ataques de tipo tierra en un 6.0 %"
+  },
+  "ElementBoost_Earth_1_PAL": {
+    "localized_name": "Fuerza terrestre",
+    "description": "Aumenta el daño de los ataques de tipo tierra en un 10.0 %"
+  },
+  "ElementBoost_Earth_2_BossDefeat": {
+    "localized_name": "Aumenta el daño tipo tierra",
+    "description": "Aumenta el daño de los ataques de tipo tierra en un 2.0 %"
+  },
+  "ElementBoost_Earth_2_Otomo_Only_Equip": {
+    "localized_name": "Aumenta mucho el daño de tipo tierra de los Pals Nv. 2",
+    "description": "Aumenta el daño de los ataques de tipo tierra en un 12.0 %"
+  },
+  "ElementBoost_Earth_2_PAL": {
+    "localized_name": "Emperador de la tierra",
+    "description": "Aumenta el daño de los ataques de tipo tierra en un 30.0 %"
+  },
+  "ElementBoost_Earth_3_BossDefeat": {
+    "localized_name": "Aumenta mucho el daño tipo tierra",
+    "description": "Aumenta el daño de los ataques de tipo tierra en un 3.0 %"
+  },
+  "ElementBoost_Earth_3_Otomo_Only_Equip": {
+    "localized_name": "Aumenta mucho el daño tipo tierra de los Pals Nv. 3",
+    "description": "Aumenta el daño de los ataques de tipo tierra en un 18.0 %"
+  },
+  "ElementBoost_Earth_4_Otomo_Only_Equip": {
+    "localized_name": "Aumenta mucho el daño tipo tierra de los Pals Nv. 4",
+    "description": "Aumenta el daño de los ataques de tipo tierra en un 20.0 %"
+  },
+  "ElementBoost_Electricity_1_BossDefeat": {
+    "localized_name": "Aumenta un poco el daño tipo rayo",
+    "description": "Aumenta el daño de los ataques de tipo rayo en un 1.0 %"
+  },
+  "ElementBoost_Electricity_1_Otomo_Only_Equip": {
+    "localized_name": "Aumenta mucho el daño de tipo rayo de los Pals Nv. 1",
+    "description": "Aumenta el daño de los ataques de tipo rayo en un 6.0 %"
+  },
+  "ElementBoost_Electricity_2_BossDefeat": {
+    "localized_name": "Aumenta el daño tipo rayo",
+    "description": "Aumenta el daño de los ataques de tipo rayo en un 2.0 %"
+  },
+  "ElementBoost_Electricity_2_Otomo_Only_Equip": {
+    "localized_name": "Aumenta mucho el daño de tipo rayo de los Pals Nv. 2",
+    "description": "Aumenta el daño de los ataques de tipo rayo en un 12.0 %"
+  },
+  "ElementBoost_Electricity_3_BossDefeat": {
+    "localized_name": "Aumenta mucho el daño tipo rayo",
+    "description": "Aumenta el daño de los ataques de tipo rayo en un 3.0 %"
+  },
+  "ElementBoost_Electricity_3_Otomo_Only_Equip": {
+    "localized_name": "Aumenta mucho el daño tipo rayo de los Pals Nv. 3",
+    "description": "Aumenta el daño de los ataques de tipo rayo en un 18.0 %"
+  },
+  "ElementBoost_Electricity_4_Otomo_Only_Equip": {
+    "localized_name": "Aumenta mucho el daño tipo rayo de los Pals Nv. 4",
+    "description": "Aumenta el daño de los ataques de tipo rayo en un 20.0 %"
+  },
+  "ElementBoost_Fire_1_BossDefeat": {
+    "localized_name": "Aumenta un poco el daño tipo fuego",
+    "description": "Aumenta el daño de los ataques de tipo fuego en un 1.0 %"
+  },
+  "ElementBoost_Fire_1_Otomo_Only_Equip": {
+    "localized_name": "Aumenta mucho el daño de tipo fuego de los Pals Nv. 1",
+    "description": "Aumenta el daño de los ataques de tipo fuego en un 6.0 %"
+  },
+  "ElementBoost_Fire_1_PAL": {
+    "localized_name": "Profuego",
+    "description": "Aumenta el daño de los ataques de tipo fuego en un 10.0 %"
+  },
+  "ElementBoost_Fire_2_BossDefeat": {
+    "localized_name": "Aumenta el daño tipo fuego",
+    "description": "Aumenta el daño de los ataques de tipo fuego en un 2.0 %"
+  },
+  "ElementBoost_Fire_2_Otomo_Only_Equip": {
+    "localized_name": "Aumenta mucho el daño de tipo fuego de los Pals Nv. 2",
+    "description": "Aumenta el daño de los ataques de tipo fuego en un 12.0 %"
+  },
+  "ElementBoost_Fire_2_PAL": {
+    "localized_name": "Emperador de fuego",
+    "description": "Aumenta el daño de los ataques de tipo fuego en un 30.0 %"
+  },
+  "ElementBoost_Fire_3_BossDefeat": {
+    "localized_name": "Aumenta mucho el daño tipo fuego",
+    "description": "Aumenta el daño de los ataques de tipo fuego en un 3.0 %"
+  },
+  "ElementBoost_Fire_3_Otomo_Only_Equip": {
+    "localized_name": "Aumenta mucho el daño de tipo fuego de los Pals Nv. 3",
+    "description": "Aumenta el daño de los ataques de tipo fuego en un 18.0 %"
+  },
+  "ElementBoost_Fire_4_Otomo_Only_Equip": {
+    "localized_name": "Aumenta mucho el daño de tipo fuego de los Pals Nv. 4",
+    "description": "Aumenta el daño de los ataques de tipo fuego en un 20.0 %"
+  },
+  "ElementBoost_Ice_1_BossDefeat": {
+    "localized_name": "Aumenta un poco el daño tipo hielo",
+    "description": "Aumenta el daño de los ataques de tipo hielo en un 1.0 %"
+  },
+  "ElementBoost_Ice_1_Otomo_Only_Equip": {
+    "localized_name": "Aumenta mucho el daño de tipo hielo de los Pals Nv. 1",
+    "description": "Aumenta el daño de los ataques de tipo hielo en un 6.0 %"
+  },
+  "ElementBoost_Ice_1_PAL": {
+    "localized_name": "Sangre fría",
+    "description": "Aumenta el daño de los ataques de tipo hielo en un 10.0 %"
+  },
+  "ElementBoost_Ice_2_BossDefeat": {
+    "localized_name": "Aumenta el daño tipo hielo",
+    "description": "Aumenta el daño de los ataques de tipo hielo en un 2.0 %"
+  },
+  "ElementBoost_Ice_2_Otomo_Only_Equip": {
+    "localized_name": "Aumenta mucho el daño tipo hielo de los Pals Nv. 2",
+    "description": "Aumenta el daño de los ataques de tipo hielo en un 12.0 %"
+  },
+  "ElementBoost_Ice_2_PAL": {
+    "localized_name": "Emperador del hielo",
+    "description": "Aumenta el daño de los ataques de tipo hielo en un 30.0 %"
+  },
+  "ElementBoost_Ice_3_BossDefeat": {
+    "localized_name": "Aumenta mucho el daño tipo hielo",
+    "description": "Aumenta el daño de los ataques de tipo hielo en un 3.0 %"
+  },
+  "ElementBoost_Ice_3_Otomo_Only_Equip": {
+    "localized_name": "Aumenta mucho el daño tipo hielo de los Pals Nv. 3",
+    "description": "Aumenta el daño de los ataques de tipo hielo en un 18.0 %"
+  },
+  "ElementBoost_Ice_4_Otomo_Only_Equip": {
+    "localized_name": "Aumenta mucho el daño tipo hielo de los Pals Nv. 4",
+    "description": "Aumenta el daño de los ataques de tipo hielo en un 20.0 %"
+  },
+  "ElementBoost_Leaf_1_BossDefeat": {
+    "localized_name": "Aumenta un poco el daño tipo planta",
+    "description": "Aumenta el daño de los ataques de tipo planta en un 1.0 %"
+  },
+  "ElementBoost_Leaf_1_Otomo_Only_Equip": {
+    "localized_name": "Aumenta mucho el daño de tipo planta de los Pals Nv. 1",
+    "description": "Aumenta el daño de los ataques de tipo planta en un 6.0 %"
+  },
+  "ElementBoost_Leaf_1_PAL": {
+    "localized_name": "Aroma silvestre",
+    "description": "Aumenta el daño de los ataques de tipo planta en un 10.0 %"
+  },
+  "ElementBoost_Leaf_2_BossDefeat": {
+    "localized_name": "Aumenta el daño tipo planta",
+    "description": "Aumenta el daño de los ataques de tipo planta en un 2.0 %"
+  },
+  "ElementBoost_Leaf_2_Otomo_Only_Equip": {
+    "localized_name": "Aumenta mucho el daño de tipo planta de los Pals Nv. 2",
+    "description": "Aumenta el daño de los ataques de tipo planta en un 12.0 %"
+  },
+  "ElementBoost_Leaf_2_PAL": {
+    "localized_name": "Rey de los espíritus",
+    "description": "Aumenta el daño de los ataques de tipo planta en un 30.0 %"
+  },
+  "ElementBoost_Leaf_3_BossDefeat": {
+    "localized_name": "Aumenta mucho el daño tipo planta",
+    "description": "Aumenta el daño de los ataques de tipo planta en un 3.0 %"
+  },
+  "ElementBoost_Leaf_3_Otomo_Only_Equip": {
+    "localized_name": "Aumenta mucho el daño de tipo planta de los Pals Nv. 3",
+    "description": "Aumenta el daño de los ataques de tipo planta en un 18.0 %"
+  },
+  "ElementBoost_Leaf_4_Otomo_Only_Equip": {
+    "localized_name": "Aumenta mucho el daño de tipo planta de los Pals Nv. 4",
+    "description": "Aumenta el daño de los ataques de tipo planta en un 20.0 %"
+  },
+  "ElementBoost_Normal_1_BossDefeat": {
+    "localized_name": "Aumenta un poco el daño no elemental",
+    "description": "Aumenta el daño de los ataques no elementales en un 1.0 %"
+  },
+  "ElementBoost_Normal_1_Otomo_Only_Equip": {
+    "localized_name": "Aumenta mucho el daño no elemental de los Pals Nv. 1",
+    "description": "Aumenta el daño de los ataques no elementales en un 6.0 %"
+  },
+  "ElementBoost_Normal_1_PAL": {
+    "localized_name": "Dominios del vacío",
+    "description": "Aumenta el daño de los ataques no elementales en un 10.0 %"
+  },
+  "ElementBoost_Normal_2_BossDefeat": {
+    "localized_name": "Aumenta el daño no elemental",
+    "description": "Aumenta el daño de los ataques no elementales en un 2.0 %"
+  },
+  "ElementBoost_Normal_2_Otomo_Only_Equip": {
+    "localized_name": "Aumenta mucho el daño no elemental de los Pals Nv. 2",
+    "description": "Aumenta el daño de los ataques no elementales en un 12.0 %"
+  },
+  "ElementBoost_Normal_2_PAL": {
+    "localized_name": "Cielo sagrado",
+    "description": "Aumenta el daño de los ataques no elementales en un 30.0 %"
+  },
+  "ElementBoost_Normal_3_BossDefeat": {
+    "localized_name": "Aumenta mucho el daño no elemental",
+    "description": "Aumenta el daño de los ataques no elementales en un 3.0 %"
+  },
+  "ElementBoost_Normal_3_Otomo_Only_Equip": {
+    "localized_name": "Aumenta mucho el daño no elemental de los Pals Nv. 3",
+    "description": "Aumenta el daño de los ataques no elementales en un 18.0 %"
+  },
+  "ElementBoost_Normal_4_Otomo_Only_Equip": {
+    "localized_name": "Aumenta mucho el daño no elemental de los Pals Nv. 4",
+    "description": "Aumenta el daño de los ataques no elementales en un 20.0 %"
+  },
+  "ElementBoost_Thunder_1_PAL": {
+    "localized_name": "Condensador",
+    "description": "Aumenta el daño de los ataques de tipo rayo en un 10.0 %"
+  },
+  "ElementBoost_Thunder_2_PAL": {
+    "localized_name": "Emperador del trueno",
+    "description": "Aumenta el daño de los ataques de tipo rayo en un 30.0 %"
+  },
+  "ElementBoost_Water_1_BossDefeat": {
+    "localized_name": "Aumenta un poco el daño tipo agua",
+    "description": "Aumenta el daño de los ataques de tipo agua en un 1.0 %"
+  },
+  "ElementBoost_Water_1_Otomo_Only_Equip": {
+    "localized_name": "Aumenta mucho el daño de tipo agua de los Pals Nv. 1",
+    "description": "Aumenta el daño de los ataques de tipo agua en un 6.0 %"
+  },
+  "ElementBoost_Water_2_BossDefeat": {
+    "localized_name": "Aumenta el daño tipo agua",
+    "description": "Aumenta el daño de los ataques de tipo agua en un 2.0 %"
+  },
+  "ElementBoost_Water_2_Otomo_Only_Equip": {
+    "localized_name": "Aumenta mucho el daño de tipo agua de los Pals Nv. 2",
+    "description": "Aumenta el daño de los ataques de tipo agua en un 12.0 %"
+  },
+  "ElementBoost_Water_3_BossDefeat": {
+    "localized_name": "Aumenta mucho el daño tipo agua",
+    "description": "Aumenta el daño de los ataques de tipo agua en un 3.0 %"
+  },
+  "ElementBoost_Water_3_Otomo_Only_Equip": {
+    "localized_name": "Aumenta mucho el daño de tipo agua de los Pals Nv. 3",
+    "description": "Aumenta el daño de los ataques de tipo agua en un 18.0 %"
+  },
+  "ElementBoost_Water_4_Otomo_Only_Equip": {
+    "localized_name": "Aumenta mucho el daño de tipo agua de los Pals Nv. 4",
+    "description": "Aumenta el daño de los ataques de tipo agua en un 20.0 %"
+  },
+  "ElementResist_Aqua_1": {
+    "localized_name": "Reducción del daño tipo agua Nv. 1",
+    "description": "Reduce el daño de tipo agua en un 15.0 %"
+  },
+  "ElementResist_Aqua_1_PAL": {
+    "localized_name": "Impermeable",
+    "description": "Reduce el daño de tipo agua en un 10.0 %"
+  },
+  "ElementResist_Aqua_2": {
+    "localized_name": "Reducción del daño tipo agua Nv. 2",
+    "description": "Reduce el daño de tipo agua en un 25.0 %"
+  },
+  "ElementResist_Aqua_3": {
+    "localized_name": "Reducción del daño tipo agua Nv. 3",
+    "description": "Reduce el daño de tipo agua en un 30.0 %"
+  },
+  "ElementResist_Aqua_4": {
+    "localized_name": "Reducción de daño tipo agua Nv. 4",
+    "description": "Reduce el daño de tipo agua en un 35.0 %"
+  },
+  "ElementResist_Dark_1": {
+    "localized_name": "Reducción del daño tipo oscuridad Nv. 1",
+    "description": "Reduce el daño de tipo oscuridad en un 15.0 %"
+  },
+  "ElementResist_Dark_1_PAL": {
+    "localized_name": "Optimista",
+    "description": "Reduce el daño de tipo oscuridad en un 10.0 %"
+  },
+  "ElementResist_Dark_2": {
+    "localized_name": "Reducción del daño tipo oscuridad Nv. 2",
+    "description": "Reduce el daño de tipo oscuridad en un 25.0 %"
+  },
+  "ElementResist_Dark_3": {
+    "localized_name": "Reducción del daño tipo oscuridad Nv. 3",
+    "description": "Reduce el daño de tipo oscuridad en un 30.0 %"
+  },
+  "ElementResist_Dark_4": {
+    "localized_name": "Reducción de daño tipo oscuridad Nv. 4",
+    "description": "Reduce el daño de tipo oscuridad en un 35.0 %"
+  },
+  "ElementResist_Dragon_1": {
+    "localized_name": "Reducción del daño tipo dragón Nv. 1",
+    "description": "Reduce el daño tipo dragón en un 15.0 %"
+  },
+  "ElementResist_Dragon_1_PAL": {
+    "localized_name": "Matadragones",
+    "description": "Reduce el daño tipo dragón en un 10.0 %"
+  },
+  "ElementResist_Dragon_2": {
+    "localized_name": "Reducción del daño tipo dragón Nv. 2",
+    "description": "Reduce el daño tipo dragón en un 25.0 %"
+  },
+  "ElementResist_Dragon_3": {
+    "localized_name": "Reducción del daño tipo dragón Nv. 3",
+    "description": "Reduce el daño tipo dragón en un 30.0 %"
+  },
+  "ElementResist_Dragon_4": {
+    "localized_name": "Reducción de daño tipo dragón Nv. 4",
+    "description": "Reduce el daño tipo dragón en un 35.0 %"
+  },
+  "ElementResist_Earth_1": {
+    "localized_name": "Reducción del daño tipo tierra Nv. 1",
+    "description": "Reduce el daño de tipo tierra en un 15.0 %"
+  },
+  "ElementResist_Earth_1_PAL": {
+    "localized_name": "Estructura antisísmica",
+    "description": "Reduce el daño de tipo tierra en un 10.0 %"
+  },
+  "ElementResist_Earth_2": {
+    "localized_name": "Reducción del daño tipo tierra Nv. 2",
+    "description": "Reduce el daño de tipo tierra en un 25.0 %"
+  },
+  "ElementResist_Earth_3": {
+    "localized_name": "Reducción del daño tipo tierra Nv. 3",
+    "description": "Reduce el daño de tipo tierra en un 30.0 %"
+  },
+  "ElementResist_Earth_4": {
+    "localized_name": "Reducción de daño tipo tierra Nv. 4",
+    "description": "Reduce el daño de tipo tierra en un 35.0 %"
+  },
+  "ElementResist_Fire_1": {
+    "localized_name": "Reducción del daño tipo fuego Nv. 1",
+    "description": "Reduce el daño de tipo fuego en un 15.0 %"
+  },
+  "ElementResist_Fire_1_PAL": {
+    "localized_name": "Amante del bronceado",
+    "description": "Reduce el daño de tipo fuego en un 10.0 %"
+  },
+  "ElementResist_Fire_2": {
+    "localized_name": "Reducción del daño tipo fuego Nv. 2",
+    "description": "Reduce el daño de tipo fuego en un 25.0 %"
+  },
+  "ElementResist_Fire_3": {
+    "localized_name": "Reducción del daño tipo fuego Nv. 3",
+    "description": "Reduce el daño de tipo fuego en un 30.0 %"
+  },
+  "ElementResist_Fire_4": {
+    "localized_name": "Reducción de daño tipo fuego Nv. 4",
+    "description": "Reduce el daño de tipo fuego en un 35.0 %"
+  },
+  "ElementResist_Ice_1": {
+    "localized_name": "Reducción del daño tipo hielo Nv. 1",
+    "description": "Reduce el daño de tipo hielo en un 15.0 %"
+  },
+  "ElementResist_Ice_1_PAL": {
+    "localized_name": "Acalorado",
+    "description": "Reduce el daño de tipo hielo en un 10.0 %"
+  },
+  "ElementResist_Ice_2": {
+    "localized_name": "Reducción del daño tipo hielo Nv. 2",
+    "description": "Reduce el daño de tipo hielo en un 25.0 %"
+  },
+  "ElementResist_Ice_3": {
+    "localized_name": "Reducción del daño tipo hielo Nv. 3",
+    "description": "Reduce el daño de tipo hielo en un 30.0 %"
+  },
+  "ElementResist_Ice_4": {
+    "localized_name": "Reducción de daño tipo hielo Nv. 4",
+    "description": "Reduce el daño de tipo hielo en un 35.0 %"
+  },
+  "ElementResist_Leaf_1": {
+    "localized_name": "Reducción del daño tipo planta Nv. 1",
+    "description": "Reduce el daño de tipo planta en un 15.0 %"
+  },
+  "ElementResist_Leaf_1_PAL": {
+    "localized_name": "Efecto antimaleza",
+    "description": "Reduce el daño de tipo planta en un 10.0 %"
+  },
+  "ElementResist_Leaf_2": {
+    "localized_name": "Reducción del daño tipo planta Nv. 2",
+    "description": "Reduce el daño de tipo planta en un 25.0 %"
+  },
+  "ElementResist_Leaf_3": {
+    "localized_name": "Reducción del daño tipo planta Nv. 3",
+    "description": "Reduce el daño de tipo planta en un 30.0 %"
+  },
+  "ElementResist_Leaf_4": {
+    "localized_name": "Reducción de daño tipo planta Nv. 4",
+    "description": "Reduce el daño de tipo planta en un 35.0 %"
+  },
+  "ElementResist_Normal_1": {
+    "localized_name": "Reducción del daño no elemental Nv. 1",
+    "description": "Reduce el daño no elemental en un 15.0 %"
+  },
+  "ElementResist_Normal_1_PAL": {
+    "localized_name": "Peculiar",
+    "description": "Reduce el daño no elemental en un 10.0 %"
+  },
+  "ElementResist_Normal_2": {
+    "localized_name": "Reducción del daño no elemental Nv. 2",
+    "description": "Reduce el daño no elemental en un 25.0 %"
+  },
+  "ElementResist_Normal_3": {
+    "localized_name": "Reducción del daño no elemental Nv. 3",
+    "description": "Reduce el daño no elemental en un 30.0 %"
+  },
+  "ElementResist_Normal_4": {
+    "localized_name": "Reducción del daño no elemental Nv. 4",
+    "description": "Reduce el daño no elemental en un 35.0 %"
+  },
+  "ElementResist_Thunder_1": {
+    "localized_name": "Reducción del daño tipo rayo Nv. 1",
+    "description": "Reduce el daño de tipo rayo en un 15.0 %"
+  },
+  "ElementResist_Thunder_1_PAL": {
+    "localized_name": "Aislante",
+    "description": "Reduce el daño de tipo rayo en un 10.0 %"
+  },
+  "ElementResist_Thunder_2": {
+    "localized_name": "Reducción del daño tipo rayo Nv. 2",
+    "description": "Reduce el daño de tipo rayo en un 25.0 %"
+  },
+  "ElementResist_Thunder_3": {
+    "localized_name": "Reducción del daño tipo rayo Nv. 3",
+    "description": "Reduce el daño de tipo rayo en un 30.0 %"
+  },
+  "ElementResist_Thunder_4": {
+    "localized_name": "Reducción de daño tipo rayo Nv. 4",
+    "description": "Reduce el daño de tipo rayo en un 35.0 %"
+  },
+  "EternalFlame": {
+    "localized_name": "Llama eterna",
+    "description": "Aumenta el daño de los ataques de tipo fuego en un 30.0 % Aumenta el daño de los ataques de tipo rayo en un 30.0 %"
+  },
+  "ForestBoss": {
+    "localized_name": "Ejecución protectora",
+    "description": "Daño a Pals -999.0% Daño a humanos +150.0%"
+  },
+  "FriendshipPoint_Increase_EquipSkill": {
+    "localized_name": "Aumento de nivel de confianza ganada por los Pals del equipo",
+    "description": "Nivel de confianza +50.0%"
+  },
+  "FullStomach_Down_1_BossDefeat": {
+    "localized_name": "FullStomach_Down_1_BossDefeat",
+    "description": "La saciedad baja un +10% más lento."
+  },
+  "GYM_BlackGriffon_otomo": {
+    "localized_name": "Alteración biológica",
+    "description": "La COR no disminuye Mientras esté en el equipo, costo de cirugía -50% (No acumulable) Mientras esté en la base, velocidad de generación de Huevos de Pal asignados al Criadero +50.0% (No acumulable)"
+  },
+  "GYM_BlueSkyDragon_otomo": {
+    "localized_name": "Perfección natural",
+    "description": "Todos los estados alterados anulados Reducción del daño de todos los atributos 15.0% Aumento de la velocidad de movimiento +20.0% Energía máxima +50.0%"
+  },
+  "GYM_ElecPanda_Otomo": {
+    "localized_name": "¡Acaba con ellos!",
+    "description": "Mientras ataca con su habilidad de compañero, ataque y defensa +50.0% Al llevarlo contigo, hay un 10% de probabilidad de que los enemigos derrotados suelten monedas de oro (No acumulable)"
+  },
+  "GYM_Horus_otomo": {
+    "localized_name": "Amo del arenero",
+    "description": "Al llevarlo contigo, cantidad obtenida de Prueba de cacería exitosa +100.0% (No acumulable) Mientras luchan juntos, cualquier actividad delictiva queda legalizada"
+  },
+  "GYM_LilyQueen_otomo": {
+    "localized_name": "Aliento benevolente",
+    "description": "Al activar la habilidad de compañero, el objetivo curado obtiene ataque +50.0% durante 30 segundos"
+  },
+  "GYM_MoonQueen_otomo": {
+    "localized_name": "Luna embriagada entre flores",
+    "description": "Durante la noche, velocidad de movimiento del jugador +15.0% (No acumulable) Daño de ataques cuerpo a cuerpo del jugador +20.0% (No acumulable) Velocidad de ataques cuerpo a cuerpo del jugador +20.0% (No acumulable)"
+  },
+  "GYM_NAME_Desert": {
+    "localized_name": "Ejecutivo de Los Vigilantes de la isla Palápagos",
+    "description": "Ataque +20.0% MoveSpeed +10.0%"
+  },
+  "GYM_NAME_Forest": {
+    "localized_name": "Fundador del grupo Pro-Pals",
+    "description": "Ataque +20.0% MoveSpeed +10.0%"
+  },
+  "GYM_NAME_Meadow": {
+    "localized_name": "Líder de Cazadores Furtivos Rayne",
+    "description": "Ataque +20.0% Aumento de la velocidad de movimiento +10.0%"
+  },
+  "GYM_NAME_Sakurajima": {
+    "localized_name": "Líder del Clan Flor Lunar",
+    "description": "Ataque +20.0% MoveSpeed +10.0%"
+  },
+  "GYM_NAME_Snow": {
+    "localized_name": "Capitán del Escuadrón de Investigación Genética Pal",
+    "description": "Ataque +20.0% MoveSpeed +10.0%"
+  },
+  "GYM_NAME_Viking": {
+    "localized_name": "Líder de los ciudadanos de Tenraku",
+    "description": "Ataque +20.0% MoveSpeed +10.0%"
+  },
+  "GYM_NAME_Volcano": {
+    "localized_name": "Líder espiritual de la Llama eterna",
+    "description": "Ataque +20.0% MoveSpeed +10.0%"
+  },
+  "GYM_ThunderDragonMan_otomo": {
+    "localized_name": "Latido primordial",
+    "description": "Daño por quemadura anulado Por cada segundo que el jugador baile, el ataque y la defensa de Axel & Orserk aumentan en +1.0% Este efecto puede acumularse hasta 30 veces Si pasan 10 segundos desde la última vez que aumentaron las acumulaciones, estas disminuirán en 3 por segundo"
+  },
+  "GrassBoss": {
+    "localized_name": "¡Dámelo!",
+    "description": "Al llevarlo contigo, cantidad de objetos obtenidos al derrotar enemigos +30.0% (No acumulable) Al llevarlo contigo, hay un 10% de probabilidad de que los enemigos derrotados suelten monedas de oro (No acumulable)"
+  },
+  "HP_ACC_up1": {
+    "localized_name": "Aumento de PV Nv. 1",
+    "description": "PV máximos +10.0%"
+  },
+  "HP_ACC_up2": {
+    "localized_name": "Aumento de PV Nv. 2",
+    "description": "PV máximos +15.0%"
+  },
+  "HP_ACC_up3": {
+    "localized_name": "Aumento de PV Nv. 3",
+    "description": "PV máximos +20.0%"
+  },
+  "HP_ACC_up4": {
+    "localized_name": "Aumento de PV Nv. 4",
+    "description": "PV máximos +25.0%"
+  },
+  "Invader": {
+    "localized_name": "Invasor",
+    "description": "Aumenta el daño de los ataques de tipo oscuridad en un 30.0 % Aumenta el daño de los ataques de tipo dragón en un 30.0 %"
+  },
+  "Invalid_ToxicGas_EquipSkill": {
+    "localized_name": "Inmunidad al daño por gas tóxico",
+    "description": "InvalidToxicGas"
+  },
+  "JumpCount_Increase1": {
+    "localized_name": "Aumento de saltos +1",
+    "description": "Aumento de saltos +1"
+  },
+  "JumpCount_Increase2": {
+    "localized_name": "Aumento de saltos +2",
+    "description": "Aumento de saltos +2"
+  },
+  "JumpCount_Increase3": {
+    "localized_name": "Aumento de saltos +3",
+    "description": "Aumento de saltos +3"
+  },
+  "JumpPower_Increase": {
+    "localized_name": "Mejora de potencia de salto",
+    "description": "Mejora de potencia de salto"
+  },
+  "Legend": {
+    "localized_name": "Leyenda",
+    "description": "Ataque +20.0% Defensa +20.0% Aumento de la velocidad de movimiento +20.0%"
+  },
+  "MaxInventoryWeight_up": {
+    "localized_name": "Aumento del peso máximo de carga Nv. 1",
+    "description": "Peso máximo de carga +50.0%"
+  },
+  "MaxInventoryWeight_up2": {
+    "localized_name": "Aumento del peso máximo de carga Nv. 2",
+    "description": "Peso máximo de carga +150.0%"
+  },
+  "MaxInventoryWeight_up3": {
+    "localized_name": "Aumento del peso máximo de carga Nv. 3",
+    "description": "Peso máximo de carga +200.0%"
+  },
+  "MaxInventoryWeight_up_Equip_1": {
+    "localized_name": "Aumento del peso máximo de carga Nv. 1",
+    "description": "Peso máximo de carga +50.0%"
+  },
+  "MaxInventoryWeight_up_Equip_2": {
+    "localized_name": "Aumento del peso máximo de carga Nv. 2",
+    "description": "Peso máximo de carga +100.0%"
+  },
+  "MaxInventoryWeight_up_Equip_3": {
+    "localized_name": "Aumento del peso máximo de carga Nv. 3",
+    "description": "Peso máximo de carga +200.0%"
+  },
+  "MaxInventoryWeight_up_Equip_4": {
+    "localized_name": "Aumento del peso máximo de carga Nv. 4",
+    "description": "Peso máximo de carga +300.0%"
+  },
+  "MiniNushi": {
+    "localized_name": "Gran captura",
+    "description": "Aumenta el daño de los ataques de tipo agua en un 5.0% Aumenta el daño de los ataques de tipo hielo en un 5.0% Aumenta la defensa en un +5.0%"
+  },
+  "MoveSpeed_up_1": {
+    "localized_name": "Trotador",
+    "description": "Aumenta la velocidad de movimiento en un +10.0%"
+  },
+  "MoveSpeed_up_2": {
+    "localized_name": "Corredor",
+    "description": "Aumenta la velocidad de movimiento en un +20.0%"
+  },
+  "MoveSpeed_up_3": {
+    "localized_name": "Imparable",
+    "description": "Aumenta la velocidad de movimiento en un +30.0%"
+  },
+  "MutationPal_Babysitter": {
+    "localized_name": "Niñera",
+    "description": "Mientras está en la base, los Pals asignados al criadero obtienen: Velocidad de generación de huevos +30.0% y Velocidad de incubación +30.0%"
+  },
+  "MutationPal_ExplosionResist": {
+    "localized_name": "Blindaje pesado",
+    "description": "<Status_Up>Inmune</> al daño por explosión"
+  },
+  "MutationPal_Immortal": {
+    "localized_name": "Inmortal",
+    "description": "Absorbe el 5.0% del daño infligido para recuperar PV. Regeneración de PV del Pal +100.0% Ataque +15.0%"
+  },
+  "MutationPal_Mutant": {
+    "localized_name": "Constitución especial",
+    "description": "Recuperación natural de PV de Pals y jugador +50.0% Defensa +25.0% Inmunidad a daño por veneno Inmunidad a daño por quemadura"
+  },
+  "NightOwl": {
+    "localized_name": "Noctámbulo",
+    "description": "Parece que suele dormir siesta porque se queda despierto hasta tarde."
+  },
+  "Nocturnal": {
+    "localized_name": "Insomnio",
+    "description": "Seguirá trabajando por la noche sin descanso."
+  },
+  "NonKilling": {
+    "localized_name": "Clemencia",
+    "description": "Pacifista. Los PV de enemigo no pueden ser inferior a 1."
+  },
+  "Noukin": {
+    "localized_name": "Impulsividad",
+    "description": "Ataque +30.0% Velocidad de trabajo -50.0%"
+  },
+  "Nushi": {
+    "localized_name": "Maestro",
+    "description": "Aumenta el daño de los ataques de tipo agua en un 20.0% Aumenta el daño de los ataques de tipo hielo en un 20.0% Aumenta la defensa en un +20.0%"
+  },
+  "OctaviaArmorVampire": {
+    "localized_name": "Combustible de Sangre",
+    "description": "Al infligir daño, absorbe parte del mismo y recupera 1.0 de PV."
+  },
+  "PAL_ALLAttack_down1": {
+    "localized_name": "Cobardía",
+    "description": "Ataque -10.0%"
+  },
+  "PAL_ALLAttack_down2": {
+    "localized_name": "Sumisión",
+    "description": "Ataque -20.0%"
+  },
+  "PAL_ALLAttack_up1": {
+    "localized_name": "Valentía",
+    "description": "Ataque +10.0%"
+  },
+  "PAL_ALLAttack_up2": {
+    "localized_name": "Ferocidad",
+    "description": "Ataque +20.0%"
+  },
+  "PAL_ALLAttack_up3": {
+    "localized_name": "Dios demoníaco",
+    "description": "Ataque +30.0% Defensa +5.0%"
+  },
+  "PAL_CorporateSlave": {
+    "localized_name": "Explotación laboral",
+    "description": "Velocidad de trabajo +30.0% Ataque -30.0%"
+  },
+  "PAL_FullStomach_Down_1": {
+    "localized_name": "Inapetencia",
+    "description": "La saciedad baja un +10% más lento."
+  },
+  "PAL_FullStomach_Down_2": {
+    "localized_name": "Huelga de hambre",
+    "description": "La saciedad baja un +15% más lento."
+  },
+  "PAL_FullStomach_Down_3": {
+    "localized_name": "Ayuno extremo",
+    "description": "La saciedad baja un +20% más lento."
+  },
+  "PAL_FullStomach_Up_1": {
+    "localized_name": "Glotonería",
+    "description": "La saciedad baja un +10% más rápido."
+  },
+  "PAL_FullStomach_Up_2": {
+    "localized_name": "Barril sin fondo",
+    "description": "La saciedad baja un +15% más rápido."
+  },
+  "PAL_Sanity_Down_1": {
+    "localized_name": "Actitud positiva",
+    "description": "La COR baja un +10% más lento."
+  },
+  "PAL_Sanity_Down_2": {
+    "localized_name": "Adicto al trabajo",
+    "description": "La COR baja un +15% más lento."
+  },
+  "PAL_Sanity_Down_3": {
+    "localized_name": "Corazón inmutable del rey",
+    "description": "La COR baja un +20% más lento."
+  },
+  "PAL_Sanity_Up_1": {
+    "localized_name": "Inestabilidad mental",
+    "description": "La COR baja un +10% más rápido."
+  },
+  "PAL_Sanity_Up_2": {
+    "localized_name": "Instinto destructivo",
+    "description": "La COR baja un +15% más rápido."
+  },
+  "PAL_SpiritualInst": {
+    "localized_name": "-",
+    "description": "Velocidad de trabajo -10.0% Defensa -10.0%"
+  },
+  "PAL_conceited": {
+    "localized_name": "Vanidad",
+    "description": "Velocidad de trabajo +10.0% Defensa -10.0%"
+  },
+  "PAL_masochist": {
+    "localized_name": "Masoquismo",
+    "description": "Defensa +15.0% Ataque -15.0%"
+  },
+  "PAL_oraora": {
+    "localized_name": "Prepotente",
+    "description": "Ataque +10.0% Defensa -10.0%"
+  },
+  "PAL_rude": {
+    "localized_name": "Bruto",
+    "description": "Ataque +15.0% Velocidad de trabajo -10.0%"
+  },
+  "PAL_sadist": {
+    "localized_name": "Sadismo",
+    "description": "Ataque +15.0% Defensa -15.0%"
+  },
+  "PalExp_Increase_1_Otomo_Only_Equip": {
+    "localized_name": "Aumento de los puntos de EXP de los Pals Nv. 1",
+    "description": "PalExp_Increase +30.0%"
+  },
+  "PalExp_Increase_2_Otomo_Only_Equip": {
+    "localized_name": "Aumento de los puntos de EXP de los Pals Nv. 2",
+    "description": "PalExp_Increase +40.0%"
+  },
+  "PalExp_Increase_3_Otomo_Only_Equip": {
+    "localized_name": "Aumento de los puntos de EXP de los Pals Nv. 3",
+    "description": "PalExp_Increase +50.0%"
+  },
+  "PlayerSP_DecreaseRate_Passive": {
+    "localized_name": "Control de fatiga",
+    "description": "Reducción del consumo de energía del jugador +5.0%"
+  },
+  "Rare": {
+    "localized_name": "Suertudo",
+    "description": "Ataque +15.0% Defensa +15.0% Velocidad de trabajo +20.0%"
+  },
+  "ReloadSpeedUp_Passive": {
+    "localized_name": "Maestro de recarga",
+    "description": "Aumento de la velocidad de recarga del jugador +4.0%"
+  },
+  "RideJumpCount_Increase1": {
+    "localized_name": "Ligereza corporal",
+    "description": "Saltos al montar +1"
+  },
+  "RideJumpCount_Increase2": {
+    "localized_name": "Caminar por el aire",
+    "description": "Saltos al montar +2"
+  },
+  "SakurajimaBoss": {
+    "localized_name": "Bella hoja de la Flor Lunar",
+    "description": "Durante la noche, aumento de la velocidad de movimiento del jugador +15.0% (No acumulable) Mientras luchan juntos, los ataques cuerpo a cuerpo del jugador no consumen energía y siempre son críticos"
+  },
+  "SalePrice_Down_1": {
+    "localized_name": "Andrajoso",
+    "description": "Desmejora del precio de transacciones: -10.0%"
+  },
+  "SalePrice_Up_1": {
+    "localized_name": "Nobleza",
+    "description": "Mejora del precio de transacciones +5.0%"
+  },
+  "SalePrice_Up_2": {
+    "localized_name": "Linaje superior",
+    "description": "Mejora del precio de transacciones +3.0%"
+  },
+  "Salvation": {
+    "localized_name": "Salvador",
+    "description": "Aumenta el daño de los ataques no elementales en un 30.0%. Aumenta el daño de ataques de tipo planta en un 30.0%."
+  },
+  "SelfDeathAddItemDrop_up_1": {
+    "localized_name": "Reparto",
+    "description": "Objetos obtenidos de este Pal +15.0%"
+  },
+  "SelfDeathAddItemDrop_up_2": {
+    "localized_name": "Espíritu de servicio",
+    "description": "Objetos obtenidos de este Pal +50.0%"
+  },
+  "SelfDeathAddItemDrop_up_3": {
+    "localized_name": "Generosidad desbordante",
+    "description": "Objetos obtenidos de este Pal +100.0%"
+  },
+  "SnowBoss": {
+    "localized_name": "Modificación genética",
+    "description": "La COR no disminuye Mientras esté en la base, velocidad de investigación +30.0% (No acumulable) Mientras esté en la base, probabilidad de mutación +2.0% (No acumulable)"
+  },
+  "SnowTigerBeastman_otomo": {
+    "localized_name": "Determinación inquebrantable",
+    "description": "Inmunidad a interrupciones Inmunidad a derribos Al atacar con la habilidad de compañero, el ataque y la defensa de Bjorn & Bastigor aumentan en +30.0% durante 15 segundos (No acumulable)"
+  },
+  "SorajimaBoss": {
+    "localized_name": "Mente serena",
+    "description": "Todos los estados alterados anulados Velocidad de regeneración de vida +500.0% Cuantos más PV tenga, mayor será el daño infligido (máximo +50.0%)"
+  },
+  "SphereModule_Curve": {
+    "localized_name": "Curva esfera +1",
+    "description": null
+  },
+  "SphereModule_Curve2": {
+    "localized_name": "Deslizamiento esfera",
+    "description": null
+  },
+  "SphereModule_Heavy": {
+    "localized_name": "Peso esfera +1",
+    "description": null
+  },
+  "SphereModule_Homing": {
+    "localized_name": "Rastreo esfera",
+    "description": null
+  },
+  "SphereModule_Sniper": {
+    "localized_name": "Distancia de tiro esfera +1",
+    "description": null
+  },
+  "SphereModule_Sniper2": {
+    "localized_name": "Distancia de tiro esfera +2",
+    "description": null
+  },
+  "Stamina_Down_1": {
+    "localized_name": "Confinamiento",
+    "description": "Energía máxima: -25.0% *Solo efectivo en Pals que se puedan montar."
+  },
+  "Stamina_Up_1": {
+    "localized_name": "Energía inagotable",
+    "description": "Energía máxima +50.0% *Solo efectivo en Pals que se puedan montar."
+  },
+  "Stamina_Up_2": {
+    "localized_name": "Vigor de juventud",
+    "description": "Energía máxima +25.0% *Solo efectivo en Pals que se puedan montar."
+  },
+  "Stamina_Up_3": {
+    "localized_name": "Máquina imparable",
+    "description": "Energía máxima +75.0% *Solo efectivo en Pals que se puedan montar."
+  },
+  "StonDrop_Boost_1": {
+    "localized_name": "Aumento de minería Nv. 1",
+    "description": "La cantidad de piedra/mineral obtenida aumenta ligeramente"
+  },
+  "StonDrop_Boost_2": {
+    "localized_name": "Aumento de minería Nv. 2",
+    "description": "La cantidad de piedra/mineral obtenida aumenta"
+  },
+  "StonDrop_Boost_3": {
+    "localized_name": "Aumento de minería Nv. 3",
+    "description": "La cantidad de piedra/mineral obtenida aumenta mucho"
+  },
+  "StonDrop_Boost_4": {
+    "localized_name": "Aumento de minería Nv. 4",
+    "description": "La cantidad de piedra/mineral obtenida aumenta considerablemente"
+  },
+  "StonDrop_Boost_5": {
+    "localized_name": "Aumento de minería Nv. 5",
+    "description": "La cantidad de piedra/mineral obtenida aumenta enormemente"
+  },
+  "StonWoodDrop_Boost": {
+    "localized_name": "Aumento de minería y tala",
+    "description": "La cantidad de piedra, madera y mineral obtenida aumenta considerablemente"
+  },
+  "SwimSpeed_up_1": {
+    "localized_name": "Nado ágil",
+    "description": "Aumento de la velocidad de movimiento sobre el agua +30.0%"
+  },
+  "SwimSpeed_up_2": {
+    "localized_name": "Especialista en natación",
+    "description": "Aumento de la velocidad de movimiento sobre el agua +40.0%"
+  },
+  "SwimSpeed_up_3": {
+    "localized_name": "Dios del agua",
+    "description": "Aumento de la velocidad de movimiento sobre el agua +50.0%"
+  },
+  "TemperatureResist_Cold1": {
+    "localized_name": "Criorresistencia Nv. 1",
+    "description": "TemperatureResist_Cold +1.0"
+  },
+  "TemperatureResist_Cold2": {
+    "localized_name": "Criorresistencia Nv. 2",
+    "description": "TemperatureResist_Cold +2.0"
+  },
+  "TemperatureResist_Cold3": {
+    "localized_name": "Criorresistencia Nv. 3",
+    "description": "TemperatureResist_Cold +3.0"
+  },
+  "TemperatureResist_Heat1": {
+    "localized_name": "Termorresistencia Nv. 1",
+    "description": "TemperatureResist_Heat +1.0"
+  },
+  "TemperatureResist_Heat1Cold1": {
+    "localized_name": "Termorresistencia Nv. 1 / Criorresistencia Nv. 1",
+    "description": "TemperatureResist_Cold +1.0 TemperatureResist_Heat +1.0"
+  },
+  "TemperatureResist_Heat2": {
+    "localized_name": "Termorresistencia Nv. 2",
+    "description": "TemperatureResist_Heat +2.0"
+  },
+  "TemperatureResist_Heat2Cold2": {
+    "localized_name": "Termorresistencia Nv. 2 / Criorresistencia Nv. 2",
+    "description": "TemperatureResist_Cold +2.0 TemperatureResist_Heat +2.0"
+  },
+  "TemperatureResist_Heat3": {
+    "localized_name": "Termorresistencia Nv. 3",
+    "description": "TemperatureResist_Heat +3.0"
+  },
+  "TemperatureResist_Heat3Cold3": {
+    "localized_name": "Termorresistencia Nv. 3 / Criorresistencia Nv. 3",
+    "description": "TemperatureResist_Cold +3.0 TemperatureResist_Heat +3.0"
+  },
+  "Test_PalEgg_HatchingSpeed_Up": {
+    "localized_name": "Filántropo",
+    "description": "Mientras esté asignado a un criadero, la velocidad a la que se ponen huevos aumenta en un 100.0%."
+  },
+  "TrainerATK_UP_1": {
+    "localized_name": "Comandante de asalto",
+    "description": "Aumenta el ataque del jugador en un 10.0%"
+  },
+  "TrainerDEF_UP_1": {
+    "localized_name": "Estratega de la fortaleza",
+    "description": "Aumenta la defensa del jugador en un 10.0 %"
+  },
+  "TrainerLogging_up1": {
+    "localized_name": "Líder talador",
+    "description": "Aumenta la eficiencia de tala del jugador en un 25.0 %"
+  },
+  "TrainerMining_up1": {
+    "localized_name": "Jefe minero",
+    "description": "Aumenta la eficiencia en minería del jugador en un 25.0 %"
+  },
+  "TrainerWorkSpeed_UP_1": {
+    "localized_name": "Animador",
+    "description": "Aumenta la velocidad de trabajo del jugador en un 25.0 %"
+  },
+  "Vampire": {
+    "localized_name": "Vampiro",
+    "description": "Al infligir daño, absorbe parte del mismo y recupera 5.0 de PV. Seguirá trabajando por la noche sin descanso."
+  },
+  "VikingBoss": {
+    "localized_name": "Espíritu indomable",
+    "description": "Inmune al tambaleo Inmune al retroceso Al recibir daño letal, sobrevive con 1 PV, se vuelve invencible durante 10 segundos y su ataque aumenta +100.0% durante ese tiempo Al terminar el efecto, queda al borde de la muerte"
+  },
+  "Witch": {
+    "localized_name": "Bruja",
+    "description": "Aumenta el daño de los ataques de tipo oscuridad en un 30.0 % Aumenta el daño de los ataques de tipo hielo en un 30.0 %"
+  },
+  "WoodDrop_Boost_1": {
+    "localized_name": "Aumento de tala Nv. 1",
+    "description": "La cantidad de madera obtenida aumenta ligeramente"
+  },
+  "WoodDrop_Boost_2": {
+    "localized_name": "Aumento de tala Nv. 2",
+    "description": "La cantidad de madera obtenida aumenta"
+  },
+  "WoodDrop_Boost_3": {
+    "localized_name": "Aumento de tala Nv. 3",
+    "description": "La cantidad de madera obtenida aumenta mucho"
+  },
+  "WoodDrop_Boost_4": {
+    "localized_name": "Aumento de tala Nv. 4",
+    "description": "La cantidad de madera obtenida aumenta considerablemente"
+  },
+  "WoodDrop_Boost_5": {
+    "localized_name": "Aumento de tala Nv. 5",
+    "description": "La cantidad de madera obtenida aumenta enormemente"
+  },
+  "WorkSpeed_ACC_up1": {
+    "localized_name": "Velocidad de trabajo Nv. 1",
+    "description": "Velocidad de trabajo +10.0%"
+  },
+  "WorkSpeed_ACC_up2": {
+    "localized_name": "Velocidad de trabajo Nv. 2",
+    "description": "Velocidad de trabajo +15.0%"
+  },
+  "WorkSpeed_ACC_up3": {
+    "localized_name": "Velocidad de trabajo Nv. 3",
+    "description": "Velocidad de trabajo +20.0%"
+  },
+  "WorkSpeed_ACC_up4": {
+    "localized_name": "Velocidad de trabajo Nv. 4",
+    "description": "Velocidad de trabajo +25.0%"
+  },
+  "WorkSuitabilityAddRank_MonsterFarm_1": {
+    "localized_name": "Chico de granja",
+    "description": "Granja de Aptitud de trabajo+1"
+  },
+  "WorkSuitabilityAddRank_MonsterFarm_2": {
+    "localized_name": "Dueño de la granja",
+    "description": "Granja de Aptitud de trabajo+2"
+  },
+  "WorldTreeDragon": {
+    "localized_name": "Homeostasis",
+    "description": "Recuperación natural de PV de los Pals +1000.0% Durante el viaje, anula el daño que recibe el jugador de los ataques enemigos (los efectos de muerte instantánea siguen aplicándose) Los árboles y rocas del Árbol del Mundo no desaparecen al acercarse a ellos"
+  },
+  "WorldTree_ATK": {
+    "localized_name": "Espada sagrada de doble filo",
+    "description": "Ataque +50.0% Defensa -30.0% No desaparece al acercarse a los árboles o rocas del Árbol del Mundo"
+  },
+  "WorldTree_ATK_DEF": {
+    "localized_name": "Dios de la destrucción",
+    "description": "Ataque +40.0% Defensa +20.0% PV máximos -50.0% No desaparece al acercarse a los árboles o rocas del Árbol del Mundo"
+  },
+  "WorldTree_CraftSpeed": {
+    "localized_name": "Mano demoníaca",
+    "description": "Velocidad de trabajo <NumBlue_13>+</>90.0<NumBlue_13>%</> La COR disminuye más fácilmente <NumRed_13>+15.0%</> No desaparece aunque se acerque a los árboles o rocas del Árbol del Mundo"
+  },
+  "WorldTree_DEF": {
+    "localized_name": "Muralla sagrada",
+    "description": "Defensa +50.0% Ataque -30.0% No desaparece al acercarse a los árboles o rocas del Árbol del Mundo"
+  },
+  "WorldTree_FullStomach": {
+    "localized_name": "Semillero del árbol sagrado",
+    "description": "La saciedad disminuye más lentamente +50.0% PV máximos -20.0% Los árboles y rocas del Árbol del Mundo no desaparecen al acercarse a ellos"
+  },
+  "WorldTree_MoveSpeed": {
+    "localized_name": "Salto dimensional",
+    "description": "Velocidad de movimiento aumentada <NumBlue_13>+</>50.0<NumBlue_13>%</> La saciedad disminuye más fácilmente <NumRed_13>+15.0%</> No desaparece aunque se acerque a los árboles o rocas del Árbol del Mundo"
+  },
+  "WorldTree_Sanity": {
+    "localized_name": "Ermitaño",
+    "description": "La COR disminuye más lentamente <NumBlue_13>+50.0%</> Velocidad de trabajo -20.0<NumRed_13>%</> No desaparece aunque se acerque a los árboles o rocas del Árbol del Mundo"
+  },
+  "YakushimaDagameBoost_Magic_Equip": {
+    "localized_name": "Poder sagrado (magia)",
+    "description": "DamageUpIfEquipped_YakushimaMagicWeapon +20.0%"
+  },
+  "YakushimaDagameBoost_Melee_Equip": {
+    "localized_name": "Poder sagrado (corta distancia)",
+    "description": "DamageUpIfEquipped_YakushimaMeleeWeapon +20.0%"
+  },
+  "YakushimaDagameBoost_Ranged_Equip": {
+    "localized_name": "Poder sagrado (larga distancia)",
+    "description": "DamageUpIfEquipped_YakushimaRangedWeapon +20.0%"
+  },
+  "YakushimaDagameBoost_Summon_Equip": {
+    "localized_name": "Poder sagrado (invocación)",
+    "description": "DamageUpIfEquipped_YakushimaSummonWeapon +20.0%"
+  },
+  "YakushimaProtection_Equip": {
+    "localized_name": "Protección sagrada",
+    "description": "ForYakushimaDefenceRate +30.0%"
+  },
+  "defense_ACC_up1": {
+    "localized_name": "Aumento de defensa Nv. 1",
+    "description": "Defensa +10.0%"
+  },
+  "defense_ACC_up2": {
+    "localized_name": "Aumento de defensa Nv. 2",
+    "description": "Defensa +15.0%"
+  },
+  "defense_ACC_up3": {
+    "localized_name": "Aumento de defensa Nv. 3",
+    "description": "Defensa +20.0%"
+  },
+  "defense_ACC_up4": {
+    "localized_name": "Aumento de defensa Nv. 4",
+    "description": "Defensa +25.0%"
+  }
+}
